@@ -3571,5 +3571,68 @@
 "evidence": "Intérpretes: Rúben Simões, Joana Santos, Carlos Afonso, Luísa Cruz, Nuno Nunes, Bruno Simão; Realização: Simão Cayatte; Produção: Pandora da Cunha Telles, Pablo Iraola; Autoria: Simão Cayatte; Ano: 2022; Duração: 88; RTP labels: Filmes; Part of: Cinema Português",
 "model": "claude-sonnet-5-5",
 "date": "2026-11-18"
+},
+"17213:58598712c686": {
+"pid": "17213",
+"n": "ScienceCast",
+"verdict": "portuguese",
+"reason": "Portuguese producer PlaySolutions Audiovisuais; Portuguese researcher guest at ID+, talk show.",
+"evidence": "Título Original: ScienceCast; Produção: PlaySolutions Audiovisuais; Ano: 2026; Duração: 35; RTP labels: Todos, Talk-Shows; Part of: Talk-Shows",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"16703:8d130bc3db36": {
+"pid": "16703",
+"n": "O Som de Lisboa",
+"verdict": "portuguese",
+"reason": "Portuguese production: Lisbon documentary by Carlos Martins, Portuguese producers and crew.",
+"evidence": "Intérpretes: Apresentação: Vasco Pimentel; Produção: Nischo, Sons da Lusofonia; Autoria: Autoria: Carlos Martins / Guião: Cláudia Marques Santos; Música: João Barradas (Música Original Amalgamat), Raquel Cambournac (J.S. Bach); Ano: 2023; Duração: 40; RTP labels: Todos, Documentários; Part of: Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"17426:42b41eb2ecf5": {
+"pid": "17426",
+"n": "Mulheres Aventureiras de Bicicleta",
+"verdict": "foreign",
+"reason": "French original 'Les Aventurières du Vélo', produced by ARTE, RTBF and French companies.",
+"evidence": "Título Original: Les Aventurières du Vélo; Realização: Juliette Senik; Produção: Drôle de Trame, Iota Productions, ARTE, RTBF; Autoria: Autoria: Juliette Senik, Nina Toussaint; Ano: 2024; Duração: 52; RTP labels: Todos, Documentários; Part of: Documentários de História e Política, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"17423:1dced17642a8": {
+"pid": "17423",
+"n": "A Maravilhosa Provença",
+"verdict": "foreign",
+"reason": "French original title 'Fabuleuse Provence', documentary about a French region, acquired.",
+"evidence": "Título Original: Fabuleuse Provence; RTP labels: Todos, Documentários; Part of: Documentários de Sociedade e Atualidade, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"13685:77155b6ae588": {
+"pid": "13685",
+"n": "Alma Viva",
+"verdict": "portuguese",
+"reason": "Portuguese-French-Belgian co-production with Midas Filmes, set in Trás-os-Montes, Portuguese cast and director.",
+"evidence": "Intérpretes: Lua Michel, Ana Padrão, Jacqueline Corado, Ester Catalão, Duarte Pina, Arthur Brigas, Catherine Salée; Realização: Cristèle Alves Meira; Produção: Fluxus Films (França), Midas Filmes (Portugal), Entre Chien et Loup (Bélgica); Autoria: Cristèle Alves Meira, Laurent Lunetta; Música: Amine Bouhafa; Ano: 2022; Duração: 86; RTP labels: Filmes",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"6242:b42a0443236e": {
+"pid": "6242",
+"n": "Sul",
+"verdict": "portuguese",
+"reason": "Portuguese series by Arquipélago Filmes, Portuguese cast, RTP Memória.",
+"evidence": "Intérpretes: Adriano Luz, Jani Zhao, Afonso Pimentel, Margarida Vila-Nova, Ivo Canelas, Margarida Marinho, Adriano Carvalho, Nuno Lopes, Beatriz Batarda, Miguel Seabra, José Raposo, Filipa Cardoso, Miguel Guilherme, António Fonseca, Américo Silva; Realização: Ivo M. Ferreira; Produção: Arquipélago Filmes; Autoria: Autoria: Edgar Medina e Guilherme Mendonça; Ano: 2019; Duração: 45; RTP labels: Séri",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
+},
+"7943:a3908e05a3d5": {
+"pid": "7943",
+"n": "Kilas, o Mau da Fita",
+"verdict": "portuguese",
+"reason": "Cinema Português; Portuguese director Fonseca e Costa, set in Portugal, Mário Viegas.",
+"evidence": "Intérpretes: Mário Viegas, Lia Gama, Luís Lello, Lima Duarte, Milú, Paula Guedes, Natalia Do Vale, Tony Morgon; Realização: José Fonseca e Costa; Autoria: Fonseca e Costa e Sérgio Godinho; Ano: 1981; Duração: 120; RTP labels: Todos, Filmes; Part of: Cinema Português",
+"model": "claude-sonnet-5-5",
+"date": "2026-11-23"
 }
 }

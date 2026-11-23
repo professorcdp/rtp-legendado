@@ -1,6 +1,145 @@
 [
 {
 "s": "docs",
+"n": "ScienceCast",
+"u": "https://www.rtp.pt/play/p17213/e969308/sciencecast",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 7,
+"c": "RTP2",
+"x": "Nina Costa - A Natureza Inspira, o Design Transforma - Neste episódio do ScienceCast, recebemos Nina Costa, investigadora do ID+, Instituto de Invest",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+6,
+7
+],
+"ne": "ScienceCast",
+"xe": "Nina Costa - Nature Inspires, Design Transforms - In this episode of ScienceCast, we welcome Nina Costa, a researcher at ID+, Institute of Research…",
+"fs": "2026-10-10"
+},
+{
+"s": "docs",
+"n": "Hora dos Portugueses",
+"u": "https://www.rtp.pt/play/p16132/e969272/hora-dos-portugueses",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 12,
+"c": "RTP Mundo",
+"x": "A portugalidade sob diferentes olhares.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p14353/e895759/hora-dos-portugueses",
+"d": "13 dez. 2025",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p12770/e816139/hora-dos-portugueses",
+"d": "14 dez. 2024",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p11239/e735520/hora-dos-portugueses",
+"d": "16 dez. 2023",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+8,
+10
+],
+"ne": "The Portuguese Hour",
+"xe": "Portuguese identity seen from different points of view.",
+"fs": "2026-09-11"
+},
+{
+"s": "docs",
+"n": "O Som de Lisboa",
+"u": "https://www.rtp.pt/play/p16703/e969170/o-som-de-lisboa",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 1,
+"c": "RTP2",
+"x": "'O Som de Lisboa' é um documentário realizado pelo músico Carlos Martins (Nischo, Projectos Criativos e Sons da Lusofonia) sobre a escuta para perc",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Sound of Lisbon",
+"xe": "\"The Sound of Lisbon\" is a documentary directed by the musician Carlos Martins (Nischo, Creative Projects and Sounds of the Lusophone World) about listening in order to understand…",
+"fs": "2026-11-23"
+},
+{
+"s": "docs",
+"n": "Mulheres Aventureiras de Bicicleta",
+"u": "https://www.rtp.pt/play/p17426/e969168/les-aventurieres-du-velo",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 1,
+"c": "RTP2",
+"x": "Desde o final do século XIX até à Segunda Guerra Mundial, a bicicleta acompanhou a emancipação feminina, desafiando as convenções sociais e a r",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Adventurous Women on Bicycles",
+"xe": "From the late 19th century until World War II, the bicycle accompanied women's emancipation, challenging social conventions and the…",
+"fs": "2026-11-23"
+},
+{
+"s": "docs",
+"n": "A Maravilhosa Provença",
+"u": "https://www.rtp.pt/play/p17423/e968461/fabuleuse-provence",
+"d": "18 nov. 2026",
+"dk": "20261118",
+"e": 1,
+"c": "RTP2",
+"x": "Como era a Provença antes da chegada dos primeiros seres humanos? Como é que as pessoas conquistaram este território para nele viverem? Para o desc",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Marvelous Provence",
+"xe": "What was Provence like before the arrival of the first human beings? How did people conquer this territory in order to live in it? To discover…",
+"fs": "2026-11-23"
+},
+{
+"s": "docs",
 "n": "RTP Sempre",
 "u": "https://www.rtp.pt/play/p13007/e967853/rtp-sempre",
 "d": "17 nov. 2026",
@@ -49,116 +188,6 @@
 },
 {
 "s": "docs",
-"n": "ScienceCast",
-"u": "https://www.rtp.pt/play/p17213/e967712/sciencecast",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 6,
-"c": "RTP2",
-"x": "Patrícia Furtado - Quando os Desenhos Ganham Vida - Patrícia Furtado é ilustradora e escritora, reconhecida pelo seu trabalho na ilustração edito",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-5,
-6
-],
-"ne": "ScienceCast",
-"xe": "Patrícia Furtado - When Drawings Come to Life - Patrícia Furtado is an illustrator and writer, recognized for her work in editorial illustration…",
-"fs": "2026-10-10"
-},
-{
-"s": "docs",
-"n": "Hora dos Portugueses",
-"u": "https://www.rtp.pt/play/p16132/e967680/hora-dos-portugueses",
-"d": "14 nov. 2026",
-"dk": "20261114",
-"e": 12,
-"c": "RTP Mundo",
-"x": "A portugalidade sob diferentes olhares.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p14353/e895759/hora-dos-portugueses",
-"d": "13 dez. 2025",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p12770/e816139/hora-dos-portugueses",
-"d": "14 dez. 2024",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p11239/e735520/hora-dos-portugueses",
-"d": "16 dez. 2023",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-8,
-10
-],
-"ne": "The Portuguese Hour",
-"xe": "Portuguese identity seen from different points of view.",
-"fs": "2026-09-11"
-},
-{
-"s": "docs",
-"n": "Visita Guiada",
-"u": "https://www.rtp.pt/play/p17143/e967535/visita-guiada",
-"d": "14 nov. 2026",
-"dk": "20261114",
-"e": 13,
-"c": "RTP2",
-"x": "Com autoria e apresentação de Paula Moura Pinheiro, Visita Guiada conta a História do território português e das suas relações com o resto do mundo através do património histórico, material e imaterial…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p13200/e951916/visita-guiada",
-"d": "05 set. 2026",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p1867/e207399/visita-guiada",
-"d": "21 set. 2015",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p1623/e190546/visita-guiada",
-"d": "06 abr. 2015",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-4,
-9
-],
-"ne": "Guided Tour",
-"xe": "Created and hosted by Paula Moura Pinheiro, Guided Tour tells the history of the Portuguese territory and its relations with the rest of the world through historical, tangible and intangible heritage…",
-"fs": "2026-09-11"
-},
-{
-"s": "docs",
 "n": "Ensino: O Desafio do Superior em Portugal",
 "u": "https://www.rtp.pt/play/p17404/e966461/ensino-o-desafio-do-superior-em-portugal",
 "d": "10 nov. 2026",
@@ -187,7 +216,7 @@
 "u": "https://www.rtp.pt/play/p16448/e965124/sopro-a-transformacao-do-vidro",
 "d": "04 nov. 2026",
 "dk": "20261104",
-"e": 3,
+"e": 2,
 "c": "RTP2",
 "x": "Lux - Martinho Pita é um arquiteto que se dedica atualmente ao design de candeeiros, dando primazia aos processos artesanais e manufaturados. Desde s",
 "xs": 0,
@@ -414,11 +443,48 @@
 },
 {
 "s": "docs",
+"n": "Visita Guiada",
+"u": "https://www.rtp.pt/play/p13200/e951916/visita-guiada",
+"d": "05 set. 2026",
+"dk": "20260905",
+"e": 13,
+"c": "RTP2",
+"x": "Programa com autoria e apresentação de Paula Moura Pinheiro, o Visita Guiada conta a História do território português e das suas relações com o resto do mundo através do património histórico, material e imaterial…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p1867/e207399/visita-guiada",
+"d": "21 set. 2015",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p1623/e190546/visita-guiada",
+"d": "06 abr. 2015",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+10,
+10
+],
+"ne": "Guided Tour",
+"xe": "Written and presented by Paula Moura Pinheiro, Visita Guiada tells the history of the Portuguese territory and its relations with the rest of the world through its historical heritage, both tangible and intangible…",
+"fs": "2026-09-11"
+},
+{
+"s": "docs",
 "n": "Habitat",
 "u": "https://www.rtp.pt/play/p14791/e951707/habitat",
 "d": "04 set. 2026",
 "dk": "20260904",
-"e": 3,
+"e": 2,
 "c": "RTP2",
 "x": "Ilhas - Neste episódio, viajamos pelas Ilhas de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação com a natu",
 "xs": 0,
@@ -5638,6 +5704,66 @@
 },
 {
 "s": "film",
+"n": "Alma Viva",
+"u": "https://www.rtp.pt/play/p13685/e969326/alma-viva",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 1,
+"c": "RTP2",
+"x": "Como todos os anos no Verão, a pequena Salomé regressa à aldeia natal da família, nas montanhas de Trás-os-Montes, para passar as férias. Um tem",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"ne": "Alma Viva",
+"xe": "As every summer, little Salomé returns to her family's native village in the mountains of Trás-os-Montes to spend her vacation. A time…",
+"fs": "2026-11-23"
+},
+{
+"s": "film",
+"n": "Sul",
+"u": "https://www.rtp.pt/play/p6242/e969248/sul",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 1,
+"c": "RTP Memória",
+"x": "O inspector chefe decide fechar o caso por falta de avanços na investigação. Uma nova morte violenta assombra o inspector. Os seus métodos ameaça",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"ne": "South",
+"xe": "The chief inspector decides to close the case due to lack of progress in the investigation. A new violent death haunts the inspector. His methods threaten…",
+"fs": "2026-09-11"
+},
+{
+"s": "film",
+"n": "Kilas, o Mau da Fita",
+"u": "https://www.rtp.pt/play/p7943/e969224/kilas-o-mau-da-fita",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 1,
+"c": "Kilas",
+"x": "Portugal, 1976. Rui Tadeu, aliás Kilas (Mário Viegas), é um marginal 'à portuguesa' e os seus modos imitam os dos gangsters de cinema. Uma 'fraca'",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"ne": "Kilas, the Bad Guy",
+"xe": "Portugal, 1976. Rui Tadeu, aka Kilas (Mário Viegas), is a small-time 'Portuguese-style' criminal whose manners imitate those of movie gangsters. A 'weak'…",
+"fs": "2026-11-23"
+},
+{
+"s": "film",
 "n": "Vadio",
 "u": "https://www.rtp.pt/play/p16771/e968122/vadio",
 "d": "17 nov. 2026",
@@ -5655,26 +5781,6 @@
 "ne": "Vagrant",
 "xe": "André is 13 years old and lives isolated with his father in a dry, remote part of the Alentejo, where he helps him with his water-drilling business instead of going…",
 "fs": "2026-11-18"
-},
-{
-"s": "film",
-"n": "Rosa de Areia",
-"u": "https://www.rtp.pt/play/p15470/e967555/rosa-de-areia",
-"d": "14 nov. 2026",
-"dk": "20261114",
-"e": 1,
-"c": "RTP2",
-"x": "Sons, ritmo, visões, palavras, corpos e rostos, vento, poeira e areia. Personagens de sonho, expostas, mas secretas, que aparecem e desaparecem, para",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"ne": "Desert Rose",
-"xe": "Sounds, rhythm, visions, words, bodies and faces, wind, dust, and sand. Dreamlike characters, exposed yet secretive, who appear and disappear, to…",
-"fs": "2026-11-16"
 },
 {
 "s": "film",
@@ -7594,10 +7700,10 @@
 {
 "s": "fun",
 "n": "Siga a Dança",
-"u": "https://www.rtp.pt/play/p16835/e967739/siga-a-danca",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 11,
+"u": "https://www.rtp.pt/play/p16835/e969324/siga-a-danca",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 12,
 "c": "RTP1",
 "x": "A grande competição de dança do país, onde talentos de todas as idades e estilos sobem ao palco para mostrar o que valem…",
 "xs": 1,
@@ -7617,10 +7723,34 @@
 },
 {
 "s": "fun",
+"n": "Masterchef Portugal",
+"u": "https://www.rtp.pt/play/p17323/e969258/masterchef-portugal",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 5,
+"c": "RTP1",
+"x": "A cozinha mais famosa de Portugal volta a abrir portas…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+5
+],
+"ne": "Masterchef Portugal",
+"xe": "The most famous kitchen in Portugal opens its doors again…",
+"fs": "2026-11-02"
+},
+{
+"s": "fun",
 "n": "Gabinete de Curiosidades",
-"u": "https://www.rtp.pt/play/p17324/e967244/gabinete-de-curiosidades",
-"d": "13 nov. 2026",
-"dk": "20261113",
+"u": "https://www.rtp.pt/play/p17324/e968885/gabinete-de-curiosidades",
+"d": "20 nov. 2026",
+"dk": "20261120",
 "e": 12,
 "c": "RTP2",
 "x": "Porque só a curiosidade mata a ignorância…",
@@ -7632,21 +7762,20 @@
 "pt": 0,
 "more": [],
 "cov": [
-9,
+6,
 10
 ],
 "ne": "Cabinet of Curiosities",
 "xe": "Because only curiosity kills ignorance…",
-"grace": "2026-11-16",
 "fs": "2026-11-09"
 },
 {
 "s": "fun",
 "n": "Tonight Show By Night",
-"u": "https://www.rtp.pt/play/p17164/e966997/tonight-show-by-night",
-"d": "12 nov. 2026",
-"dk": "20261112",
-"e": 8,
+"u": "https://www.rtp.pt/play/p17164/e968619/tonight-show-by-night",
+"d": "19 nov. 2026",
+"dk": "20261119",
+"e": 9,
 "c": "RTP1",
 "x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
 "xs": 1,
@@ -7657,8 +7786,8 @@
 "pt": 0,
 "more": [],
 "cov": [
-5,
-8
+6,
+9
 ],
 "ne": "Tonight Show By Night",
 "xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!",
@@ -7712,31 +7841,6 @@
 "ne": "Catch Me If You Can",
 "xe": "RTP's new game show, presented by José Pedro Vasconcelos…",
 "fs": "2026-09-11"
-},
-{
-"s": "fun",
-"n": "Masterchef Portugal",
-"u": "https://www.rtp.pt/play/p17323/e964427/masterchef-portugal",
-"d": "31 out. 2026",
-"dk": "20261031",
-"e": 2,
-"c": "RTP1",
-"x": "A cozinha mais famosa de Portugal volta a abrir portas…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-2
-],
-"ne": "Masterchef Portugal",
-"xe": "The most famous kitchen in Portugal opens its doors again…",
-"grace": "2026-11-02",
-"fs": "2026-11-02"
 },
 {
 "s": "fun",
@@ -8575,6 +8679,12 @@
 "d": "27 dez. 2023",
 "r": 0,
 "pt": 1
+},
+{
+"u": "https://www.rtp.pt/play/p16125/e968672/janela-indiscreta",
+"d": "18 nov. 2026",
+"r": 0,
+"pt": 1
 }
 ],
 "cov": [
@@ -8667,12 +8777,12 @@
 {
 "s": "intl",
 "n": "Castelos do Ar",
-"u": "https://www.rtp.pt/play/p17135/e968330/castelos-do-ar",
-"d": "18 nov. 2026",
-"dk": "20261118",
-"e": 4,
+"u": "https://www.rtp.pt/play/p17135/e969410/castelos-do-ar",
+"d": "23 nov. 2026",
+"dk": "20261123",
+"e": 6,
 "c": "RTP2",
-"x": "Eslováquia - A Eslováquia é um país de rochas e montanhas, de rios que percorrem vales e de fortalezas que vigiam e protegem do alto. Aqui, os cas",
+"x": "Alemanha - A Alemanha tem mais de 20.000 castelos e palácios dentro das suas fronteiras. Esta viagem levar-nos-á desde as montanhas do sul até às ",
 "xs": 0,
 "note": "",
 "tag": "",
@@ -8688,46 +8798,22 @@
 }
 ],
 "cov": [
-3,
-3
+6,
+6
 ],
 "ne": "Castles in the Air",
-"xe": "Slovakia - Slovakia is a country of rocks and mountains, of rivers that run through valleys and of fortresses that keep watch and protect from above. Here, the cas…",
+"xe": "Germany - Germany has more than 20,000 castles and palaces within its borders. This journey will take us from the mountains of the south to the…",
 "fs": "2026-09-11"
 },
 {
 "s": "intl",
 "n": "Shakespeare: A Ascensão de um Génio",
-"u": "https://www.rtp.pt/play/p15140/e967715/shakespeare-a-ascensao-de-um-genio",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 1,
+"u": "https://www.rtp.pt/play/p15140/e969311/shakespeare-a-ascensao-de-um-genio",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 2,
 "c": "RTP2",
-"x": "Aos 30 anos, Shakespeare atingiu o sucesso: tem um emprego na melhor companhia de teatro de Inglaterra, os Lord Chamberlain´s Men, e dinheiro não fa",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Shakespeare: The Rise of a Genius",
-"xe": "At 30, Shakespeare achieved success: he has a job with the best theater company in England, the Lord Chamberlain's Men, and money is not lacking…",
-"fs": "2026-11-02"
-},
-{
-"s": "intl",
-"n": "Do Rio ao Mar",
-"u": "https://www.rtp.pt/play/p17371/e967561/do-rio-ao-mar",
-"d": "14 nov. 2026",
-"dk": "20261114",
-"e": 1,
-"c": "RTP1",
-"x": "Sena - François Pécheux percorre o rio Sena ao longo de mais de 770 quilómetros, desde a sua nascente em Source-Seine, na Côte-d´Or, até Honfleu",
+"x": "A vida e o legado de Shakespeare são ameaçados quando a Conspiração da Pólvora revela um segredo que ele toda a vida tentou esconder: a sua famí",
 "xs": 0,
 "note": "",
 "tag": "",
@@ -8739,19 +8825,19 @@
 2,
 2
 ],
-"ne": "From River to Sea",
-"xe": "Seine - François Pécheux travels along the Seine River for more than 770 kilometers, from its source at Source-Seine, in the Côte-d'Or, to Honfleu…",
+"ne": "Shakespeare: The Rise of a Genius",
+"xe": "Shakespeare's life and legacy are threatened when the Gunpowder Plot reveals a secret he has tried to hide all his life: his family…",
 "fs": "2026-11-02"
 },
 {
 "s": "intl",
-"n": "Múmias do Egito - Em Busca da Imortalidade",
-"u": "https://www.rtp.pt/play/p17408/e967263/mumias-do-egito-em-busca-da-imortalidade",
-"d": "13 nov. 2026",
-"dk": "20261113",
-"e": 1,
-"c": "RTP2",
-"x": "Um laboratório de embalsamamento com 2500 anos de idade lança uma nova luz sobre a mumificação, revelando as crenças, os rituais e o uso especial",
+"n": "Do Rio ao Mar",
+"u": "https://www.rtp.pt/play/p17371/e969234/do-rio-ao-mar",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 2,
+"c": "RTP1",
+"x": "Kapuas - No Bornéu, François Pécheux navega ao longo dos 1100 quilómetros do rio Kapuas, o mais longo da Indonésia, ao encontro dos habitantes da",
 "xs": 0,
 "note": "",
 "tag": "",
@@ -8760,11 +8846,35 @@
 "pt": 1,
 "more": [],
 "cov": [
-1,
-1
+2,
+2
+],
+"ne": "From the River to the Sea",
+"xe": "Kapuas - In Borneo, François Pécheux sails along the 1,100 kilometers of the Kapuas River, the longest in Indonesia, to meet the inhabitants of the…",
+"fs": "2026-11-02"
+},
+{
+"s": "intl",
+"n": "Múmias do Egito - Em Busca da Imortalidade",
+"u": "https://www.rtp.pt/play/p17408/e968933/mumias-do-egito-em-busca-da-imortalidade",
+"d": "20 nov. 2026",
+"dk": "20261120",
+"e": 2,
+"c": "RTP2",
+"x": "O mais antigo laboratório de embalsamamento revela os segredos dos rituais de mumificação do Antigo Egito, na busca pela imortalidade, e revela os ",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
 ],
 "ne": "Mummies of Egypt - In Search of Immortality",
-"xe": "A 2,500-year-old embalming laboratory sheds new light on mummification, revealing the beliefs, the rituals, and the special use…",
+"xe": "The oldest embalming laboratory reveals the secrets of the mummification rituals of Ancient Egypt, in the quest for immortality, and reveals the…",
 "fs": "2026-11-16"
 },
 {
@@ -8885,6 +8995,7 @@
 ],
 "ne": "Echoes of History",
 "xe": "Mustafa Kemal: Twilight of an Empire - Mustapha Kemal, nicknamed Ataturk (the father of the Turks), managed to subdue the Ottoman Empire, where the Un…",
+"grace": "2026-11-18",
 "fs": "2026-11-02"
 },
 {
@@ -9356,7 +9467,7 @@
 "u": "https://www.rtp.pt/play/p16964/e952137/uma-vida-em-dez-imagens",
 "d": "07 set. 2026",
 "dk": "20260907",
-"e": 2,
+"e": 1,
 "c": "RTP2",
 "x": "Nelson Mandela - A imagem de Nelson Mandela é famosa em todo o mundo. No entanto, apenas um punhado de fotografias icónicas e instantâneos privados",
 "xs": 0,
@@ -9404,7 +9515,7 @@
 "u": "https://www.rtp.pt/play/p15809/e950812/fronteiras-da-historia",
 "d": "30 ago. 2026",
 "dk": "20260830",
-"e": 3,
+"e": 2,
 "c": "RTP2",
 "x": "NATO Contra Milosevic - O Barril de Pólvora dos Balcãs - Em março de 1999, um acordo internacional, liderado pelos Estados Unidos, lançou uma oper",
 "xs": 0,
@@ -10024,10 +10135,34 @@
 },
 {
 "s": "kids",
+"n": "Vizinhos da Realeza",
+"u": "https://www.rtp.pt/play/zigzag/p13602/e969401/vizinhos-da-realeza",
+"d": "23 nov. 2026",
+"dk": "20261123",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "A Princesa Stella acaba de receber a melhor notícia de todas! Devido aos danos causados ??por uma inundação no castelo, a família real terá de mudar de residência. A Rainha Kat vê esta situação como a oportunidade perfeita para se modernizar. De acordo com o lema real do Rei Bob, \"Mais perto das pessoas\", eles decidem morar numa casa normal num subúrbio comum. É hora de mostrar ao povo que a famíl…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "Royal Neighbors",
+"xe": "Princess Stella has just received the best news of all! Due to damage caused by a flood in the castle, the royal family will have to move house. Queen Kat sees this situation as the perfect opportunity to modernise. In keeping with King Bob's royal motto, \"Closer to the people\", they decide to live in an ordinary house in an ordinary suburb. It's time to show the people that the fam…",
+"fs": "2026-10-11"
+},
+{
+"s": "kids",
 "n": "O Leonel das Moscas",
-"u": "https://www.rtp.pt/play/zigzag/p13864/e968312/o-leonel-das-moscas",
-"d": "18 nov. 2026",
-"dk": "20261118",
+"u": "https://www.rtp.pt/play/zigzag/p13864/e969400/o-leonel-das-moscas",
+"d": "23 nov. 2026",
+"dk": "20261123",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Acompanha as aventuras de Leonel, uma mosca doméstica e filho do meio de muitos irmãos. Lloyd mora com os seus pais, a sua irmãzinha e os seus irmãos larvas dentro de um compostor a que chamam lar. Leonel e a sua irmãzinha vivem grandes aventuras com os seus amigos ao explorar o estranho mundo para lá do compostor, onde não faltam lições para Lloyd aprender... Quase!",
@@ -10049,9 +10184,9 @@
 {
 "s": "kids",
 "n": "Sempre Atrasados",
-"u": "https://www.rtp.pt/play/zigzag/p9289/e968311/nate-is-late",
-"d": "18 nov. 2026",
-"dk": "20261118",
+"u": "https://www.rtp.pt/play/zigzag/p9289/e969399/nate-is-late",
+"d": "23 nov. 2026",
+"dk": "20261123",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Nuno e Malika vivem grandes aventuras a caminho da escola e, por isso, chegam sempre atrasados! Todas as manhãs, Nuno e Malika fazem o mesmo caminho para a escola. E, no entanto, eles chegam sempre atrasados! Isso acontece porque, pelo caminho, envolvem-se em aventuras extraordinárias! Mas Prudence, a diretora da escola, nunca acredita numa única palavra das suas extraordinárias histórias...",
@@ -10073,9 +10208,9 @@
 {
 "s": "kids",
 "n": "Mouk",
-"u": "https://www.rtp.pt/play/zigzag/p12334/e968304/mouk",
-"d": "18 nov. 2026",
-"dk": "20261118",
+"u": "https://www.rtp.pt/play/zigzag/p12334/e969459/mouk",
+"d": "23 nov. 2026",
+"dk": "20261123",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Mouk e Chavapa, os nossos viajantes globais, continuam vivem novas aventuras a viajar de bicicleta pelo mundo! Da Espanha à Rússia, da Mongólia à Turquia, passando pelo Butão, estes dois nossos amigos conhecem habitantes de todo o planeta. Sobe numa bicicleta e junta-te a eles para descobrires um mundo realista, moderno e colorido! Pessoas incríveis, paisagens inacreditáveis e costumes desconhecid…",
@@ -10097,10 +10232,10 @@
 {
 "s": "kids",
 "n": "Jasmine e Jambo",
-"u": "https://www.rtp.pt/play/p13503/e968300/jasmine-e-jambo",
-"d": "18 nov. 2026",
-"dk": "20261118",
-"e": 5,
+"u": "https://www.rtp.pt/play/p13503/e969392/jasmine-e-jambo",
+"d": "23 nov. 2026",
+"dk": "20261123",
+"e": 6,
 "c": "RTP2",
 "x": "Jasmine e Jambo são loucos por música…",
 "xs": 1,
@@ -10111,12 +10246,180 @@
 "pt": 1,
 "more": [],
 "cov": [
-4,
-5
+6,
+6
 ],
 "ne": "Jasmine and Jambo",
 "xe": "Jasmine and Jambo are crazy about music…",
 "fs": "2026-09-11"
+},
+{
+"s": "kids",
+"n": "Nefertine no Nilo",
+"u": "https://www.rtp.pt/play/zigzag/p11658/e969301/nefertine-no-nilo",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Nefertine é uma menina cheia de coragem e curiosidade e vive grandes aventuras com o seu melhor amigo Piramsés e a gata Micerina Nefertine é uma menina de oito anos que vive no antigo Egito e é dotada de uma curiosidade e coragem inesgotáveis. Ela aspira ser a primeira escriba mulher na história do Egito e está constantemente a registar as suas excitantes aventuras no seu papiro-diário. De vez em…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+10
+],
+"ne": "Nefertine on the Nile",
+"xe": "Nefertine is a girl full of courage and curiosity who has great adventures with her best friend Piramsés and the cat Micerina. Nefertine is an eight-year-old girl who lives in ancient Egypt and has endless curiosity and courage. She aspires to be the first female scribe in Egyptian history and is constantly recording her exciting adventures in her papyrus diary. From time to…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Leo da Vinci",
+"u": "https://www.rtp.pt/play/zigzag/p15890/e969300/leo-da-vinci",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Leo da Vinci",
+"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "O Refúgio da Audrey",
+"u": "https://www.rtp.pt/play/zigzag/p13603/e969298/audreys-shelter",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Audrey's Sanctuary",
+"xe": "Join the adventure! This is Audrey's sanctuary! Audrey, an 8-year-old girl, lives in a sanctuary for endangered species run by her family. She knows from experience that running a wildlife sanctuary is not an easy task, but she knows it's well worth it! All it takes is a little empathy and a great sense of humor. From figuring out how to make a baby rhino happy to…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Power Players",
+"u": "https://www.rtp.pt/play/zigzag/p9395/e969295/power-players",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Axel consegue fazer uma coisa que muitos meninos também gostariam: consegue transformar-se num mini super-herói! Axel é um menino de 9 anos que pode transformar-se num brinquedo vivo! Com a sua impressionante altura de brinquedo de 20 cm, este mini super-herói lidera um esquadrão de coloridos brinquedos animados!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "Power Players",
+"xe": "Axel can do something that many kids would also like to do: he can turn into a mini superhero! Axel is a 9-year-old boy who can turn into a living toy! With his impressive toy height of 20 cm, this mini superhero leads a squad of colorful animated toys!",
+"fs": "2026-11-23"
+},
+{
+"s": "kids",
+"n": "Pompon, O Pequeno Urso",
+"u": "https://www.rtp.pt/play/zigzag/p14751/e969293/pompon-o-pequeno-urso",
+"d": "22 nov. 2026",
+"dk": "20261122",
+"e": 0,
+"c": "Pompon",
+"x": "Pompon é um ursinho de 6 anos travesso, alegre e brincalhão, com um talento incrível e precioso Na idade de um ursinho de pelúcia, Pompon tem 6 anos. Ele é travesso, alegre e brincalhão, mas acima de tudo, tem um talento incrível e precioso que faz a alegria da sua melhor amiga Rita e dos seus pais: ele sabe fazer algo extraordinário com algo comum... Graças às mil reviravoltas que a sua imaginaçã…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "Pompon, the Little Bear",
+"xe": "Pompon is a mischievous, cheerful and playful 6-year-old little bear with an incredible and precious talent. At teddy bear age, Pompon is 6 years old. He is mischievous, cheerful and playful, but above all, he has an incredible and precious talent that brings joy to his best friend Rita and her parents: he can make something extraordinary out of something ordinary... Thanks to the countless twists his imaginatio…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Houdini",
+"u": "https://www.rtp.pt/play/zigzag/p3410/e969158/houdini",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Harry respira e vive a magia como ninguém e quer ser o melhor mágico do mundo! Appleton, Wisconsin, 1886. Harry, um menino de 12 anos de idade, vive e respira magia desde muito cedo. Mas a pequena vila Appleton não é o melhor local para desenvolver o seu talento natural. Embora Harry ensaie sem parar no celeiro dos seus pais, percebe que seu sonho está muito distante. Um dia, Harry vê o relance de…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Houdini",
+"xe": "Harry breathes and lives magic like no one else and wants to be the best magician in the world! Appleton, Wisconsin, 1886. Harry, a 12-year-old boy, has lived and breathed magic from a very early age. But the small town of Appleton is not the best place to develop his natural talent. Although Harry rehearses nonstop in his parents' barn, he realizes that his dream is very far away. One day, Harry catches a glimpse of…",
+"fs": "2026-11-23"
+},
+{
+"s": "kids",
+"n": "Luke, O Viajante no Tempo",
+"u": "https://www.rtp.pt/play/zigzag/p11101/e968348/luke-o-viajante-no-tempo",
+"d": "18 nov. 2026",
+"dk": "20261118",
+"e": 0,
+"c": "Luke",
+"x": "Vem viver grandes aventuras e viajar no tempo com o Luke! Luke é um rapaz que viaja para vários mundos e épocas diferentes dentro de um elevador muito especial: um elevador que viaja no tempo! Uma emocionante aventura com Luke está prestes a começar!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+3
+],
+"ne": "Luke, the Time Traveler",
+"xe": "Come live great adventures and travel through time with Luke! Luke is a boy who travels to many different worlds and eras inside a very special elevator: an elevator that travels through time! An exciting adventure with Luke is about to begin!",
+"fs": "2026-11-16"
 },
 {
 "s": "kids",
@@ -10165,102 +10468,6 @@
 "ne": "Simplify It - Dance",
 "xe": "If you like finding out how the world around you, your body and everyday emotions work, join the \"Descomplica\" team! Why do things fall to the ground? Our body feels like moving when we hear music, but why? What is the Sun actually made of? And why do we get sick? These and many more questions... Do you want to find out the answers? If you like finding out how the wor…",
 "fs": "2026-10-27"
-},
-{
-"s": "kids",
-"n": "Vizinhos da Realeza",
-"u": "https://www.rtp.pt/play/zigzag/p13602/e967703/vizinhos-da-realeza",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "A Princesa Stella acaba de receber a melhor notícia de todas! Devido aos danos causados ??por uma inundação no castelo, a família real terá de mudar de residência. A Rainha Kat vê esta situação como a oportunidade perfeita para se modernizar. De acordo com o lema real do Rei Bob, \"Mais perto das pessoas\", eles decidem morar numa casa normal num subúrbio comum. É hora de mostrar ao povo que a famíl…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Royal Neighbors",
-"xe": "Princess Stella has just received the best news of all! Due to damage caused by a flood in the castle, the royal family will have to move house. Queen Kat sees this situation as the perfect opportunity to modernise. In keeping with King Bob's royal motto, \"Closer to the people\", they decide to live in an ordinary house in an ordinary suburb. It's time to show the people that the fam…",
-"fs": "2026-10-11"
-},
-{
-"s": "kids",
-"n": "Leo da Vinci",
-"u": "https://www.rtp.pt/play/zigzag/p15890/e967874/leo-da-vinci",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Leo da Vinci",
-"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "O Refúgio da Audrey",
-"u": "https://www.rtp.pt/play/zigzag/p13603/e967873/audreys-shelter",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Audrey's Sanctuary",
-"xe": "Join the adventure! This is Audrey's sanctuary! Audrey, an 8-year-old girl, lives in a sanctuary for endangered species run by her family. She knows from experience that running a wildlife sanctuary is not an easy task, but she knows it's well worth it! All it takes is a little empathy and a great sense of humor. From figuring out how to make a baby rhino happy to…",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "Pompon, O Pequeno Urso",
-"u": "https://www.rtp.pt/play/zigzag/p14751/e967866/pompon-o-pequeno-urso",
-"d": "15 nov. 2026",
-"dk": "20261115",
-"e": 0,
-"c": "Pompon",
-"x": "Pompon é um ursinho de 6 anos travesso, alegre e brincalhão, com um talento incrível e precioso Na idade de um ursinho de pelúcia, Pompon tem 6 anos. Ele é travesso, alegre e brincalhão, mas acima de tudo, tem um talento incrível e precioso que faz a alegria da sua melhor amiga Rita e dos seus pais: ele sabe fazer algo extraordinário com algo comum... Graças às mil reviravoltas que a sua imaginaçã…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "Pompon, the Little Bear",
-"xe": "Pompon is a mischievous, cheerful and playful 6-year-old little bear with an incredible and precious talent. At teddy bear age, Pompon is 6 years old. He is mischievous, cheerful and playful, but above all, he has an incredible and precious talent that brings joy to his best friend Rita and her parents: he can make something extraordinary out of something ordinary... Thanks to the countless twists his imaginatio…",
-"fs": "2026-10-10"
 },
 {
 "s": "kids",
@@ -10343,30 +10550,6 @@
 },
 {
 "s": "kids",
-"n": "Luke, O Viajante no Tempo",
-"u": "https://www.rtp.pt/play/zigzag/p11101/e966894/luke-o-viajante-no-tempo",
-"d": "10 nov. 2026",
-"dk": "20261110",
-"e": 0,
-"c": "Luke",
-"x": "Vem viver grandes aventuras e viajar no tempo com o Luke! Luke é um rapaz que viaja para vários mundos e épocas diferentes dentro de um elevador muito especial: um elevador que viaja no tempo! Uma emocionante aventura com Luke está prestes a começar!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-2
-],
-"ne": "Luke, the Time Traveler",
-"xe": "Come live great adventures and travel through time with Luke! Luke is a boy who travels to many different worlds and eras inside a very special elevator: an elevator that travels through time! An exciting adventure with Luke is about to begin!",
-"fs": "2026-11-16"
-},
-{
-"s": "kids",
 "n": "Academia de Super-Heróis",
 "u": "https://www.rtp.pt/play/zigzag/p14029/e964043/academia-de-super-herois",
 "d": "30 out. 2026",
@@ -10419,27 +10602,6 @@
 "ne": "Da Vinci - The Great Inventor",
 "xe": "Jim Capobianco brings the world of Leonardo da Vinci to life in \"Da Vinci - The Great Inventor,\" a feature-length animated film that combines stop-motion puppets with hand-drawn 2D animation. Jim Capobianco brings the world of Leonardo da Vinci to life in a new animated film for the whole family, which combines stop-motion puppets, in a unique visual style, with hand-drawn 2D animation. Desc…",
 "fs": "2026-10-26"
-},
-{
-"s": "kids",
-"n": "Nefertine no Nilo",
-"u": "https://www.rtp.pt/play/zigzag/p11658/e961756/nefertine-no-nilo",
-"d": "18 out. 2026",
-"dk": "20261018",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Nefertine é uma menina cheia de coragem e curiosidade e vive grandes aventuras com o seu melhor amigo Piramsés e a gata Micerina Nefertine é uma menina de oito anos que vive no antigo Egito e é dotada de uma curiosidade e coragem inesgotáveis. Ela aspira ser a primeira escriba mulher na história do Egito e está constantemente a registar as suas excitantes aventuras no seu papiro-diário. De vez em…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"ne": "Nefertine on the Nile",
-"xe": "Nefertine is a girl full of courage and curiosity who has great adventures with her best friend Piramsés and the cat Micerina. Nefertine is an eight-year-old girl who lives in ancient Egypt and has endless curiosity and courage. She aspires to be the first female scribe in Egyptian history and is constantly recording her exciting adventures in her papyrus diary. From time to…",
-"grace": "2026-10-24",
-"fs": "2026-10-10"
 },
 {
 "s": "kids",
@@ -10563,12 +10725,12 @@
 },
 {
 "s": "kids",
-"n": "O Rio que Corre ao Contrário",
+"n": "O Rio que Corre ao Contrário - A Gota do Rio Qjar",
 "u": "https://www.rtp.pt/play/zigzag/p15996/e944951/o-rio-que-corre-ao-contrario",
 "d": "26 jul. 2026",
 "dk": "20260726",
 "e": 0,
-"c": "RTP Zig Zag",
+"c": "O Rio que Corre ao Contrário",
 "x": "Adaptação dos livros de Jean-Claude Mourlevat, \"O Rio que Corre ao Contrário\" é a história de duas jornadas que se complementam Série de animação que conta a história do encontro entre Tomek e Hannah a caminho do rio Qjar. Hannah espera recolher uma gota mágica para salvar o seu pássaro, por sua vez, Tomek junta-se à aventura em busca de uma memória perdida. As suas missões sucedem-se, sobrepõem-s…",
 "xs": 1,
 "note": "",
@@ -10581,8 +10743,8 @@
 8,
 8
 ],
-"ne": "The River That Flows Backwards",
-"xe": "Adapted from the books by Jean-Claude Mourlevat, \"The River That Flows Backwards\" is the story of two journeys that complement each other. An animated series telling the story of the meeting between Tomek and Hannah on the way to the river Qjar. Hannah hopes to collect a magic drop of water to save her bird, while Tomek joins the adventure in search of a lost memory. Their quests follow one another, overlap…",
+"ne": "The River That Flows Backwards - The Drop of the Qjar River",
+"xe": "An adaptation of the books by Jean-Claude Mourlevat, \"The River That Flows Backwards\" is the story of two journeys that complement each other. An animated series that tells the story of the meeting between Tomek and Hannah on the way to the Qjar River. Hannah hopes to collect a magic drop to save her bird, while Tomek joins the adventure in search of a lost memory. Their missions follow one another, overlap…",
 "fs": "2026-09-11"
 },
 {
@@ -10631,30 +10793,6 @@
 ],
 "ne": "Mune: Guardian of the Moon",
 "xe": "An animated film for the whole family directed by Alexandre Heboyan and Benoît Philippon In a mythical world, Mune, who has a somewhat wild streak, is named guardian of the moon against his will. His job is to bring the night and to look after the world of dreams. But a series of disasters, one after another, gives the guardian of darkness the chance to steal the sun. With the help of Sohone, the…",
-"fs": "2026-09-11"
-},
-{
-"s": "kids",
-"n": "Coração de Fogo",
-"u": "https://www.rtp.pt/play/zigzag/p16727/e931174/coracao-de-fogo",
-"d": "23 mai. 2026",
-"dk": "20260523",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Georgia é uma uma adolescente de 16 anos que tem o sonho de seguir os passos do pai e se tornar a primeira bombeira mulher Desde os seus 16 anos que Geórgia ambiciona ser bombeira como o seu pai, Shawn Nolan, um capitão reformado da Corporação de Bombeiros de Nova Iorque, só que infelizmente em 1928 as mulheres não podiam ser bombeiras. Mas quando um incêndio começa a destruir os teatros da Broadw…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Heart of Fire",
-"xe": "Georgia is a 16-year-old girl who dreams of following in her father's footsteps and becoming the first woman firefighter Ever since she was 16, Georgia has dreamed of being a firefighter like her father, Shawn Nolan, a retired captain of the New York Fire Department, but unfortunately in 1928 women were not allowed to be firefighters. But when a fire starts destroying the Broadway theaters…",
 "fs": "2026-09-11"
 },
 {
@@ -11568,9 +11706,9 @@
 {
 "s": "mag",
 "n": "Faça Chuva Faça Sol",
-"u": "https://www.rtp.pt/play/p16210/e967683/faca-chuva-faca-sol",
-"d": "14 nov. 2026",
-"dk": "20261114",
+"u": "https://www.rtp.pt/play/p16210/e969279/faca-chuva-faca-sol",
+"d": "21 nov. 2026",
+"dk": "20261121",
 "e": 12,
 "c": "RTP2",
 "x": "10 temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro…",
@@ -11601,6 +11739,30 @@
 "ne": "Come Rain or Shine",
 "xe": "The 10th season of the program that opens up our horizons to a new view of rural life and the economy of the future…",
 "fs": "2026-09-11"
+},
+{
+"s": "mag",
+"n": "Parte de Nós",
+"u": "https://www.rtp.pt/play/p17248/e968633/parte-de-nos",
+"d": "18 nov. 2026",
+"dk": "20261118",
+"e": 4,
+"c": "RTP1",
+"x": "A vida e a história de oito imigrantes que escolheram Portugal para viver e trabalhar…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+3,
+4
+],
+"ne": "Part of Us",
+"xe": "The lives and stories of eight immigrants who chose Portugal to live and work…",
+"fs": "2026-10-10"
 },
 {
 "s": "mag",
@@ -11731,31 +11893,6 @@
 "xe": "\"Grande Reportagem RTP\" is RTP's new weekly news program.",
 "grace": "2026-10-27",
 "fs": "2026-10-24"
-},
-{
-"s": "mag",
-"n": "Parte de Nós",
-"u": "https://www.rtp.pt/play/p17248/e962252/parte-de-nos",
-"d": "21 out. 2026",
-"dk": "20261021",
-"e": 2,
-"c": "RTP1",
-"x": "A vida e a história de oito imigrantes que escolheram Portugal para viver e trabalhar…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Part of Us",
-"xe": "The lives and stories of eight immigrants who chose Portugal to live and work…",
-"grace": "2026-11-02",
-"fs": "2026-10-10"
 },
 {
 "s": "mag",
@@ -13458,6 +13595,61 @@
 },
 {
 "s": "nature",
+"n": "Biosfera",
+"u": "https://www.rtp.pt/play/p16211/e969173/biosfera",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 12,
+"c": "RTP2",
+"x": "Um magazine que marca a agenda ambiental portuguesa…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p14287/e909046/biosfera",
+"d": "14 fev. 2026",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p11190/e735544/biosfera",
+"d": "16 dez. 2023",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p8304/e589057/biosfera",
+"d": "30 dez. 2021",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p3148/e323390/biosfera",
+"d": "30 dez. 2017",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p2841/e269455/biosfera",
+"d": "14 jan. 2017",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+6,
+10
+],
+"ne": "Biosphere",
+"xe": "A magazine program that sets the Portuguese environmental agenda…",
+"fs": "2026-09-11"
+},
+{
+"s": "nature",
 "n": "Vida de Leão",
 "u": "https://www.rtp.pt/play/p17392/e966102/vida-de-leao",
 "d": "08 nov. 2026",
@@ -14006,55 +14198,6 @@
 ],
 "ne": "Nature: A Call for Reconciliation",
 "xe": "Combining poetry, science and emotion, the documentary traces, over 2 episodes, the history of life, from its cosmic origins to evolution in…",
-"fs": "2026-09-11"
-},
-{
-"s": "nature",
-"n": "Biosfera",
-"u": "https://www.rtp.pt/play/p14287/e909046/biosfera",
-"d": "14 fev. 2026",
-"dk": "20260214",
-"e": 12,
-"c": "RTP2",
-"x": "Um magazine que marca a agenda ambiental portuguesa…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p11190/e735544/biosfera",
-"d": "16 dez. 2023",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p8304/e589057/biosfera",
-"d": "30 dez. 2021",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p3148/e323390/biosfera",
-"d": "30 dez. 2017",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p2841/e269455/biosfera",
-"d": "14 jan. 2017",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-1,
-10
-],
-"ne": "Biosphere",
-"xe": "A magazine program that sets the Portuguese environmental agenda…",
 "fs": "2026-09-11"
 },
 {
@@ -14787,9 +14930,9 @@
 {
 "s": "series",
 "n": "A Escrava Isaura",
-"u": "https://www.rtp.pt/play/p16884/e968372/a-escrava-isaura",
-"d": "18 nov. 2026",
-"dk": "20261118",
+"u": "https://www.rtp.pt/play/p16884/e968959/a-escrava-isaura",
+"d": "20 nov. 2026",
+"dk": "20261120",
 "e": 6,
 "c": "RTP1",
 "x": "Remake da novela que marcou a televisão portuguesa. Uma jovem escrava luta pela liberdade e pelo amor num mundo marcado pela injustiça, paixão e poder…",
