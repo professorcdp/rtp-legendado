@@ -265,3 +265,8 @@ Format:
 ## 2026-11-19 (review #67)
 - **Did:** Reviewed the two titles added in #67. Both are Portuguese: José Afonso, Traz Outro Amigo Também (9138) and Vadio (16771). No override changes. Ran `mark_reviewed.py --issue 67` to move the baseline forward.
 - **Issues:** closed #67.
+
+## 2026-12-01 (rebuild failure #70)
+- **Did:** Re-ran the rebuild by hand (run 46670853681) after the scheduled one failed on 30 Nov (run 46449726469). It failed the same way: step01 got 0 items in every category, with no HTTP errors in the log. The same listing address answers normally from Jim's Mac, so RTP may be blocking GitHub's machines or sending them different pages. Stopped there, as instructed. The live site still shows the 23 Nov list.
+- **Issues:** commented on #70 (left open). Opened #71 (chore, priority: next): step01 should exit with "RTP returned an empty catalog" when the total is 0.
+- **Next:** decide how to handle RTP refusing GitHub's servers (a question for the advisor chat).
