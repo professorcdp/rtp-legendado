@@ -1,0 +1,42 @@
+name: Diagnose RTP listing (temporary, issue #70)
+
+# Temporary: fetch one RTP Play listing page from GitHub's machines with the
+# pipeline's own headers and print what comes back. Delete once #70 is settled.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Fetch one listing page
+        run: |
+          python - <<'PY'
+          from common import session
+          url = ("https://www.rtp.pt/play/bg_l_pg/?listDate=&listQuery=&listProgram=&listcategory=9"
+                 "&listchannel=&listtype=recent&page=1&type=tv")
+          r = session().get(url, timeout=45, allow_redirects=True)
+          print("request headers:", dict(r.request.headers))
+          print("redirects:", [(h.status_code, h.headers.get("Location")) for h in r.history])
+          print("status:", r.status_code, "final url:", r.url)
+          print("response headers:")
+          for k, v in r.headers.items():
+              print(f"  {k}: {v}")
+          print("body length:", len(r.text), "| <article count:", r.text.count("<article"))
+          print("first 800 characters:")
+          print(r.text[:800])
+          PY
+      - name: Where this machine appears to be
+        run: curl -s https://ipinfo.io/json | grep -E '"(ip|city|region|country|org)"' || true
