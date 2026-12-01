@@ -7,6 +7,10 @@
   Runs on Mondays at 09:00 local time. If the Mac was asleep then, launchd runs it on
   wake; if it was off, RunAtLoad runs it at the next login. Either way the script's
   "if-due" check skips the run when this week's rebuild is already in.
+
+  It runs the script from the rebuild's own copy of the repository (kept up to date by
+  each run), copied to a temporary file first so the update can't change it mid-run.
+  macOS doesn't let background jobs read ~/Documents, so the project folder can't be used.
 -->
 <plist version="1.0">
 <dict>
@@ -15,8 +19,8 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/jmranalli/Documents/Development/rtp-legendado/pipeline/tools/weekly_local.sh</string>
-    <string>--if-due</string>
+    <string>-c</string>
+    <string>cp "/Users/jmranalli/Library/Application Support/rtp-legendado/repo/pipeline/tools/weekly_local.sh" "$TMPDIR/rtp-legendado-weekly.sh" &amp;&amp; exec /bin/bash "$TMPDIR/rtp-legendado-weekly.sh" --if-due</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>

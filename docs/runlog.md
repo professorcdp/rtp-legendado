@@ -278,3 +278,26 @@ Format:
   - **Conclusion:** RTP now challenges data-center traffic but not Jim's home connection. Because the challenge comes back as 200, step01 sees empty categories (see #71).
   - Findings posted on #70.
 - **Next:** decide on a way round this (a question for the advisor chat). Delete diagnose-rtp.yml once #70 is settled.
+
+## 2026-12-01 (weekly rebuild moves to Jim's Mac)
+- **Did:** Moved the weekly rebuild to Jim's Mac (decision 0011).
+  - **#71:** step01 now stops with "RTP returned an empty catalog or a bot-check page" when it sees a "Client Challenge" page or 0 items in total. Both cases were tested with fake responses.
+  - **`pipeline/tools/weekly_local.sh`:**
+    - It works in its own copy of the repository (~/Library/Application Support/rtp-legendado/repo, with a venv beside it), so it never touches Jim's project folder.
+    - It checks that gh is logged in as jamminalley, and waits for the network.
+    - In `--if-due` mode it skips the run if this week's rebuild is already in.
+    - It reads the API key from the Keychain (service `rtp-legendado-anthropic`).
+    - It runs run_all under caffeinate and the report_changes guards, then commits "Weekly rebuild of the list (date)" (with pulled.json, now tracked) and pushes.
+    - It logs to ~/Library/Logs/rtp-legendado.log, and on failure opens or comments on a "Weekly rebuild FAILED" issue.
+  - **launchd job `com.professorcdp.rtp-legendado.weekly`:** runs on Mondays at 09:00, and RunAtLoad covers a Mac that was off.
+    - The first load failed with "Operation not permitted": macOS blocks background jobs from reading ~/Documents.
+    - The job now copies the script from the rebuild's own copy of the repository to $TMPDIR and runs it there.
+    - A copy of the plist is in pipeline/tools/.
+  - **site.yml:**
+    - A pushed rebuild commit triggers render, publish and the review issue. GitHub no longer fetches RTP's catalog.
+    - The Monday cron is replaced by a Wednesday check that opens an issue for jamminalley when there has been no rebuild commit in 8 days.
+    - The `rebuild` mode is removed and diagnose-rtp.yml is deleted.
+  - **Keychain key:** Jim made a new key and added it from the clipboard with `security add-generic-password … -w "$(pbpaste)"`, because pasting into the interactive prompt didn't work.
+  - **Test:** a manual run found 8,021 programs (6,484 TV), took 35 minutes and pushed 63aa52e. GitHub published it (run 46751454600) and opened review #72. The live site says "captions checked 01 Dec 2026", with 694 programs listed. The launchd job is loaded: its first start exited 0 with "not due".
+- **Issues:** closed #70 and #71. Review issue #72 is open.
+- **Next:** review #72. Watch next Monday's run, the first one started by launchd.
