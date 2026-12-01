@@ -3634,5 +3634,86 @@
 "evidence": "Intérpretes: Mário Viegas, Lia Gama, Luís Lello, Lima Duarte, Milú, Paula Guedes, Natalia Do Vale, Tony Morgon; Realização: José Fonseca e Costa; Autoria: Fonseca e Costa e Sérgio Godinho; Ano: 1981; Duração: 120; RTP labels: Todos, Filmes; Part of: Cinema Português",
 "model": "claude-sonnet-5-5",
 "date": "2026-11-23"
+},
+"17444:ab6afcb2f5d3": {
+"pid": "17444",
+"n": "Estórias Fronteiriças de Trás-os-Montes",
+"verdict": "portuguese",
+"reason": "Portuguese directors and production company Defekt Films; about Vinhais, Trás-os-Montes villages.",
+"evidence": "Realização: Rui Pilão, José Lemos; Produção: Defekt Films; Autoria: Argumento: Rui Pilão; Música: Rui Pintado; Ano: 2025; Duração: 35; RTP labels: Todos, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"6242:1ed1cda48df3": {
+"pid": "6242",
+"n": "Sul",
+"verdict": "portuguese",
+"reason": "Portuguese cast, director Ivo M. Ferreira, production company Arquipélago Filmes; Séries nacionais.",
+"evidence": "Intérpretes: Adriano Luz, Jani Zhao, Afonso Pimentel, Margarida Vila-Nova, Ivo Canelas, Margarida Marinho, Adriano Carvalho, Nuno Lopes, Beatriz Batarda, Miguel Seabra, José Raposo, Filipa Cardoso, Miguel Guilherme, António Fonseca, Américo Silva; Realização: Ivo M. Ferreira; Produção: Arquipélago Filmes; Autoria: Autoria: Edgar Medina e Guilherme Mendonça; Ano: 2019; Duração: 45; RTP labels: Séri",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"7049:f4e948333616": {
+"pid": "7049",
+"n": "Silêncio",
+"verdict": "foreign",
+"reason": "Martin Scorsese's Silence, US film with English-speaking cast; Cinema Internacional.",
+"evidence": "Título Original: Silence; Intérpretes: Andrew Garfield, Liam Neeson, Adam Driver, Tadanobu Asano, Ciarán Hinds, Nana Komatsu, Ryo Kase , Yoshi Oida Yosuke Kubozuka, Shinya Tsukamoto, Issei Ogata; Realização: Martin Scorsese; Autoria: Jay Cocks; Ano: 2016; Duração: 161; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"13192:5bac02612dfa": {
+"pid": "13192",
+"n": "Cinco Dias, Cinco Noites",
+"verdict": "portuguese",
+"reason": "Portuguese film by José Fonseca e Costa, Cinema Português, based on Álvaro Cunhal novel.",
+"evidence": "Intérpretes: Vítor Norte, Paulo Pires, Ana Padrão, Canto e Castro, Teresa Roby, Miguel Guilherme.; Realização: José Fonseca e Costa; Produção: Paulo Branco; Autoria: José Fonseca e Costa e Jennifer Field baseado no romance de Manuel Tiago; Música: António Pinho Vargas; Ano: 1996; Duração: 97; RTP labels: Filmes; Part of: Cinema Português",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"16687:4b8aa375b71f": {
+"pid": "16687",
+"n": "Grand Tour",
+"verdict": "portuguese",
+"reason": "Miguel Gomes's film, Portuguese cast and Cinema Português tag, despite Asian setting.",
+"evidence": "Intérpretes: Gonçalo Waddington, Crista Alfaiate, Cláudio da Silva, Lang Khê Tran, Jorge Andrade, João Pedro Vaz, João Pedro Bénard, Teresa Madruga, Joana Bárcia, Diogo Dória, Jani Zhao, Manuela Couto, Américo Silva; Realização: MIguel Gomes; Autoria: Mariana Ricardo, Telmo Churro, Maureen Fazendeiro, Miguel Gomes; Ano: 2023; Duração: 128; RTP labels: Filmes; Part of: Cinema Português",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"17431:7bab6ccc3ca8": {
+"pid": "17431",
+"n": "A Arquiteta",
+"verdict": "foreign",
+"reason": "Norwegian series, labelled Séries Estrangeiras, original title The Architect.",
+"evidence": "Título Original: The Architect; Intérpretes: Eili Harboe, Fredrik Stenberg Ditlev-Simonsen, Ingrid Giaever; Realização: Kerren Lumer-Klabbers; Autoria: Kristian Kilde, Nora Landsr0d, Kerren Lumer-Klabbers; Ano: 2023; RTP labels: Séries Estrangeiras; Part of: Exclusivas RTP Play, Rir é o melhor remédio, Para maratonar",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"17432:3acbee0420f6": {
+"pid": "17432",
+"n": "Um Dos Rapazes",
+"verdict": "foreign",
+"reason": "Danish youth series, labelled Séries Estrangeiras.",
+"evidence": "Título Original: One of the Boys; Intérpretes: Jonathan Meinert Pedersen, Jacob Spang Olsen, Oliver Tikotzki; Realização: Teys Schucany; Autoria: Frederik Rye, Teys Schucany, Teys Schucany; Ano: 2023; RTP labels: Séries Estrangeiras; Part of: Gen Z, Grandes dramas, Para maratonar, Exclusivas RTP Play",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"17451:79df9e4c579a": {
+"pid": "17451",
+"n": "Amici",
+"verdict": "portuguese",
+"reason": "Portuguese cast and producers, Séries Nacionais label, 2026 RTP Play original.",
+"evidence": "Intérpretes: Madalena Aragão, Lucca Picon, Gonçalo Braga e conta ainda com a participação de Luísa Cruz, Fernanda Rodrigues, Tiago Fernandes; Realização: Gonçalo Braga; Produção: Green Nomad Films, Centaurea Films, Cinemate; Ano: 2026; Duração: 40; RTP labels: Séries Nacionais; Part of: Para maratonar, Exclusivas RTP Play, Grandes dramas, Gen Z",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
+},
+"17059:d84fd399dd30": {
+"pid": "17059",
+"n": "Felp",
+"verdict": "portuguese",
+"reason": "Séries Nacionais; Portuguese director Manuel Pureza and producer Coyote Vadio.",
+"evidence": "Título Original: RTP Play; Realização: Manuel Pureza; Produção: Coyote Vadio; Música: Artur Guimarães, Rui Melo; Ano: 2026; Duração: 30; RTP labels: 16, Séries Nacionais; Part of: Rir é o melhor remédio, Séries nacionais",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-01"
 }
 }
