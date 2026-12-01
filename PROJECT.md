@@ -9,7 +9,7 @@
 A reference list of the programs on [RTP Play](https://www.rtp.pt/play/) that carry Portuguese captions (same-language subtitles). It's for learners of European Portuguese who want to watch while reading along. The first version was published on 12 September 2026 and has already been shared with students.
 
 ## Expected output
-A single self-contained web page (no external requests, no tracking) served from GitHub Pages at https://legendado.professorcdp.com/, plus the same data as a spreadsheet (`rtp-play-legendado.csv`). Both are rebuilt every week from `pipeline/` by `.github/workflows/site.yml`.
+A single self-contained web page (no external requests, no tracking) served from GitHub Pages at https://legendado.professorcdp.com/, plus the same data as a spreadsheet (`rtp-play-legendado.csv`). Both are rebuilt every week from `pipeline/` on Jim's Mac (`pipeline/tools/weekly_local.sh`, run by launchd) and published by `.github/workflows/site.yml` (decision 0011).
 
 ## Requirements
 ### Must have
@@ -34,4 +34,4 @@ A single self-contained web page (no external requests, no tracking) served from
 - How long should the old jamminalley.github.io forwarding site be kept?
 
 ## Current status
-Live at https://legendado.professorcdp.com/ since 18 Oct 2026 (the old professorcdp.github.io and jamminalley.github.io addresses forward there). The list rebuilds itself every Monday on GitHub Actions, translates anything new and publishes: about 660 titles in the azulejo look (light and dark, shared with NúmerosPT), American spelling, Portugal-only license labels, learner notes, English for every title and description, an embedded font (no outside requests) and a phone-friendly pinned bar. Each run that adds or removes titles opens a review issue.
+Live at https://legendado.professorcdp.com/ since 18 Oct 2026 (the old professorcdp.github.io and jamminalley.github.io addresses forward there). The list rebuilds itself every Monday at 09:00 on Jim's Mac (since Dec 2026: RTP blocks GitHub's machines with a bot check, decision 0011), translates anything new and pushes; GitHub then publishes: about 660 titles in the azulejo look (light and dark, shared with NúmerosPT), American spelling, Portugal-only license labels, learner notes, English for every title and description, an embedded font (no outside requests) and a phone-friendly pinned bar. Each run that adds or removes titles opens a review issue.

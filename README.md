@@ -24,15 +24,28 @@ anyone else, and has no tracking.
 
 ## How it's built
 
-The list rebuilds itself every Monday. A GitHub Actions workflow
-([.github/workflows/site.yml](.github/workflows/site.yml)) runs the pipeline in
-[pipeline/](pipeline/), which:
+The list rebuilds itself every Monday at 09:00 **on Jim's Mac**, or when the Mac next wakes up
+if it was asleep or off. Since November 2026 RTP Play shows GitHub's data-center machines a
+bot-check page, so the catalog can only be read from a home connection
+([decision 0011](docs/decisions/0011-weekly-rebuild-on-jims-mac.md)). A launchd job runs
+[pipeline/tools/weekly_local.sh](pipeline/tools/weekly_local.sh), which runs the pipeline in
+[pipeline/](pipeline/) in its own copy of the repository, then commits and pushes the new list.
+The pipeline:
 
 1. lists every TV program in the RTP Play catalog;
 2. checks each one's latest episode for a caption track;
 3. sorts the titles into sections, using RTP's own tags plus a hand-kept list;
 4. translates new or changed text into English (through the Anthropic API);
-5. renders the page and the CSV, and publishes them to GitHub Pages.
+5. renders the page and the CSV.
+
+The push starts the GitHub Actions workflow ([.github/workflows/site.yml](.github/workflows/site.yml)),
+which renders and publishes the page to GitHub Pages and opens the weekly review issue. On
+Wednesdays the workflow checks that a rebuild arrived; if none has in 8 days it opens an issue.
+
+On the Mac: the log is `~/Library/Logs/rtp-legendado.log`; the Anthropic API key is in the
+Keychain (service `rtp-legendado-anthropic`), never in a file; the launchd job is
+`~/Library/LaunchAgents/com.professorcdp.rtp-legendado.weekly.plist` (a copy is in
+`pipeline/tools/`). A failed run opens a "Weekly rebuild FAILED" issue.
 
 Each run compares itself with the previous week's list, and refuses to publish if something
 looks broken (the list shrinking sharply, many titles sharing one description, or the

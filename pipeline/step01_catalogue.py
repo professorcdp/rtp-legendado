@@ -33,6 +33,7 @@ CATEGORIES = {
 
 ITEM_RE = re.compile(r'<a href="(/play/p(\d+)/[^"]*)" title="Aceder a ([^"]*)"')
 META_RE = re.compile(r'<meta content="([^"]*)"')
+BLOCKED = "RTP returned an empty catalog or a bot-check page"
 LIST_URL = ("/play/bg_l_pg/?listDate=&listQuery=&listProgram=&listcategory={cat}"
             "&listchannel=&listtype=recent&page={page}&type=tv")
 
@@ -50,6 +51,8 @@ def crawl_category(slug: str, cat_id: int, max_pages: int = 300):
     found = []
     for page in range(1, max_pages + 1):
         html_text = fetch(LIST_URL.format(cat=cat_id, page=page), use_cache=False)
+        if "Client Challenge" in html_text:        # RTP's bot check, served as 200 OK (issue #70)
+            raise SystemExit(f"{BLOCKED} ({slug}, page {page}: 'Client Challenge')")
         articles = html_text.split("<article")[1:]
         if not articles:
             break
@@ -89,6 +92,8 @@ def main():
     with ThreadPoolExecutor(max_workers=min(len(cats), WORKERS)) as ex:
         results = list(ex.map(lambda kv: crawl_category(*kv), cats.items()))
 
+    if not sum(len(items) for items in results):   # a silent block looks like this (#70, #71)
+        raise SystemExit(f"{BLOCKED}: 0 items in every category")
     for items in results:
         for it in items:
             rec = catalogue.setdefault(it["pid"], {
