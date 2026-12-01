@@ -270,3 +270,11 @@ Format:
 - **Did:** Re-ran the rebuild by hand (run 46670853681) after the scheduled one failed on 30 Nov (run 46449726469). It failed the same way: step01 got 0 items in every category, with no HTTP errors in the log. The same listing address answers normally from Jim's Mac, so RTP may be blocking GitHub's machines or sending them different pages. Stopped there, as instructed. The live site still shows the 23 Nov list.
 - **Issues:** commented on #70 (left open). Opened #71 (chore, priority: next): step01 should exit with "RTP returned an empty catalog" when the total is 0.
 - **Next:** decide how to handle RTP refusing GitHub's servers (a question for the advisor chat).
+
+## 2026-12-01 (#70 diagnosis)
+- **Did:** Diagnosed #70. No fix attempted.
+  - **From Jim's Mac:** step01 (pipeline headers, cache off) returns normal counts: 8,021 programs, 6,484 of them TV. The browser-User-Agent retry wasn't needed.
+  - **Temporary workflow `.github/workflows/diagnose-rtp.yml`** (run 46673046416, a GitHub machine in Boydton, Virginia, on Azure) fetched one listing page with the same headers. RTP returned 200 with a 3 KB "Client Challenge" page: a JavaScript bot check (assets under `/_fs-ch-…/`, cookie `_fs_ch_st_…` valid 10 s, served through Varnish), with no listing items.
+  - **Conclusion:** RTP now challenges data-center traffic but not Jim's home connection. Because the challenge comes back as 200, step01 sees empty categories (see #71).
+  - Findings posted on #70.
+- **Next:** decide on a way round this (a question for the advisor chat). Delete diagnose-rtp.yml once #70 is settled.
