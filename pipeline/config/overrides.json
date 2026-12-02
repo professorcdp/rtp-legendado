@@ -44,7 +44,10 @@
     "17253",
     "17296",
     "17297",
-    "17167"
+    "17167",
+    "7049",
+    "17431",
+    "17432"
   ],
   "international_documentary": [
     "17335",
@@ -116,7 +119,9 @@
     "17281",
     "17303",
     "16774",
-    "17322"
+    "17322",
+    "17423",
+    "17426"
   ],
   "language_and_literature": [
     "3144",
@@ -184,7 +189,9 @@
     "3477": "O Papa Que Veio do Sul: AI second pass, from RTP credits (2026-11-02): RTP production, report by Portuguese journalist Luís Baila",
     "10186": "Juventudes: AI second pass, from RTP credits (2026-11-02): RTP1 documentary directed by Pedro Clérigo, Portuguese subject on generations",
     "17099": "Evadidos: AI second pass, from RTP credits (2026-11-02): Labelled Séries Nacionais on RTP1",
-    "13094": "Ministério do Tempo: RTP's 2017 Portuguese remake (Iniziomedia; António Capelo, Mariana Monteiro; tagged Séries Nacionais), not the Spanish original"
+    "13094": "Ministério do Tempo: RTP's 2017 Portuguese remake (Iniziomedia; António Capelo, Mariana Monteiro; tagged Séries Nacionais), not the Spanish original",
+    "13685": "Alma Viva: confirmed Portuguese by Jim (2026-12-01 review, #72)",
+    "16687": "Grand Tour: confirmed Portuguese by Jim (2026-12-01 review, #72)"
   },
   "exclude_title_pattern": "Mensagem de Natal|Trailer|^Remo$|UTILIZAR FICHA",
   "min_subtitle_lines": 30

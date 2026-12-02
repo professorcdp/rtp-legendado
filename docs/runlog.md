@@ -301,3 +301,15 @@ Format:
   - **Test:** a manual run found 8,021 programs (6,484 TV), took 35 minutes and pushed 63aa52e. GitHub published it (run 46751454600) and opened review #72. The live site says "captions checked 01 Dec 2026", with 694 programs listed. The launchd job is loaded: its first start exited 0 with "not due".
 - **Issues:** closed #70 and #71. Review issue #72 is open.
 - **Next:** review #72. Watch next Monday's run, the first one started by launchd.
+
+## 2026-12-01 (reviews #69 and #72)
+- **What changed:**
+  - **overrides.json:**
+    - international_documentary: 17423 (A Maravilhosa Provença), 17426 (Mulheres Aventureiras de Bicicleta).
+    - foreign_fiction: 7049 (Silêncio), 17431 (A Arquiteta), 17432 (Um Dos Rapazes).
+    - confirmed_portuguese: 13685 (Alma Viva), 16687 (Grand Tour).
+    - All other titles in #72 (which includes all of #69's) are Portuguese or not in a checked section, so they are unchanged.
+  - **Applied without a rebuild:** GitHub can't fetch RTP any more, so the five section changes were written straight into the committed dataset.json (only the `s` field of those five rows changed; nothing contacted RTP). A manual "publish" run of the workflow then re-rendered and published it. Next Monday's Mac rebuild applies the same overrides from overrides.json.
+  - `tools/mark_reviewed.py --issue 69` and `--issue 72` added 26 ids to reviewed.json, for 824 in the baseline.
+- **Issues:** closed #69 and #72.
+- **Next:** watch next Monday's run, the first one started by launchd.
