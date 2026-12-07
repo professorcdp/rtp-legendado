@@ -27,9 +27,8 @@ import argparse
 import subprocess
 import sys
 import os
+import socket
 import time
-import urllib.error
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -49,25 +48,24 @@ STEPS = [
 ]
 
 
-API_STEPS = {"translate": "https://api.anthropic.com", "classify": "https://api.anthropic.com"}
+API_STEPS = {"translate": "api.anthropic.com", "classify": "api.anthropic.com"}
 
 
-def wait_for_network(url: str, limit: float) -> None:
-    """Before an API step: wait up to `limit` seconds for `url` to answer (the Mac may just
-    have woken up). Any HTTP answer, even an error status, means the network is up."""
+def wait_for_network(host: str, limit: float) -> None:
+    """Before an API step: wait up to `limit` seconds for `host` to accept a connection
+    (the Mac may just have woken up). A plain connection test: this Python may lack the
+    certificates for an HTTPS check (it did on Jim's Mac, issue #73)."""
     t0 = time.time()
     while True:
         try:
-            urllib.request.urlopen(url, timeout=10)
+            socket.create_connection((host, 443), timeout=10).close()
             return
-        except urllib.error.HTTPError:
-            return
-        except Exception as e:  # noqa: BLE001 - no network yet
+        except OSError as e:
             if time.time() - t0 > limit:
-                print(f"no network: {url} unreachable for {limit:.0f}s ({e}); carrying on", flush=True)
+                print(f"no network: {host} unreachable for {limit:.0f}s ({e}); carrying on", flush=True)
                 return
             if time.time() - t0 < 1:
-                print(f"waiting for the network ({url} unreachable: {e})", flush=True)
+                print(f"waiting for the network ({host} unreachable: {e})", flush=True)
             time.sleep(30)
 
 

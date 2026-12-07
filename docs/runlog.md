@@ -313,3 +313,17 @@ Format:
   - `tools/mark_reviewed.py --issue 69` and `--issue 72` added 26 ids to reviewed.json, for 824 in the baseline.
 - **Issues:** closed #69 and #72.
 - **Next:** watch next Monday's run, the first one started by launchd.
+
+## 2026-12-07 (Mac rebuild failed; clean-slate fix, #73)
+- **What happened:** the first launchd run (09:00) failed for two reasons.
+  - **It reused last week's working files.** The rebuild's own copy kept the uncommitted subtitles.json, rights.json, synopses.json, catalogue.json and dataset_draft.json, so step02 checked 29 programs ("6484 already done"). Steps 1-4 all resume from their own output (step01 even merges in old catalog entries). On GitHub every run started fresh.
+  - **The Mac slept mid-run.** The power log shows "Clamshell Sleep" on battery at 09:06 (the lid was closed), so episode coverage took 7,000 s. At 11:03 there was no network: translate failed, the push failed, and the log wrongly said gh wasn't logged in. Nothing was published, so the live site kept the 1 Dec list.
+- **Fix (weekly_local.sh, run_all.py):**
+  - Each run starts like a fresh checkout. `git clean -fdx -e pipeline/data/cache` clears every uncommitted file except the HTTP cache, and cache entries older than a day are deleted (they expire after 24 h anyway, as on GitHub).
+  - `caffeinate -dims -w $$` keeps the Mac awake for the whole script. It can't stop the sleep forced by closing the lid on battery: the run pauses until the Mac wakes. README asks for the lid to be open on Monday mornings.
+  - run_all waits up to an hour (RTP_NET_WAIT) for api.anthropic.com before translate and classify. The push waits up to an hour for GitHub and retries 3 times.
+  - When GitHub can't be reached, the log says "no network" (not "gh not logged in") and a "RTP list rebuild failed, see log" notification shows on the Mac.
+  - The network check was first written as an HTTPS request. The rebuild's Python lacks the certificates for that, so it waited a needless hour in the test run. It is now a plain connection test, verified with the venv Python.
+- **Test:** a manual run from a clean slate took 11:35 to 14:52 and logged "checking 6498 programmes (0 already done)". It found 8,036 programs (6,498 TV) and went from 694 to 691 titles. The lid was closed at 12:24 and the run carried on after wake. GitHub published it (run 47916311104): the live site says "captions checked 07 Dec 2026", with 691 rows in the CSV. Review issue #74 opened.
+- **Issues:** closed #73. Review #74 is open.
+- **Next:** review #74. Next Monday's launchd run is the first with the fix.
