@@ -15,7 +15,16 @@
 #   pipeline/tools/weekly_local.sh --if-due   # only if no rebuild since the last Monday 09:00 (launchd)
 #
 # Output goes to ~/Library/Logs/rtp-legendado.log. On failure it opens (or comments
-# on) a "Weekly rebuild FAILED" issue assigned to jamminalley, like the old workflow.
+# on) a "Weekly rebuild FAILED" issue assigned to jamminalley, like the old workflow;
+# if GitHub can't be reached it shows a notification on the Mac instead.
+#
+# Each run starts like a fresh GitHub checkout (issue #73): every uncommitted file is
+# cleared except the HTTP cache, whose entries expire after 24 hours as before.
+# Otherwise steps 1-4 resume from last week's working files and check almost nothing.
+#
+# The Mac is kept awake for the whole run (caffeinate -dims). That can't stop the
+# sleep forced by closing the lid on battery: the run then pauses until the Mac
+# wakes, and waits up to an hour for the network before the API steps and the push.
 
 set -uo pipefail
 export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
@@ -43,6 +52,23 @@ if ! mkdir "$LOCK" 2>/dev/null; then
 fi
 trap 'rmdir "$LOCK" 2>/dev/null' EXIT
 
+# Keep the Mac awake until this script exits: display, idle, disk and (on power) system sleep
+caffeinate -dims -w $$ &
+
+net_ok() { curl -sfI --max-time 10 https://api.github.com >/dev/null; }
+# wait_net SECONDS: wait for GitHub to answer; false if it never does
+wait_net() {
+  local until=$(( $(date +%s) + $1 ))
+  net_ok && return 0
+  say "no network; waiting up to $(( $1 / 60 )) minutes"
+  while [ "$(date +%s)" -lt "$until" ]; do
+    sleep 30
+    net_ok && { say "network is back"; return 0; }
+  done
+  return 1
+}
+notify() { osascript -e "display notification \"$1\" with title \"RTP Legendado\"" || true; }
+
 fail() {
   say "FAILED: $*"
   local week_ago open body
@@ -58,9 +84,14 @@ $(tail -n 25 "$LOG" | sed 's/sk-ant-[A-Za-z0-9_-]*/[key]/g')
 
 ### What to do
 Open the advisor chat for rtp-legendado in VS Code and say: 'Look at the failed weekly rebuild'. It will read the log and draft a fix for the coder."
+  if ! wait_net 600; then
+    say "no network: cannot reach GitHub to open the FAILED issue"
+    notify "RTP list rebuild failed, see log"
+    exit 1
+  fi
   if [ "$(gh api user --jq .login 2>/dev/null)" != "$GH_ACCOUNT" ]; then
     say "gh is not logged in as $GH_ACCOUNT; cannot open the FAILED issue"
-    osascript -e 'display notification "Weekly rebuild failed; see ~/Library/Logs/rtp-legendado.log" with title "RTP Legendado"' || true
+    notify "RTP list rebuild failed, see log"
     exit 1
   fi
   open=$(gh issue list --repo "$GH_REPO" --state open --search 'in:title "Weekly rebuild FAILED"' \
@@ -76,16 +107,13 @@ Open the advisor chat for rtp-legendado in VS Code and say: 'Look at the failed 
 
 say "=== weekly rebuild starting ($*)"
 
-# Just after login or wake the network may not be up yet: wait up to 5 minutes
-for _ in $(seq 30); do
-  curl -sfI --max-time 5 https://github.com >/dev/null && break
-  sleep 10
-done
+# Just after login or wake the network may not be up yet
+wait_net 3600 || { say "no network: GitHub unreachable for an hour; not starting"; notify "RTP list rebuild failed, see log"; exit 1; }
 
 # 1. gh must be the business account before anything is pushed or posted
 [ "$(gh api user --jq .login 2>/dev/null)" = "$GH_ACCOUNT" ] || {
   say "gh is not logged in as $GH_ACCOUNT"
-  osascript -e 'display notification "gh is not logged in as jamminalley" with title "RTP Legendado rebuild"' || true
+  notify "RTP list rebuild failed, see log"
   exit 1
 }
 
@@ -109,31 +137,39 @@ if [ "${1:-}" = "--if-due" ]; then
   say "due: last rebuild ${last:-never}, last Monday $last_monday"
 fi
 
-# 4. Python environment (created once)
+# 4. Start like a fresh checkout: clear every uncommitted file (subtitles, rights,
+#    synopses, catalogue, drafts...) except the HTTP cache, then drop cache entries
+#    past their 24-hour life (issue #73)
+git clean -fdxq -e pipeline/data/cache || fail "could not clear last run's working files"
+find pipeline/data/cache -type f -mtime +1 -delete 2>/dev/null
+say "cleared last run's working files; $(find pipeline/data/cache -type f 2>/dev/null | wc -l | tr -d ' ') cached pages kept"
+
+# 5. Python environment (created once)
 if [ ! -x "$VENV/bin/python" ]; then
   "$BASE_PYTHON" -m venv "$VENV" || fail "could not create the Python environment"
 fi
 "$VENV/bin/python" -m pip install --quiet --disable-pip-version-check -r pipeline/requirements.txt \
   || fail "could not install the Python packages"
 
-# 5. API key from the Keychain
+# 6. API key from the Keychain
 ANTHROPIC_API_KEY=$(security find-generic-password -s "$KEYCHAIN_SERVICE" -a "$USER" -w 2>/dev/null) \
   || fail "no API key in the Keychain (service $KEYCHAIN_SERVICE); see README"
 export ANTHROPIC_API_KEY RTP_TRANSLATE_MODEL=claude-sonnet-5-5
 export RTP_WORKERS=4 RTP_DELAY=0.2             # keep at 4 or below: RTP slows down silently (GOTCHAS.md)
+export RTP_NET_WAIT=3600                        # run_all waits up to an hour for the network before API steps
 
-# 6. Rebuild, keeping the Mac awake (-i idle sleep, -s system sleep on power)
+# 7. Rebuild
 cd pipeline
 TMP=$(mktemp -d)
 cp data/dataset.json "$TMP/previous.json"
 say "running the pipeline"
-caffeinate -i -s "$VENV/bin/python" run_all.py || fail "the pipeline stopped (see the log above)"
+"$VENV/bin/python" run_all.py || fail "the pipeline stopped (see the log above)"
 
-# 7. The same checks the workflow runs; a bad list is never pushed
+# 8. The same checks the workflow runs; a bad list is never pushed
 "$VENV/bin/python" report_changes.py "$TMP/previous.json" --out "$TMP/changes.md" \
   || fail "the new list failed a safety check (see the log above)"
 
-# 8. Commit and push; the push starts the publish workflow
+# 9. Commit and push; the push starts the publish workflow
 day=$(date -u +%Y-%m-%d)
 git add data/dataset.json data/translations.json data/build_info.json data/seen.json \
         data/coverage.json data/classify.json data/pulled.json
@@ -143,5 +179,11 @@ if git diff --cached --quiet; then
 fi
 git -c user.name="rtp-legendado bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
   commit --quiet -m "Weekly rebuild of the list ($day)" || fail "could not commit"
-git pull --quiet --rebase -X theirs origin main && git push --quiet origin HEAD:main || fail "could not push to GitHub"
+pushed=""
+for _ in 1 2 3; do
+  wait_net 3600 || break
+  git pull --quiet --rebase -X theirs origin main && git push --quiet origin HEAD:main && { pushed=1; break; }
+  sleep 60
+done
+[ -n "$pushed" ] || { net_ok && fail "could not push to GitHub"; fail "no network: could not push to GitHub"; }
 say "pushed: Weekly rebuild of the list ($day); GitHub now publishes and opens the review issue"

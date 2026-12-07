@@ -45,7 +45,12 @@ Wednesdays the workflow checks that a rebuild arrived; if none has in 8 days it 
 On the Mac: the log is `~/Library/Logs/rtp-legendado.log`; the Anthropic API key is in the
 Keychain (service `rtp-legendado-anthropic`), never in a file; the launchd job is
 `~/Library/LaunchAgents/com.professorcdp.rtp-legendado.weekly.plist` (a copy is in
-`pipeline/tools/`). A failed run opens a "Weekly rebuild FAILED" issue.
+`pipeline/tools/`). A failed run opens a "Weekly rebuild FAILED" issue, or, if GitHub
+can't be reached, shows a "RTP list rebuild failed, see log" notification on the Mac.
+Each run starts from a clean slate, like the old GitHub runs: only the committed data and a
+24-hour page cache carry over. The script keeps the Mac awake while it runs, but closing the
+lid on battery still puts it to sleep; the run then pauses and carries on when the Mac wakes
+(waiting up to an hour for the network). On Monday mornings, leave the lid open, ideally plugged in.
 
 Each run compares itself with the previous week's list, and refuses to publish if something
 looks broken (the list shrinking sharply, many titles sharing one description, or the

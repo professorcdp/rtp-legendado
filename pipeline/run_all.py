@@ -15,7 +15,9 @@
     step 7  render           index.html + csv
 
 Every step is resumable and caches its HTTP calls, so re-running after a failure
-is cheap. A full cold run takes about 30 minutes of mostly-waiting on GitHub
+is cheap. Resuming also means a step skips anything its output file already
+holds, so a weekly rebuild must start without the uncommitted working files
+(weekly_local.sh clears them; issue #73). A full cold run takes about 30 minutes of mostly-waiting on GitHub
 Actions at the default politeness settings (about 2 hours from a home
 connection in September 2026).
 """
@@ -24,7 +26,10 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import os
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -44,6 +49,28 @@ STEPS = [
 ]
 
 
+API_STEPS = {"translate": "https://api.anthropic.com", "classify": "https://api.anthropic.com"}
+
+
+def wait_for_network(url: str, limit: float) -> None:
+    """Before an API step: wait up to `limit` seconds for `url` to answer (the Mac may just
+    have woken up). Any HTTP answer, even an error status, means the network is up."""
+    t0 = time.time()
+    while True:
+        try:
+            urllib.request.urlopen(url, timeout=10)
+            return
+        except urllib.error.HTTPError:
+            return
+        except Exception as e:  # noqa: BLE001 - no network yet
+            if time.time() - t0 > limit:
+                print(f"no network: {url} unreachable for {limit:.0f}s ({e}); carrying on", flush=True)
+                return
+            if time.time() - t0 < 1:
+                print(f"waiting for the network ({url} unreachable: {e})", flush=True)
+            time.sleep(30)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="", help="start at this step name")
@@ -61,6 +88,8 @@ def main():
         if args.no_translate and name == "classify":
             cmd = cmd + ["--no-api"]
         print(f"\n=== {name} ===", flush=True)
+        if name in API_STEPS and not args.no_translate:
+            wait_for_network(API_STEPS[name], float(os.environ.get("RTP_NET_WAIT", "0")))
         t0 = time.time()
         r = subprocess.run(cmd, cwd=ROOT)
         if r.returncode:
