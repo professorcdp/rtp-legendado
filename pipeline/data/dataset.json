@@ -1,10 +1,58 @@
 [
 {
 "s": "docs",
+"n": "Jovens Cientistas da Gorongosa",
+"u": "https://www.rtp.pt/play/p8775/e972471/jovens-cientistas-da-gorongosa",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 5,
+"c": "RTP África",
+"x": "Parque Nacional da Gorongosa - (Compacto de 45´) - Turma 2018-2020 - Mestrado em Biologia e Conservação",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+1,
+5
+],
+"ne": "Young Scientists of Gorongosa",
+"xe": "Gorongosa National Park - (45-minute compilation) - Class of 2018-2020 - Master's in Biology and Conservation",
+"fs": "2026-12-07"
+},
+{
+"s": "docs",
+"n": "ScienceCast",
+"u": "https://www.rtp.pt/play/p17213/e972481/sciencecast",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 9,
+"c": "RTP2",
+"x": "Uma conversa com ciência onde o conhecimento ganha voz e se transforma em diálogo…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+7,
+9
+],
+"ne": "ScienceCast",
+"xe": "A conversation with science, where knowledge finds its voice and becomes dialogue…",
+"fs": "2026-10-10"
+},
+{
+"s": "docs",
 "n": "Hora dos Portugueses",
-"u": "https://www.rtp.pt/play/p16132/e970815/hora-dos-portugueses",
-"d": "28 nov. 2026",
-"dk": "20261128",
+"u": "https://www.rtp.pt/play/p16132/e972458/hora-dos-portugueses",
+"d": "05 dez. 2026",
+"dk": "20261205",
 "e": 12,
 "c": "RTP Mundo",
 "x": "A portugalidade sob diferentes olhares.",
@@ -35,12 +83,60 @@
 }
 ],
 "cov": [
-8,
+9,
 10
 ],
 "ne": "The Portuguese Hour",
 "xe": "Portuguese identity seen from different points of view.",
 "fs": "2026-09-11"
+},
+{
+"s": "docs",
+"n": "As Maçãs Azuis",
+"u": "https://www.rtp.pt/play/p14236/e972337/as-macas-azuis",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 1,
+"c": "RTP2",
+"x": "Edila Gaitonde deixa a ilha do Faial, nos Açores, em 1943, para estudar piano em Lisboa, onde conhece o seu futuro marido, Pundalik Gaitonde, médico",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Blue Apples",
+"xe": "Edila Gaitonde leaves the island of Faial, in the Azores, in 1943 to study piano in Lisbon, where she meets her future husband, Pundalik Gaitonde, a doctor",
+"fs": "2026-12-07"
+},
+{
+"s": "docs",
+"n": "A Dinastia Nehru-Gandhi: A Índia a Qualquer Preço",
+"u": "https://www.rtp.pt/play/p17471/e971736/a-dinastia-nehru-gandhi-a-india-a-qualquer-preco",
+"d": "03 dez. 2026",
+"dk": "20261203",
+"e": 1,
+"c": "RTP2",
+"x": "Um Longo Combate - As vicissitudes desta família contam as transformações da Índia moderna, mas também os amores e as lutas que conferem a esta l",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Nehru-Gandhi Dynasty: India at Any Price",
+"xe": "A Long Struggle - The ups and downs of this family tell the story of modern India's transformations, but also the loves and struggles that give this l…",
+"fs": "2026-12-07"
 },
 {
 "s": "docs",
@@ -64,32 +160,8 @@
 ],
 "ne": "Border Stories of Trás-os-Montes",
 "xe": "The Beginning of the Escape - In 1936, the Spanish Civil War breaks the isolation of the villages of Vinhais. Republican refugees cross the border in search of…",
+"grace": "2026-12-01",
 "fs": "2026-12-01"
-},
-{
-"s": "docs",
-"n": "ScienceCast",
-"u": "https://www.rtp.pt/play/p17213/e969308/sciencecast",
-"d": "22 nov. 2026",
-"dk": "20261122",
-"e": 7,
-"c": "RTP2",
-"x": "Nina Costa - A Natureza Inspira, o Design Transforma - Neste episódio do ScienceCast, recebemos Nina Costa, investigadora do ID+, Instituto de Invest",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-6,
-7
-],
-"ne": "ScienceCast",
-"xe": "Nina Costa - Nature Inspires, Design Transforms - In this episode of ScienceCast, we welcome Nina Costa, a researcher at ID+, Institute of Research…",
-"grace": "2026-11-23",
-"fs": "2026-10-10"
 },
 {
 "s": "docs",
@@ -113,54 +185,6 @@
 ],
 "ne": "The Sound of Lisbon",
 "xe": "\"The Sound of Lisbon\" is a documentary directed by the musician Carlos Martins (Nischo, Creative Projects and Sounds of the Lusophone World) about listening in order to understand…",
-"fs": "2026-11-23"
-},
-{
-"s": "intl",
-"n": "Mulheres Aventureiras de Bicicleta",
-"u": "https://www.rtp.pt/play/p17426/e969168/les-aventurieres-du-velo",
-"d": "21 nov. 2026",
-"dk": "20261121",
-"e": 1,
-"c": "RTP2",
-"x": "Desde o final do século XIX até à Segunda Guerra Mundial, a bicicleta acompanhou a emancipação feminina, desafiando as convenções sociais e a r",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Adventurous Women on Bicycles",
-"xe": "From the late 19th century until World War II, the bicycle accompanied women's emancipation, challenging social conventions and the…",
-"fs": "2026-11-23"
-},
-{
-"s": "intl",
-"n": "A Maravilhosa Provença",
-"u": "https://www.rtp.pt/play/p17423/e968461/fabuleuse-provence",
-"d": "18 nov. 2026",
-"dk": "20261118",
-"e": 1,
-"c": "RTP2",
-"x": "Como era a Provença antes da chegada dos primeiros seres humanos? Como é que as pessoas conquistaram este território para nele viverem? Para o desc",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "The Marvelous Provence",
-"xe": "What was Provence like before the arrival of the first human beings? How did people conquer this territory in order to live in it? To discover…",
 "fs": "2026-11-23"
 },
 {
@@ -234,30 +258,6 @@
 "ne": "Education: The Challenge of Higher Education in Portugal",
 "xe": "In a globalized world undergoing rapid technological change, having knowledge is essential to a country's strength and competitiveness. But in the case…",
 "fs": "2026-11-16"
-},
-{
-"s": "docs",
-"n": "Sopro - A Transformação do Vidro",
-"u": "https://www.rtp.pt/play/p16448/e965124/sopro-a-transformacao-do-vidro",
-"d": "04 nov. 2026",
-"dk": "20261104",
-"e": 1,
-"c": "RTP2",
-"x": "Lux - Martinho Pita é um arquiteto que se dedica atualmente ao design de candeeiros, dando primazia aos processos artesanais e manufaturados. Desde s",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-3,
-4
-],
-"ne": "Breath - The Transformation of Glass",
-"xe": "Lux - Martinho Pita is an architect who currently devotes himself to lamp design, giving priority to artisanal and handmade processes. Since …",
-"fs": "2026-10-10"
 },
 {
 "s": "docs",
@@ -5656,43 +5656,23 @@
 },
 {
 "s": "film",
-"n": "Sul",
-"u": "https://www.rtp.pt/play/p6242/e970750/sul",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 2,
-"c": "RTP Memória",
-"x": "Humberto decide continuar a investigar por conta própria, mas a Alice recusa-se a ajudá-lo. Matilha tenta, enfim, um emprego legítimo. A solução ",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"ne": "South",
-"xe": "Humberto decides to keep investigating on his own, but Alice refuses to help him. Matilha finally tries a legitimate job. The solution…",
-"fs": "2026-09-11"
-},
-{
-"s": "foreign",
-"n": "Silêncio",
-"u": "https://www.rtp.pt/play/p7049/e970896/silencio",
-"d": "29 nov. 2026",
-"dk": "20261129",
+"n": "Amo-te Imenso",
+"u": "https://www.rtp.pt/play/p16248/e971272/amo-te-imenso",
+"d": "01 dez. 2026",
+"dk": "20261201",
 "e": 1,
 "c": "RTP1",
-"x": "Portugal, 1633. Quando a Companhia de Jesus recebe a notícia de que o missionário Cristóvão Ferreira teria renunciado publicamente à Fé Cristã,",
+"x": "Fábio, um brasileiro reservado que foge a todos os estereótipos, vem passar um semestre à romântica e multicultural Lisboa. Depressa conhece um gr",
 "xs": 0,
 "note": "",
 "tag": "",
-"r": 0,
-"ok": 0,
+"r": 1,
+"ok": 1,
 "pt": 0,
 "more": [],
-"ne": "Silence",
-"xe": "Portugal, 1633. When the Society of Jesus receives word that the missionary Cristóvão Ferreira has reportedly publicly renounced the Christian faith,…",
-"fs": "2026-12-01"
+"ne": "I Love You So Much",
+"xe": "Fábio, a reserved Brazilian who defies all stereotypes, comes to spend a semester in romantic, multicultural Lisbon. He soon meets a gr…",
+"fs": "2026-12-07"
 },
 {
 "s": "film",
@@ -5853,26 +5833,6 @@
 "ne": "A Life of Waiting",
 "xe": "'Uma Vida à Espera' is the story of a man. Or two. A father who leaves home taking only the mailbox and a suitcase with him. He sits on some st…",
 "fs": "2026-09-11"
-},
-{
-"s": "film",
-"n": "Pixote, a Lei do Mais Fraco",
-"u": "https://www.rtp.pt/play/p8563/e964519/pixote-a-lei-do-mais-fraco",
-"d": "01 nov. 2026",
-"dk": "20261101",
-"e": 1,
-"c": "Pixote",
-"x": "Filme do cineasta argentino, naturalizado brasileiro, Héctor Babenco, inspirado no livro 'Infância dos Mortos' de José Louzeiro, sobre um rapaz que",
-"xs": 0,
-"note": "",
-"tag": "Brazilian Portuguese",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"ne": "Pixote: The Law of the Weakest",
-"xe": "A film by Argentine-born, naturalized Brazilian filmmaker Héctor Babenco, inspired by the book 'Infância dos Mortos' by José Louzeiro, about a boy who…",
-"fs": "2026-11-02"
 },
 {
 "s": "film",
@@ -6972,6 +6932,78 @@
 },
 {
 "s": "foreign",
+"n": "A Arquiteta",
+"u": "https://www.rtp.pt/play/p17431/e966906/a-arquiteta",
+"d": "30 nov. 2026",
+"dk": "20261130",
+"e": 4,
+"c": "Originais RTP Play",
+"x": "A Arquiteta - Julie recebe a totalidade do prémio monetário do concurso e consegue o empréstimo de que precisa. Ao sair do escritório, encontra Ka",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "The Architect",
+"xe": "The Architect - Julie receives the full prize money from the competition and gets the loan she needs. As she leaves the office, she runs into Ka…",
+"fs": "2026-12-01"
+},
+{
+"s": "foreign",
+"n": "Silêncio",
+"u": "https://www.rtp.pt/play/p7049/e970896/silencio",
+"d": "29 nov. 2026",
+"dk": "20261129",
+"e": 1,
+"c": "RTP1",
+"x": "Portugal, 1633. Quando a Companhia de Jesus recebe a notícia de que o missionário Cristóvão Ferreira teria renunciado publicamente à Fé Cristã,",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Silence",
+"xe": "Portugal, 1633. When the Society of Jesus receives word that the missionary Cristóvão Ferreira has reportedly publicly renounced the Christian faith,…",
+"fs": "2026-12-01"
+},
+{
+"s": "foreign",
+"n": "Um Dos Rapazes",
+"u": "https://www.rtp.pt/play/p17432/e967441/um-dos-rapazes",
+"d": "26 nov. 2026",
+"dk": "20261126",
+"e": 4,
+"c": "Originais RTP Play",
+"x": "Lau sente-se exposto e sozinho. William quer dar uma lição a Aksel por os ter denunciado e convence Lau a participar. O plano deverá ser posto em p",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "One of the Boys",
+"xe": "Lau feels exposed and alone. William wants to teach Aksel a lesson for reporting them and convinces Lau to take part. The plan is set to be put in p…",
+"fs": "2026-12-01"
+},
+{
+"s": "foreign",
 "n": "Nenhum Anjo",
 "u": "https://www.rtp.pt/play/p17422/e966608/nenhum-anjo",
 "d": "16 nov. 2026",
@@ -7651,10 +7683,41 @@
 },
 {
 "s": "fun",
+"n": "O Preço Certo",
+"u": "https://www.rtp.pt/play/p17275/e972374/o-preco-certo",
+"d": "04 dez. 2026",
+"dk": "20261204",
+"e": 12,
+"c": "RTP1",
+"x": "No \"Preço Certo\", as emoções são garantidas!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p15334/e971739/o-preco-certo",
+"d": "03 dez. 2026",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+6,
+10
+],
+"ne": "The Price Is Right",
+"xe": "On \"O Preço Certo\", emotions are guaranteed!",
+"fs": "2026-09-11"
+},
+{
+"s": "fun",
 "n": "Gabinete de Curiosidades",
-"u": "https://www.rtp.pt/play/p17324/e971217/gabinete-de-curiosidades",
-"d": "01 dez. 2026",
-"dk": "20261201",
+"u": "https://www.rtp.pt/play/p17324/e971975/gabinete-de-curiosidades",
+"d": "04 dez. 2026",
+"dk": "20261204",
 "e": 12,
 "c": "RTP2",
 "x": "Porque só a curiosidade mata a ignorância…",
@@ -7666,7 +7729,7 @@
 "pt": 0,
 "more": [],
 "cov": [
-9,
+6,
 10
 ],
 "ne": "Cabinet of Curiosities",
@@ -7675,13 +7738,13 @@
 },
 {
 "s": "fun",
-"n": "O Preço Certo",
-"u": "https://www.rtp.pt/play/p17275/e971062/o-preco-certo",
-"d": "28 nov. 2026",
-"dk": "20261128",
+"n": "Tonight Show By Night",
+"u": "https://www.rtp.pt/play/p17164/e971757/tonight-show-by-night",
+"d": "03 dez. 2026",
+"dk": "20261203",
 "e": 11,
 "c": "RTP1",
-"x": "No \"Preço Certo\", as emoções são garantidas!",
+"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
 "xs": 1,
 "note": "",
 "tag": "",
@@ -7690,12 +7753,12 @@
 "pt": 0,
 "more": [],
 "cov": [
-4,
+8,
 10
 ],
-"ne": "The Price Is Right",
-"xe": "On \"O Preço Certo\", emotions are guaranteed!",
-"fs": "2026-10-12"
+"ne": "Tonight Show By Night",
+"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!",
+"fs": "2026-10-10"
 },
 {
 "s": "fun",
@@ -7720,30 +7783,6 @@
 "ne": "At Amália's House: World Fado Day - Special from the Assembly of the Republic",
 "xe": "Original title: At Amália's House World Fado Day - Special from the Assembly of the Republic…",
 "fs": "2026-12-01"
-},
-{
-"s": "fun",
-"n": "Tonight Show By Night",
-"u": "https://www.rtp.pt/play/p17164/e970202/tonight-show-by-night",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 10,
-"c": "RTP1",
-"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-7,
-10
-],
-"ne": "Tonight Show By Night",
-"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!",
-"fs": "2026-10-10"
 },
 {
 "s": "fun",
@@ -8624,12 +8663,6 @@
 "d": "27 dez. 2023",
 "r": 0,
 "pt": 1
-},
-{
-"u": "https://www.rtp.pt/play/p16125/e970241/janela-indiscreta",
-"d": "25 nov. 2026",
-"r": 0,
-"pt": 1
 }
 ],
 "cov": [
@@ -8721,11 +8754,90 @@
 },
 {
 "s": "intl",
+"n": "Castelos do Ar",
+"u": "https://www.rtp.pt/play/p16838/e972589/castelos-do-ar",
+"d": "07 dez. 2026",
+"dk": "20261207",
+"e": 6,
+"c": "RTP2",
+"x": "França - França conta com mais de 40 000 castelos. Desde antigas fortalezas que remontam ao século XI até castelos de montanha e palácios de cont",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p17135/e969410/castelos-do-ar",
+"d": "23 nov. 2026",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+5,
+5
+],
+"ne": "Castles in the Air",
+"xe": "France - France has more than 40,000 castles. From ancient fortresses dating back to the 11th century to mountain castles and palaces of cont…",
+"fs": "2026-09-11"
+},
+{
+"s": "intl",
+"n": "Ecos da História",
+"u": "https://www.rtp.pt/play/p15400/e972601/ecos-da-historia",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 4,
+"c": "RTP2",
+"x": "Tito e Estaline: Da Harmonia ao Ódio - Embora em 1945 Estaline tenha imposto a sua liderança sobre o mundo socialista, este mecanismo bem oleado rap",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+3,
+4
+],
+"ne": "Echoes of History",
+"xe": "Tito and Stalin: From Harmony to Hatred - Although in 1945 Stalin had imposed his leadership over the socialist world, this well-oiled machine quickly…",
+"fs": "2026-11-02"
+},
+{
+"s": "intl",
+"n": "Como o Dinheiro Moldou o Mundo",
+"u": "https://www.rtp.pt/play/p16694/e971717/como-o-dinheiro-moldou-o-mundo",
+"d": "03 dez. 2026",
+"dk": "20261203",
+"e": 5,
+"c": "RTP2",
+"x": "A Era dos Impérios - A partir do século IV a.C., os grandes impérios utilizaram a moeda como combustível para a sua expansão. Esta nova era come�",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+5,
+5
+],
+"ne": "How Money Shaped the World",
+"xe": "The Age of Empires - Starting in the 4th century BC, great empires used coins as fuel for their expansion. This new era beg…",
+"fs": "2026-09-11"
+},
+{
+"s": "intl",
 "n": "Do Rio ao Mar",
 "u": "https://www.rtp.pt/play/p17371/e970732/do-rio-ao-mar",
 "d": "28 nov. 2026",
 "dk": "20261128",
-"e": 2,
+"e": 1,
 "c": "RTP1",
 "x": "Tamisa - François Pécheux navega pelo rio Tamisa, desde a sua nascente, junto à fronteira com o País de Gales, até à foz no Mar do Norte, passan",
 "xs": 0,
@@ -8769,61 +8881,6 @@
 },
 {
 "s": "intl",
-"n": "Como o Dinheiro Moldou o Mundo",
-"u": "https://www.rtp.pt/play/p16694/e970180/como-o-dinheiro-moldou-o-mundo",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 4,
-"c": "RTP2",
-"x": "E o Homem Inventou a Moeda - Inventada há 2700 anos e intimamente ligada ao destino de impérios e guerras, a moeda mudou profundamente o curso das c",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "How Money Shaped the World",
-"xe": "And Man Invented Coinage - Invented 2,700 years ago and closely tied to the fate of empires and wars, coinage profoundly changed the course of civilizations…",
-"fs": "2026-09-11"
-},
-{
-"s": "intl",
-"n": "Castelos do Ar",
-"u": "https://www.rtp.pt/play/p17135/e969410/castelos-do-ar",
-"d": "23 nov. 2026",
-"dk": "20261123",
-"e": 6,
-"c": "RTP2",
-"x": "Alemanha - A Alemanha tem mais de 20.000 castelos e palácios dentro das suas fronteiras. Esta viagem levar-nos-á desde as montanhas do sul até às ",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p16838/e940985/castelos-do-ar",
-"d": "07 jul. 2026",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-6,
-6
-],
-"ne": "Castles in the Air",
-"xe": "Germany - Germany has more than 20,000 castles and palaces within its borders. This journey will take us from the mountains of the south to the…",
-"fs": "2026-09-11"
-},
-{
-"s": "intl",
 "n": "Shakespeare: A Ascensão de um Génio",
 "u": "https://www.rtp.pt/play/p15140/e969311/shakespeare-a-ascensao-de-um-genio",
 "d": "22 nov. 2026",
@@ -8845,6 +8902,54 @@
 "ne": "Shakespeare: The Rise of a Genius",
 "xe": "Shakespeare's life and legacy are threatened when the Gunpowder Plot reveals a secret he has tried to hide all his life: his family…",
 "fs": "2026-11-02"
+},
+{
+"s": "intl",
+"n": "Mulheres Aventureiras de Bicicleta",
+"u": "https://www.rtp.pt/play/p17426/e969168/les-aventurieres-du-velo",
+"d": "21 nov. 2026",
+"dk": "20261121",
+"e": 1,
+"c": "RTP2",
+"x": "Desde o final do século XIX até à Segunda Guerra Mundial, a bicicleta acompanhou a emancipação feminina, desafiando as convenções sociais e a r",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Adventurous Women on Bicycles",
+"xe": "From the late 19th century until World War II, the bicycle accompanied women's emancipation, challenging social conventions and the…",
+"fs": "2026-11-23"
+},
+{
+"s": "intl",
+"n": "A Maravilhosa Provença",
+"u": "https://www.rtp.pt/play/p17423/e968461/fabuleuse-provence",
+"d": "18 nov. 2026",
+"dk": "20261118",
+"e": 1,
+"c": "RTP2",
+"x": "Como era a Provença antes da chegada dos primeiros seres humanos? Como é que as pessoas conquistaram este território para nele viverem? Para o desc",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Marvelous Provence",
+"xe": "What was Provence like before the arrival of the first human beings? How did people conquer this territory in order to live in it? To discover…",
+"fs": "2026-11-23"
 },
 {
 "s": "intl",
@@ -8941,31 +9046,6 @@
 "ne": "Iberia: A Land of Passions",
 "xe": "According to several sociological studies, Spain is the most passionate country in the world. Its wildlife also seems to experience love in the same way…",
 "fs": "2026-10-10"
-},
-{
-"s": "intl",
-"n": "Ecos da História",
-"u": "https://www.rtp.pt/play/p15400/e964879/ecos-da-historia",
-"d": "03 nov. 2026",
-"dk": "20261103",
-"e": 2,
-"c": "RTP2",
-"x": "Mustafa Kemal: Crepúsculo de um Império - Mustapha Kemal, apelidado de Ataturk (o pai dos turcos), conseguiu subjugar o Império Otomano onde os Est",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Echoes of History",
-"xe": "Mustafa Kemal: Twilight of an Empire - Mustapha Kemal, nicknamed Ataturk (the father of the Turks), managed to subdue the Ottoman Empire, where the Un…",
-"grace": "2026-11-18",
-"fs": "2026-11-02"
 },
 {
 "s": "intl",
@@ -9428,30 +9508,6 @@
 ],
 "ne": "Secrets of Great British Houses and Gardens",
 "xe": "A mysterious portrait of a servant reveals its secrets and two rare hidden treasures are brought back into the light of day.",
-"fs": "2026-09-11"
-},
-{
-"s": "intl",
-"n": "Uma Vida em Dez Imagens",
-"u": "https://www.rtp.pt/play/p16964/e952137/uma-vida-em-dez-imagens",
-"d": "07 set. 2026",
-"dk": "20260907",
-"e": 1,
-"c": "RTP2",
-"x": "Nelson Mandela - A imagem de Nelson Mandela é famosa em todo o mundo. No entanto, apenas um punhado de fotografias icónicas e instantâneos privados",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "A Life in Ten Pictures",
-"xe": "Nelson Mandela - The image of Nelson Mandela is famous all over the world. However, only a handful of iconic photographs and private snapshots…",
 "fs": "2026-09-11"
 },
 {
@@ -10056,10 +10112,82 @@
 },
 {
 "s": "kids",
+"n": "As Aventuras de Lia - O Senhor da Palha",
+"u": "https://www.rtp.pt/play/zigzag/p17486/e972579/as-aventuras-de-lia",
+"d": "07 dez. 2026",
+"dk": "20261207",
+"e": 0,
+"c": "As Aventuras de Lia",
+"x": "Uma viagem ao mundo da Idade Média, repleta de aventura, humor, amizade e personagens inesquecíveis! Lia é uma jovem corajosa, astuta e irreverente que vive na Cidade da Névoa, uma cidade medieval. Ágil e destemida, tanto é capaz de saltar de telhado em telhado como de se disfarçar de princesa para cumprir as suas missões. Ao lado dos seus inseparáveis companheiros - um cavaleiro trapalhão, um bob…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+6
+],
+"ne": "The Adventures of Lia - The Straw Lord",
+"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship, and unforgettable characters! Lia is a brave, cunning, and irreverent young woman who lives in the City of Mist, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a bob…",
+"fs": "2026-12-01"
+},
+{
+"s": "kids",
+"n": "Mush-Mush e os Mushimelos",
+"u": "https://www.rtp.pt/play/zigzag/p17466/e972575/mush-mush-e-os-mushimelos",
+"d": "07 dez. 2026",
+"dk": "20261207",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Mush-Mush e os Mushimelos estão de volta para novas aventuras repletas de humor no seu maravilhoso mundo mágico! Numa pequena aldeia, no coração de uma floresta tranquila, Mush-Mush e os Mushimelos exploram e descobrem como a vida pode ser divertida e cheia de surpresas. Rodeados por uma comunidade acolhedora de todas as idades, formas e cores, vão aprender a conhecer-se melhor, a desenvolver os s…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+6,
+8
+],
+"ne": "Mush-Mush and the Mushimals",
+"xe": "Mush-Mush and the Mushimals are back for new adventures full of humor in their wonderful magical world! In a small village in the heart of a peaceful forest, Mush-Mush and the Mushimals explore and discover how life can be fun and full of surprises. Surrounded by a welcoming community of all ages, shapes, and colors, they learn to get to know each other better, to develop their…",
+"fs": "2026-12-01"
+},
+{
+"s": "kids",
+"n": "O Refúgio da Audrey",
+"u": "https://www.rtp.pt/play/zigzag/p13603/e972763/audreys-shelter",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Audrey's Sanctuary",
+"xe": "Join the adventure! This is Audrey's sanctuary! Audrey, an 8-year-old girl, lives in a sanctuary for endangered species run by her family. She knows from experience that running a wildlife sanctuary is not an easy task, but she knows it's well worth it! All it takes is a little empathy and a great sense of humor. From figuring out how to make a baby rhino happy to…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
 "n": "Power Players",
-"u": "https://www.rtp.pt/play/zigzag/p9395/e971095/power-players",
-"d": "12 dez. 2026",
-"dk": "20261212",
+"u": "https://www.rtp.pt/play/zigzag/p9395/e972760/power-players",
+"d": "06 dez. 2026",
+"dk": "20261206",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Axel consegue fazer uma coisa que muitos meninos também gostariam: consegue transformar-se num mini super-herói! Axel é um menino de 9 anos que pode transformar-se num brinquedo vivo! Com a sua impressionante altura de brinquedo de 20 cm, este mini super-herói lidera um esquadrão de coloridos brinquedos animados!",
@@ -10080,12 +10208,91 @@
 },
 {
 "s": "kids",
-"n": "A Minha Lancheira",
+"n": "Nefertine no Nilo",
+"u": "https://www.rtp.pt/play/zigzag/p11658/e972766/nefertine-no-nilo",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Nefertine é uma menina cheia de coragem e curiosidade e vive grandes aventuras com o seu melhor amigo Piramsés e a gata Micerina Nefertine é uma menina de oito anos que vive no antigo Egito e é dotada de uma curiosidade e coragem inesgotáveis. Ela aspira ser a primeira escriba mulher na história do Egito e está constantemente a registar as suas excitantes aventuras no seu papiro-diário. De vez em…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+9,
+10
+],
+"ne": "Nefertine on the Nile",
+"xe": "Nefertine is a girl full of courage and curiosity who has great adventures with her best friend Piramsés and the cat Micerina. Nefertine is an eight-year-old girl who lives in ancient Egypt and has endless curiosity and courage. She aspires to be the first female scribe in Egyptian history and is constantly recording her exciting adventures in her papyrus diary. From time to…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Leo da Vinci",
+"u": "https://www.rtp.pt/play/zigzag/p15890/e972768/leo-da-vinci",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Leo da Vinci",
+"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Sim, Eu Consigo",
+"u": "https://www.rtp.pt/play/zigzag/p17172/e971690/sim-eu-consigo",
+"d": "03 dez. 2026",
+"dk": "20261203",
+"e": 11,
+"c": "Sim",
+"x": "Crianças e jovens de diversos países narram a sua vida e dizem quais são os seus sonhos Conjunto de documentários de vários países em que crianças e jovens narram a sua vida e se propõem a cumprir um desafio. Ao longo de cada documentário ficamos a saber onde vivem, como é a sua família e quais são os seus sonhos.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p15582/e896171/sim-eu-consigo",
+"d": "16 dez. 2025",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+9,
+10
+],
+"ne": "Yes, I Can",
+"xe": "Children and young people from different countries tell the story of their lives and say what their dreams are. A set of documentaries from several countries in which children and young people tell their stories and set themselves a challenge. Throughout each documentary we find out where they live, what their family is like and what their dreams are.",
+"fs": "2026-09-11"
+},
+{
+"s": "kids",
+"n": "A Minha Lancheira - A Minha Lancheira do Frasco, Frasquinho, Frascão",
 "u": "https://www.rtp.pt/play/zigzag/p17159/e971185/a-minha-lancheira",
 "d": "01 dez. 2026",
 "dk": "20261201",
 "e": 0,
-"c": "RTP Zig Zag",
+"c": "A Minha Lancheira",
 "x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
 "xs": 1,
 "note": "",
@@ -10098,33 +10305,9 @@
 9,
 10
 ],
-"ne": "My Lunchbox",
-"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural, spontaneous language, from child to child…",
+"ne": "My Lunchbox - My Jar, Little Jar, Big Jar Lunchbox",
+"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With spontaneous language, from kid to kid…",
 "fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "As Aventuras de Lia",
-"u": "https://www.rtp.pt/play/zigzag/p17486/e971191/as-aventuras-de-lia",
-"d": "01 dez. 2026",
-"dk": "20261201",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Uma viagem ao mundo da Idade Média, repleta de aventura, humor, amizade e personagens inesquecíveis! Lia é uma jovem corajosa, astuta e irreverente que vive na Cidade da Névoa, uma cidade medieval. Ágil e destemida, tanto é capaz de saltar de telhado em telhado como de se disfarçar de princesa para cumprir as suas missões. Ao lado dos seus inseparáveis companheiros - um cavaleiro trapalhão, um bob…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "The Adventures of Lia",
-"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship, and unforgettable characters! Lia is a brave, clever, and irreverent young woman who lives in the Mist City, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a jest…",
-"fs": "2026-12-01"
 },
 {
 "s": "kids",
@@ -10148,37 +10331,7 @@
 ],
 "ne": "Weather Hunters",
 "xe": "Discover with Lily Hunter, an eight-year-old meteorology genius, the fascinating world of weather in an adventure full of science, humor, and discoveries. Created by American weather presenter Al Roker, this series follows Lily Hunter, an eight-year-old meteorology genius, and her curious family as they explore the fascinating world of weather, from familiar phenomena like rain…",
-"fs": "2026-12-01"
-},
-{
-"s": "kids",
-"n": "Mush-Mush e os Mushimelos",
-"u": "https://www.rtp.pt/play/zigzag/p17466/e971177/mush-mush-e-os-mushimelos",
-"d": "01 dez. 2026",
-"dk": "20261201",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Mush-Mush e os Mushimelos estão de volta para novas aventuras repletas de humor no seu maravilhoso mundo mágico! Numa pequena aldeia, no coração de uma floresta tranquila, Mush-Mush e os Mushimelos exploram e descobrem como a vida pode ser divertida e cheia de surpresas. Rodeados por uma comunidade acolhedora de todas as idades, formas e cores, vão aprender a conhecer-se melhor, a desenvolver os s…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/zigzag/p9737/e971070/mush-mush-e-the-mushables",
-"d": "29 nov. 2026",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-2,
-4
-],
-"ne": "Mush-Mush and the Mushimals",
-"xe": "Mush-Mush and the Mushimals are back for new adventures full of humor in their wonderful magical world! In a small village in the heart of a peaceful forest, Mush-Mush and the Mushimals explore and discover how life can be fun and full of surprises. Surrounded by a welcoming community of all ages, shapes, and colors, they learn to get to know each other better, to develop their…",
+"grace": "2026-12-01",
 "fs": "2026-12-01"
 },
 {
@@ -10207,30 +10360,6 @@
 },
 {
 "s": "kids",
-"n": "Vizinhos da Realeza",
-"u": "https://www.rtp.pt/play/zigzag/p13602/e970852/vizinhos-da-realeza",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "A Princesa Stella acaba de receber a melhor notícia de todas! Devido aos danos causados ??por uma inundação no castelo, a família real terá de mudar de residência. A Rainha Kat vê esta situação como a oportunidade perfeita para se modernizar. De acordo com o lema real do Rei Bob, \"Mais perto das pessoas\", eles decidem morar numa casa normal num subúrbio comum. É hora de mostrar ao povo que a famíl…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-6,
-6
-],
-"ne": "Royal Neighbors",
-"xe": "Princess Stella has just received the best news of all! Due to damage caused by a flood in the castle, the royal family will have to move house. Queen Kat sees this situation as the perfect opportunity to modernise. In keeping with King Bob's royal motto, \"Closer to the people\", they decide to live in an ordinary house in an ordinary suburb. It's time to show the people that the fam…",
-"fs": "2026-10-11"
-},
-{
-"s": "kids",
 "n": "As Aventuras de Ladybug em Xangai: A Lenda da LadyDragão",
 "u": "https://www.rtp.pt/play/zigzag/p14210/e970857/as-aventuras-de-ladybug-em-xangai-a-lenda-da-ladydragao",
 "d": "29 nov. 2026",
@@ -10255,102 +10384,6 @@
 },
 {
 "s": "kids",
-"n": "Nefertine no Nilo",
-"u": "https://www.rtp.pt/play/zigzag/p11658/e971113/nefertine-no-nilo",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Nefertine é uma menina cheia de coragem e curiosidade e vive grandes aventuras com o seu melhor amigo Piramsés e a gata Micerina Nefertine é uma menina de oito anos que vive no antigo Egito e é dotada de uma curiosidade e coragem inesgotáveis. Ela aspira ser a primeira escriba mulher na história do Egito e está constantemente a registar as suas excitantes aventuras no seu papiro-diário. De vez em…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-7,
-10
-],
-"ne": "Nefertine on the Nile",
-"xe": "Nefertine is a girl full of courage and curiosity who has great adventures with her best friend Piramsés and the cat Micerina. Nefertine is an eight-year-old girl who lives in ancient Egypt and has endless curiosity and courage. She aspires to be the first female scribe in Egyptian history and is constantly recording her exciting adventures in her papyrus diary. From time to…",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "Leo da Vinci",
-"u": "https://www.rtp.pt/play/zigzag/p15890/e971111/leo-da-vinci",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Leo da Vinci",
-"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "O Refúgio da Audrey",
-"u": "https://www.rtp.pt/play/zigzag/p13603/e971104/audreys-shelter",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Audrey's Sanctuary",
-"xe": "Join the adventure! This is Audrey's sanctuary! Audrey, an 8-year-old girl, lives in a sanctuary for endangered species run by her family. She knows from experience that running a wildlife sanctuary is not an easy task, but she knows it's well worth it! All it takes is a little empathy and a great sense of humor. From figuring out how to make a baby rhino happy to…",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "Pompon, O Pequeno Urso",
-"u": "https://www.rtp.pt/play/zigzag/p14751/e971080/pompon-o-pequeno-urso",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "Pompon",
-"x": "Pompon é um ursinho de 6 anos travesso, alegre e brincalhão, com um talento incrível e precioso Na idade de um ursinho de pelúcia, Pompon tem 6 anos. Ele é travesso, alegre e brincalhão, mas acima de tudo, tem um talento incrível e precioso que faz a alegria da sua melhor amiga Rita e dos seus pais: ele sabe fazer algo extraordinário com algo comum... Graças às mil reviravoltas que a sua imaginaçã…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "Pompon, the Little Bear",
-"xe": "Pompon is a mischievous, cheerful and playful 6-year-old little bear with an incredible and precious talent. At teddy bear age, Pompon is 6 years old. He is mischievous, cheerful and playful, but above all, he has an incredible and precious talent that brings joy to his best friend Rita and her parents: he can make something extraordinary out of something ordinary... Thanks to the countless twists his imaginatio…",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
 "n": "Nova Iorque, Heróis Unidos",
 "u": "https://www.rtp.pt/play/zigzag/p14215/e970683/miraculous-world-nova-iorque-herois-unidos",
 "d": "28 nov. 2026",
@@ -10372,61 +10405,6 @@
 "ne": "New York, United Heroes",
 "xe": "Ladybug and Cat Noir embark on a special mission where they discover the power of unity and friendship in the fight against evil. Marinette's class travels to New York, the city of superheroes, for French-American friendship week. Ladybug asks Cat Noir to look after Paris, but when Marinette convinces Gabriel to let his son travel with his classmates, Adrien finds himself with a problem on his hands.…",
 "fs": "2026-12-01"
-},
-{
-"s": "kids",
-"n": "Jasmine e Jambo",
-"u": "https://www.rtp.pt/play/p13503/e970380/jasmine-e-jambo",
-"d": "27 nov. 2026",
-"dk": "20261127",
-"e": 4,
-"c": "RTP2",
-"x": "Jasmine e Jambo são loucos por música…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "Jasmine and Jambo",
-"xe": "Jasmine and Jambo are crazy about music…",
-"fs": "2026-09-11"
-},
-{
-"s": "kids",
-"n": "Sim, Eu Consigo",
-"u": "https://www.rtp.pt/play/zigzag/p17172/e970160/sim-eu-consigo",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 11,
-"c": "Sim",
-"x": "Crianças e jovens de diversos países narram a sua vida e dizem quais são os seus sonhos Conjunto de documentários de vários países em que crianças e jovens narram a sua vida e se propõem a cumprir um desafio. Ao longo de cada documentário ficamos a saber onde vivem, como é a sua família e quais são os seus sonhos.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p15582/e896171/sim-eu-consigo",
-"d": "16 dez. 2025",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-8,
-9
-],
-"ne": "Yes, I Can",
-"xe": "Children and young people from different countries tell the story of their lives and say what their dreams are. A set of documentaries from several countries in which children and young people tell their stories and set themselves a challenge. Throughout each documentary we find out where they live, what their family is like and what their dreams are.",
-"fs": "2026-09-11"
 },
 {
 "s": "kids",
@@ -10502,12 +10480,12 @@
 },
 {
 "s": "kids",
-"n": "O Leonel das Moscas",
+"n": "O Leonel das Moscas - Adeus, Alberto",
 "u": "https://www.rtp.pt/play/zigzag/p13864/e969400/o-leonel-das-moscas",
 "d": "23 nov. 2026",
 "dk": "20261123",
 "e": 0,
-"c": "RTP Zig Zag",
+"c": "O Leonel das Moscas",
 "x": "Acompanha as aventuras de Leonel, uma mosca doméstica e filho do meio de muitos irmãos. Lloyd mora com os seus pais, a sua irmãzinha e os seus irmãos larvas dentro de um compostor a que chamam lar. Leonel e a sua irmãzinha vivem grandes aventuras com os seus amigos ao explorar o estranho mundo para lá do compostor, onde não faltam lições para Lloyd aprender... Quase!",
 "xs": 1,
 "note": "",
@@ -10520,8 +10498,8 @@
 10,
 10
 ],
-"ne": "Leonel the Fly",
-"xe": "Follow the adventures of Leonel, a housefly and the middle child of many siblings. Lloyd lives with his parents, his little sister and his larva brothers inside a compost bin they call home. Leonel and his little sister have great adventures with their friends as they explore the strange world beyond the compost bin, where there are plenty of lessons for Lloyd to learn... Almost!",
+"ne": "Leonel the Fly - Goodbye, Alberto",
+"xe": "Follow the adventures of Leonel, a housefly and the middle child of many siblings. Lloyd lives with his parents, his little sister, and his larva brothers inside a compost bin they call home. Leonel and his little sister have great adventures with their friends as they explore the strange world beyond the compost bin, where there is no shortage of lessons for Lloyd to learn... Almost!",
 "fs": "2026-10-10"
 },
 {
@@ -10818,30 +10796,6 @@
 ],
 "ne": "Anselmo Wannabe - The Teacher",
 "xe": "Anselmo is going to explore all sorts of jobs and have lots of adventures and comic mishaps. Letizia, who always has the right answer, puts her hand straight up. The teacher's finger moves along the children until it points at a terrified \"Anselmo!\". Anselmo is a 10-year-old boy in his final year of primary school. This is the age of that fateful question: \"What do you want to be when you grow up?",
-"fs": "2026-09-11"
-},
-{
-"s": "kids",
-"n": "Mune, O Guardião da Lua",
-"u": "https://www.rtp.pt/play/zigzag/p5708/e935553/mune-guardiao-lua",
-"d": "07 jun. 2026",
-"dk": "20260607",
-"e": 0,
-"c": "Mune",
-"x": "Um filme de animação para toda a família realizado por Alexandre Heboyan e Benoît Philippon Num mundo mítico, Mune, com uma faceta um pouco selvagem, é nomeado contra a sua vontade, guardião da lua. O seu trabalho é trazer a noite e tomar conta do mundo dos sonhos. Mas uma série de desastres, uns atrás de outros, dá a oportunidade ao guardião da escuridão, de roubar o sol. Com a ajuda de Sohone, o…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Mune: Guardian of the Moon",
-"xe": "An animated film for the whole family directed by Alexandre Heboyan and Benoît Philippon In a mythical world, Mune, who has a somewhat wild streak, is named guardian of the moon against his will. His job is to bring the night and to look after the world of dreams. But a series of disasters, one after another, gives the guardian of darkness the chance to steal the sun. With the help of Sohone, the…",
 "fs": "2026-09-11"
 },
 {
@@ -11754,10 +11708,34 @@
 },
 {
 "s": "mag",
+"n": "Negócio Fechado",
+"u": "https://www.rtp.pt/play/p17246/e972620/negocio-fechado",
+"d": "07 dez. 2026",
+"dk": "20261207",
+"e": 12,
+"c": "RTP1",
+"x": "Cada objeto tem uma história, cada história tem um valor e cada negociação pode acabar num Negócio Fechado…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+4,
+10
+],
+"ne": "Deal Closed",
+"xe": "Every object has a story, every story has a value, and every negotiation can end in a Closed Deal…",
+"fs": "2026-10-20"
+},
+{
+"s": "mag",
 "n": "Faça Chuva Faça Sol",
-"u": "https://www.rtp.pt/play/p16210/e970818/faca-chuva-faca-sol",
-"d": "28 nov. 2026",
-"dk": "20261128",
+"u": "https://www.rtp.pt/play/p16210/e972462/faca-chuva-faca-sol",
+"d": "05 dez. 2026",
+"dk": "20261205",
 "e": 12,
 "c": "RTP2",
 "x": "10 temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro…",
@@ -11787,6 +11765,61 @@
 ],
 "ne": "Come Rain or Shine",
 "xe": "The 10th season of the program that opens up our horizons to a new view of rural life and the economy of the future…",
+"fs": "2026-09-11"
+},
+{
+"s": "mag",
+"n": "Primeira Pessoa",
+"u": "https://www.rtp.pt/play/p16274/e971869/primeira-pessoa",
+"d": "02 dez. 2026",
+"dk": "20261202",
+"e": 13,
+"c": "RTP1",
+"x": "Abordagens distintas e plurais de diferentes figuras da nossa sociedade com Fátima Campos Ferreira…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p14571/e909804/primeira-pessoa",
+"d": "28 jan. 2026",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p12800/e827882/primeira-pessoa",
+"d": "05 fev. 2025",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p11167/e831338/primeira-pessoa",
+"d": "22 nov. 2023",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p8971/e830131/primeira-pessoa",
+"d": "21 fev. 2022",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p7801/e829765/primeira-pessoa",
+"d": "24 mai. 2021",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+10,
+10
+],
+"ne": "First Person",
+"xe": "Distinct and varied perspectives from different figures in our society, with Fátima Campos Ferreira…",
 "fs": "2026-09-11"
 },
 {
@@ -11836,86 +11869,6 @@
 "ne": "Part of Us",
 "xe": "The lives and stories of eight immigrants who chose Portugal to live and work…",
 "fs": "2026-10-10"
-},
-{
-"s": "mag",
-"n": "Negócio Fechado",
-"u": "https://www.rtp.pt/play/p17246/e967283/negocio-fechado",
-"d": "13 nov. 2026",
-"dk": "20261113",
-"e": 12,
-"c": "RTP1",
-"x": "Cada objeto tem uma história, cada história tem um valor e cada negociação pode acabar num Negócio Fechado…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-4,
-10
-],
-"ne": "Deal Closed",
-"xe": "Every object has a story, every story has a value, and every negotiation can end in a Closed Deal…",
-"grace": "2026-11-16",
-"fs": "2026-10-20"
-},
-{
-"s": "mag",
-"n": "Primeira Pessoa",
-"u": "https://www.rtp.pt/play/p16274/e967026/primeira-pessoa",
-"d": "11 nov. 2026",
-"dk": "20261111",
-"e": 13,
-"c": "RTP1",
-"x": "Abordagens distintas e plurais de diferentes figuras da nossa sociedade com Fátima Campos Ferreira…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p14571/e909804/primeira-pessoa",
-"d": "28 jan. 2026",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p12800/e827882/primeira-pessoa",
-"d": "05 fev. 2025",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p11167/e831338/primeira-pessoa",
-"d": "22 nov. 2023",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p8971/e830131/primeira-pessoa",
-"d": "21 fev. 2022",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p7801/e829765/primeira-pessoa",
-"d": "24 mai. 2021",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-10,
-10
-],
-"ne": "First Person",
-"xe": "Distinct and varied perspectives from different figures in our society, with Fátima Campos Ferreira…",
-"fs": "2026-09-11"
 },
 {
 "s": "mag",
@@ -13618,6 +13571,109 @@
 },
 {
 "s": "nature",
+"n": "Brasil - A Floresta Atlântica",
+"u": "https://www.rtp.pt/play/p16577/e972324/brasil-a-floresta-atlantica",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 1,
+"c": "RTP2",
+"x": "O estado da Bahia, no Brasil, abriga uma floresta muito menos conhecida que a Amazónia: a Mata Atlântica. Densa e húmida, estende-se ao longo do oc",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Brazil - The Atlantic Forest",
+"xe": "The state of Bahia, in Brazil, is home to a forest far less well known than the Amazon: the Atlantic Forest. Dense and humid, it stretches along the oc…",
+"fs": "2026-12-07"
+},
+{
+"s": "nature",
+"n": "Montado - O Bosque do Lince Ibérico",
+"u": "https://www.rtp.pt/play/p13812/e972355/montado-o-bosque-do-lince-iberico",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 1,
+"c": "RTP1",
+"x": "Existe um bosque ancestral na Península Ibérica que conserva uma biodiversidade extraordinária: é o Montado. Na Idade Média as comunidades rurais",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p12698/e970994/montado-o-bosque-do-lince-iberico",
+"d": "28 nov. 2026",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+1,
+1
+],
+"ne": "Montado - The Forest of the Iberian Lynx",
+"xe": "There is an ancient forest in the Iberian Peninsula that preserves extraordinary biodiversity: the Montado. In the Middle Ages, rural communities…",
+"fs": "2026-09-11"
+},
+{
+"s": "nature",
+"n": "Os Estreitos do Mundo",
+"u": "https://www.rtp.pt/play/p17069/e971995/os-estreitos-do-mundo",
+"d": "04 dez. 2026",
+"dk": "20261204",
+"e": 3,
+"c": "RTP2",
+"x": "Gibraltar - Um Refúgio às Portas do Mediterrâneo - Situado entre África e a Europa, o Estreito de Gibraltar liga o Mediterrâneo ao Atlântico. Es",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+3,
+3
+],
+"ne": "The World's Straits",
+"xe": "Gibraltar - A Refuge at the Gates of the Mediterranean - Located between Africa and Europe, the Strait of Gibraltar connects the Mediterranean to the Atlantic. It…",
+"fs": "2026-09-11"
+},
+{
+"s": "nature",
+"n": "Habitat",
+"u": "https://www.rtp.pt/play/p14791/e971683/habitat",
+"d": "03 dez. 2026",
+"dk": "20261203",
+"e": 2,
+"c": "RTP2",
+"x": "Rios - Neste episódio, viajamos pelos Rios de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação com a nature",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "Habitat",
+"xe": "Rivers - In this episode, we travel along the rivers of Portugal, where we meet three different people who passionately live their relationship with nature…",
+"fs": "2026-09-11"
+},
+{
+"s": "nature",
 "n": "Hokkaido - As Terras Selvagens do Japão",
 "u": "https://www.rtp.pt/play/p17443/e970873/hokkaido-as-terras-selvagens-do-japao",
 "d": "29 nov. 2026",
@@ -13638,30 +13694,6 @@
 ],
 "ne": "Hokkaido - The Wild Lands of Japan",
 "xe": "In the distant Far East, Japan is a unique and fascinating country, with landscapes of striking beauty that recall the prints of…",
-"fs": "2026-12-01"
-},
-{
-"s": "nature",
-"n": "Montado - O Bosque do Lince Ibérico",
-"u": "https://www.rtp.pt/play/p12698/e970994/montado-o-bosque-do-lince-iberico",
-"d": "28 nov. 2026",
-"dk": "20261128",
-"e": 1,
-"c": "RTP2",
-"x": "Existe um bosque ancestral na Península Ibérica que conserva uma biodiversidade extraordinária: é o Montado. Na Idade Média as comunidades rurais",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Montado - The Forest of the Iberian Lynx",
-"xe": "There is an ancient forest in the Iberian Peninsula that preserves extraordinary biodiversity: the Montado. In the Middle Ages, rural communities…",
 "fs": "2026-12-01"
 },
 {
@@ -13687,30 +13719,6 @@
 "ne": "Eurodyssey: Europe by Waterways",
 "xe": "From the English Channel to the Black Sea, we cross Europe by kayak, meeting those who fight for the survival of our waterways. They are…",
 "fs": "2026-12-01"
-},
-{
-"s": "nature",
-"n": "Habitat",
-"u": "https://www.rtp.pt/play/p14791/e970155/habitat",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 2,
-"c": "RTP2",
-"x": "Costa - Neste episódio, viajamos pela Costa de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação com a natur",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Habitat",
-"xe": "Coast - In this episode, we travel along the coast of Portugal, where we meet three different people who passionately live their relationship with nature…",
-"fs": "2026-09-11"
 },
 {
 "s": "nature",
@@ -13974,30 +13982,6 @@
 ],
 "ne": "China's Wild Secrets",
 "xe": "An extraordinary journey through China's majestic National Parks in a 5-episode documentary series…",
-"fs": "2026-09-11"
-},
-{
-"s": "nature",
-"n": "Os Estreitos do Mundo",
-"u": "https://www.rtp.pt/play/p17069/e958187/os-estreitos-do-mundo",
-"d": "04 out. 2026",
-"dk": "20261004",
-"e": 4,
-"c": "RTP2",
-"x": "Pas-de-Calais: Uma Passagem em Perpétuo Movimento - O estreito de Pas-de-Calais, ou estreito de Dover, liga o Mar do Norte ao Atlântico e separa o R",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "The World's Straits",
-"xe": "Pas-de-Calais: A Passage in Perpetual Motion - The Strait of Pas-de-Calais, or Strait of Dover, connects the North Sea to the Atlantic and separates the U…",
 "fs": "2026-09-11"
 },
 {
@@ -15067,9 +15051,9 @@
 {
 "s": "series",
 "n": "A Escrava Isaura",
-"u": "https://www.rtp.pt/play/p16884/e971240/a-escrava-isaura",
-"d": "01 dez. 2026",
-"dk": "20261201",
+"u": "https://www.rtp.pt/play/p16884/e972618/a-escrava-isaura",
+"d": "07 dez. 2026",
+"dk": "20261207",
 "e": 6,
 "c": "RTP1",
 "x": "Remake da novela que marcou a televisão portuguesa. Uma jovem escrava luta pela liberdade e pelo amor num mundo marcado pela injustiça, paixão e poder…",
@@ -15086,6 +15070,85 @@
 ],
 "ne": "Isaura the Slave Girl",
 "xe": "A remake of the soap opera that left its mark on Portuguese television. A young enslaved woman fights for freedom and for love in a world shaped by injustice, passion and power…",
+"fs": "2026-09-11"
+},
+{
+"s": "series",
+"n": "Sul",
+"u": "https://www.rtp.pt/play/p6242/e972380/sul",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 3,
+"c": "RTP Memória",
+"x": "Uma série de investigação policial baseada na crise financeira do país, realizada por Ivo M. Ferreira…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+3,
+3
+],
+"ne": "South",
+"xe": "A police investigation series based on the country's financial crisis, directed by Ivo M. Ferreira…",
+"fs": "2026-09-11"
+},
+{
+"s": "series",
+"n": "O Grito",
+"u": "https://www.rtp.pt/play/p15937/e970119/o-grito",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 7,
+"c": "RTP1",
+"x": "Suspense e emoção numa série que aprofunda as fragilidades humanas…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+7,
+7
+],
+"ne": "The Scream",
+"xe": "Suspense and emotion in a series that delves into human frailties…",
+"fs": "2026-10-26"
+},
+{
+"s": "series",
+"n": "Ruído",
+"u": "https://www.rtp.pt/play/p17247/e971256/ruido",
+"d": "01 dez. 2026",
+"dk": "20261201",
+"e": 9,
+"c": "RTP1",
+"x": "O regime caiu. Livres da prisão e da clandestinidade, o grupo percebe o sucesso que os seus sketches tiveram um pouco por todo o país. A…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p14914/e859592/ruido",
+"d": "25 jun. 2025",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+9,
+9
+],
+"ne": "Noise",
+"xe": "The regime has fallen. Free from prison and from hiding, the group realizes how successful their sketches were all over the country. The…",
 "fs": "2026-09-11"
 },
 {
@@ -15111,109 +15174,6 @@
 "ne": "Leonor, Marchioness of Alorna",
 "xe": "Inspired by the best-seller by Maria João Lopo de Carvalho, the series brings to life the story of a woman ahead of her time…",
 "fs": "2026-11-16"
-},
-{
-"s": "foreign",
-"n": "A Arquiteta",
-"u": "https://www.rtp.pt/play/p17431/e966906/a-arquiteta",
-"d": "30 nov. 2026",
-"dk": "20261130",
-"e": 4,
-"c": "Originais RTP Play",
-"x": "Série norueguesa de 4 episódios que acompanha Julie, uma jovem arquiteta que propõe transformar parques de estacionamento subterrâneos em habitações, numa sátira de humor negro sobre a crise da habitação e o futuro das cidades.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "The Architect",
-"xe": "A 4-episode Norwegian series that follows Julie, a young architect who proposes turning underground parking garages into housing, in a dark-humor satire about the housing crisis and the future of cities.",
-"fs": "2026-12-01"
-},
-{
-"s": "series",
-"n": "O Grito",
-"u": "https://www.rtp.pt/play/p15937/e970118/o-grito",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 6,
-"c": "RTP1",
-"x": "Suspense e emoção numa série que aprofunda as fragilidades humanas…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-6,
-6
-],
-"ne": "The Scream",
-"xe": "Suspense and emotion in a series that delves into human frailties…",
-"fs": "2026-10-26"
-},
-{
-"s": "foreign",
-"n": "Um Dos Rapazes",
-"u": "https://www.rtp.pt/play/p17432/e967441/um-dos-rapazes",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 4,
-"c": "Originais RTP Play",
-"x": "Série juvenil dinamarquesa de 4 episódios que acompanha Lau, um jovem tímido que, durante um acampamento de rapazes, enfrenta a pressão dos colegas e descobre sentimentos inesperados por outro rapaz.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "One of the Boys",
-"xe": "A 4-episode Danish youth series that follows Lau, a shy young man who, during a boys' camp, faces pressure from his peers and discovers unexpected feelings for another boy.",
-"fs": "2026-12-01"
-},
-{
-"s": "series",
-"n": "Ruído",
-"u": "https://www.rtp.pt/play/p17247/e969665/ruido",
-"d": "24 nov. 2026",
-"dk": "20261124",
-"e": 8,
-"c": "RTP1",
-"x": "O regime caiu. Livres da prisão e da clandestinidade, o grupo percebe o sucesso que os seus sketches tiveram um pouco por todo o país. A…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p14914/e859592/ruido",
-"d": "25 jun. 2025",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-8,
-8
-],
-"ne": "Noise",
-"xe": "The regime has fallen. Free from prison and from hiding, the group realizes how successful their sketches were all over the country. The…",
-"fs": "2026-09-11"
 },
 {
 "s": "series",
@@ -15286,30 +15246,6 @@
 "ne": "If I Want To, I'll Cry",
 "xe": "Series directed by Carolina Aguiar, featuring Filipa Saavedra, Francisco Pereira de Almeida, Lúcia Moniz, Inês Sá Frias...",
 "fs": "2026-10-19"
-},
-{
-"s": "series",
-"n": "O Pátio da Saudade",
-"u": "https://www.rtp.pt/play/p16367/e958477/o-patio-da-saudade",
-"d": "06 out. 2026",
-"dk": "20261006",
-"e": 1,
-"c": "RTP1",
-"x": "Uma minissérie de Leonel Vieira com Sara Matos, Ana Guiomar, Manuel Marques, José Pedro Vasconcelos, José Raposo, Gilmário Vemba, Alexandra Lencastre e Aldo Lima…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "The Courtyard of Longing",
-"xe": "A miniseries by Leonel Vieira starring Sara Matos, Ana Guiomar, Manuel Marques, José Pedro Vasconcelos, José Raposo, Gilmário Vemba, Alexandra Lencastre and Aldo Lima…",
-"fs": "2026-10-10"
 },
 {
 "s": "series",

@@ -3715,5 +3715,59 @@
 "evidence": "Título Original: RTP Play; Realização: Manuel Pureza; Produção: Coyote Vadio; Música: Artur Guimarães, Rui Melo; Ano: 2026; Duração: 30; RTP labels: 16, Séries Nacionais; Part of: Rir é o melhor remédio, Séries nacionais",
 "model": "claude-sonnet-5-5",
 "date": "2026-12-01"
+},
+"8775:c4958fc415fd": {
+"pid": "8775",
+"n": "Jovens Cientistas da Gorongosa",
+"verdict": "portuguese",
+"reason": "Gorongosa (Mozambique), RTP África; Lusophone setting, Portuguese-language biology programme despite 'foreign acquisition' credit label",
+"evidence": "Produção: RTP - Aquisição de Programas Estrangeiros; Ano: 2020; RTP labels: Todos, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
+},
+"17213:1fedbae40d73": {
+"pid": "17213",
+"n": "ScienceCast",
+"verdict": "portuguese",
+"reason": "Talk show produced by Portuguese company PlaySolutions Audiovisuais on RTP2",
+"evidence": "Título Original: ScienceCast; Produção: PlaySolutions Audiovisuais; Ano: 2026; Duração: 35; RTP labels: Todos, Talk-Shows; Part of: Talk-Shows",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
+},
+"14236:dcac51e3169a": {
+"pid": "14236",
+"n": "As Maçãs Azuis",
+"verdict": "portuguese",
+"reason": "Portuguese director Ricardo Leite, Azorean subject, Red Desert production",
+"evidence": "Intérpretes: Edila Gaitonde; Realização: Ricardo Leite; Produção: Red Desert; Autoria: Argumento: Ricardo Leite; Música: Alban Berg e Haydn; Ano: 2024; Duração: 82; RTP labels: Todos, Documentários; Part of: Documentários de Personalidades de Portugal e do Mundo",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
+},
+"17471:e49d75f46145": {
+"pid": "17471",
+"n": "A Dinastia Nehru-Gandhi: A Índia a Qualquer Preço",
+"verdict": "foreign",
+"reason": "French original (Cinétévé, ARTE France), director Karim Miské",
+"evidence": "Título Original: La Dynastie Nehru-Gandhi: La Inde à tout Prix; Realização: Karim Miské; Produção: Cinétévé, ARTE France; Autoria: Autoria: Karim Miské; Música: Samuel Hirsch; Ano: 2025; Duração: 53; RTP labels: Todos, Documentários; Part of: Documentários de Personalidades de Portugal e do Mundo",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
+},
+"16248:53e6d235fef3": {
+"pid": "16248",
+"n": "Amo-te Imenso",
+"verdict": "portuguese",
+"reason": "Set in Lisbon, Portuguese director and cast despite 'Cinema Internacional' tag",
+"evidence": "Intérpretes: Guilherme Gorski, Filipa Pinto, Júlia Palha, Sónia Balacó, Rafael Canedo, Inês Sá Frias; Realização: Hermano Moreira; Autoria: Juliana Calejan; Ano: 2024; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
+},
+"6242:b0b94baa1b1b": {
+"pid": "6242",
+"n": "Sul",
+"verdict": "portuguese",
+"reason": "Portuguese series by Ivo M. Ferreira, Arquipélago Filmes, Portuguese cast",
+"evidence": "Intérpretes: Adriano Luz, Jani Zhao, Afonso Pimentel, Margarida Vila-Nova, Ivo Canelas, Margarida Marinho, Adriano Carvalho, Nuno Lopes, Beatriz Batarda, Miguel Seabra, José Raposo, Filipa Cardoso, Miguel Guilherme, António Fonseca, Américo Silva; Realização: Ivo M. Ferreira; Produção: Arquipélago Filmes; Autoria: Autoria: Edgar Medina e Guilherme Mendonça; Ano: 2019; Duração: 45; RTP labels: Séri",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-07"
 }
 }
