@@ -93,8 +93,10 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 1 fails because pipeline/README.md has no "Tests" section yet. It expects the exact phrase "never contact RTP".
   - 5 pass already, as expected: the three "switch off, behaviour unchanged" cases (judging point 6), and the two that check the test-writer's own files (conftest environment, requirements-dev.txt).
   - Points 10 and 12 have no test of their own; the lead checks them.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** a5f69e7. The builder changed only pipeline/common.py and pipeline/README.md. `git diff 72699e4` over the test files is empty. Run by the lead: `16 passed in 0.08s`.
 - **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer:**
+  - Environment: `pipeline/.venv` created before the test-writer started; `.venv/bin/python -m pytest --version` printed `pytest 9.2.0`.
+  - Judging point 12: after running the suite, `git status` showed no tracked file changed by the run and no new file under `pipeline/data` or `pipeline/site` (the ignored `data/cache/`, `data/catalogue.json` and `site/` were all there before the slice).
 - **Issues opened:**
 - **Merged as:**
