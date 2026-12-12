@@ -38,6 +38,13 @@ When Jim pastes a fix-it block from `/second-opinion`:
 - Never commit secrets: API keys, passwords, certificates, .p8 keys, .env files.
 - Before creating issues or pushing to GitHub, check `gh auth status` matches the project's stamp in PROJECT.md (business work uses the business GitHub account; personal uses personal).
 
+## Building with /lead
+A chat started with `/lead` runs a stage-by-stage build: it writes one brief per slice and runs the three helpers in `.claude/agents/` (test-writer, builder, reviewer) in turn.
+- Briefs live in docs/briefs/ (template: docs/briefs/0000-template.md).
+- Questions for Jim go in DECISIONS-FOR-JIM.md, so he can answer them in a batch.
+- Other chats don't edit an open brief, or code on a `slice/...` branch, while a /lead chat is working on it.
+- This project has no separate handoff file: docs/runlog.md plays that role, so the lead adds a runlog entry after each slice (the advisor chat reads it).
+
 ## Project-specific notes
 Filled in during setup: language/framework, how to build and run, how to test, anything unusual.
 -
