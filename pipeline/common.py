@@ -23,6 +23,7 @@ import requests
 BASE = "https://www.rtp.pt"
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
+SNAPSHOT = ROOT / "snapshot"
 CACHE = DATA / "cache"
 DATA.mkdir(exist_ok=True)
 CACHE.mkdir(exist_ok=True)
@@ -62,6 +63,10 @@ def _cache_path(url: str) -> Path:
     return CACHE / (hashlib.sha256(url.encode()).hexdigest()[:40] + ".bin")
 
 
+class OfflineError(RuntimeError):
+    """Raised by fetch() when RTP_OFFLINE=1: no contact with RTP is allowed."""
+
+
 def fetch(url: str, *, binary: bool = False, use_cache: bool = True):
     """GET a URL with retries, polite throttling and an on-disk cache.
 
@@ -69,6 +74,8 @@ def fetch(url: str, *, binary: bool = False, use_cache: bool = True):
     """
     if not url.startswith("http"):
         url = BASE + url
+    if os.environ.get("RTP_OFFLINE") == "1":
+        raise OfflineError(f"RTP_OFFLINE=1: refusing to fetch {url}")
     cp = _cache_path(url)
     if use_cache and CACHE_TTL and cp.exists() and (time.time() - cp.stat().st_mtime) < CACHE_TTL:
         raw = cp.read_bytes()
@@ -101,6 +108,11 @@ def load_json(name, default=None):
     if p.exists():
         return json.loads(p.read_text(encoding="utf-8"))
     return default
+
+
+def load_snapshot(name):
+    """Read a saved sample file from snapshot/. A missing file raises FileNotFoundError."""
+    return json.loads((SNAPSHOT / name).read_text(encoding="utf-8"))
 
 
 def save_json(name, obj):
