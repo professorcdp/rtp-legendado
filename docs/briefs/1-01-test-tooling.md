@@ -88,7 +88,11 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 4432d75
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** 72699e4. The test-writer wrote 16 tests in 5 new files; `git status` showed only those files. Run by the lead: `11 failed, 5 passed`.
+  - 10 fail with `AttributeError: module 'common' has no attribute 'OfflineError'` / `'SNAPSHOT'` / `'load_snapshot'` (the code does not exist yet).
+  - 1 fails because pipeline/README.md has no "Tests" section yet. It expects the exact phrase "never contact RTP".
+  - 5 pass already, as expected: the three "switch off, behaviour unchanged" cases (judging point 6), and the two that check the test-writer's own files (conftest environment, requirements-dev.txt).
+  - Points 10 and 12 have no test of their own; the lead checks them.
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
