@@ -327,3 +327,8 @@ Format:
 - **Test:** a manual run from a clean slate took 11:35 to 14:52 and logged "checking 6498 programmes (0 already done)". It found 8,036 programs (6,498 TV) and went from 694 to 691 titles. The lid was closed at 12:24 and the run carried on after wake. GitHub published it (run 47916311104): the live site says "captions checked 07 Dec 2026", with 691 rows in the CSV. Review issue #74 opened.
 - **Issues:** closed #73. Review #74 is open.
 - **Next:** review #74. Next Monday's launchd run is the first with the fix.
+
+## 2026-12-12 (handover)
+- **What changed:** PROJECT.md "Current status" now mentions the clean-slate start, about 690 titles, and that the lid must be open on Monday mornings. No code changes since 7 Dec.
+- **Open:** review #74 (rebuild of 2026-12-07). The "later" issues are unchanged.
+- **Next:** review #74. Check that the 14 Dec launchd run starts by itself and logs "checking ~6,500 programmes (0 already done)" in ~/Library/Logs/rtp-legendado.log.
