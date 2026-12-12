@@ -332,3 +332,10 @@ Format:
 - **What changed:** PROJECT.md "Current status" now mentions the clean-slate start, about 690 titles, and that the lid must be open on Monday mornings. No code changes since 7 Dec.
 - **Open:** review #74 (rebuild of 2026-12-07). The "later" issues are unchanged.
 - **Next:** review #74. Check that the 14 Dec launchd run starts by itself and logs "checking ~6,500 programmes (0 already done)" in ~/Library/Logs/rtp-legendado.log.
+
+## 2026-12-12 (new issues)
+- **What changed:** no code changes. Opened three issues:
+  - #75 (feature, later): retry the weekly Mac run hourly until this week's rebuild is in.
+  - #76 (chore, later): a VPN during the run probably triggers RTP's bot check.
+  - #77 (bug, later): site.yml classify mode fetches RTP from GitHub and gets the bot check; check whether the ANTHROPIC_API_KEY repo secret is still needed.
+- **Next:** review #74. Check that the 14 Dec launchd run worked.
