@@ -26,6 +26,18 @@ python run_all.py --no-translate           # same, but skip the API step
 
 Output lands in `site/`: `index.html` and `rtp-play-legendado.csv`.
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+Run from inside `pipeline/` (in the local virtual environment: `.venv/bin/python -m pytest`).
+The tests never contact RTP or the translation service: the suite sets
+`RTP_OFFLINE=1`, which makes `fetch` refuse to go online, and they use only saved
+sample data in `snapshot/` and small made-up files.
+
 ## Steps
 
 | | script | what it does | output |
