@@ -339,3 +339,15 @@ Format:
   - #76 (chore, later): a VPN during the run probably triggers RTP's bot check.
   - #77 (bug, later): site.yml classify mode fetches RTP from GitHub and gets the bot check; check whether the ANTHROPIC_API_KEY repo secret is still needed.
 - **Next:** review #74. Check that the 14 Dec launchd run worked.
+
+## 2026-12-12 (lead: SPEC.md and slice 1-01)
+- **What changed:**
+  - **SPEC.md** added and approved by Jim: three stages (1 a safety net, 2 a sturdier Monday run, 3 tidy-ups), each with an exit that can be shown to be true. Three questions for Jim are in DECISIONS-FOR-JIM.md (#77 classify mode, #40 Back button, #11 "about 1 in 12"). None blocks Stage 1.
+  - **Slice 1-01, test tooling** (docs/briefs/1-01-test-tooling.md), merged as 6741f4e:
+    - The project has its first tests: 16, run by one command from `pipeline/` (`.venv/bin/python -m pytest`; on GitHub `python -m pytest`).
+    - `common.fetch` has an offline switch: with `RTP_OFFLINE=1` it refuses to contact RTP (`OfflineError`), and the suite always runs with it on.
+    - `common.load_snapshot()` reads the September snapshot (649 rows).
+    - The test-writer showed 11 of 16 tests failing first; the builder changed common.py and pipeline/README.md; the reviewer's verdict was PASS in the first round.
+  - A local `pipeline/.venv` (ignored by git) holds pytest on Jim's Mac.
+- **Issues:** opened #78 and #79 (reviewer's non-blocking findings, both later). #10 is partly done (the tooling), still open.
+- **Next:** slice 1-02, a test that step 5 gives the expected count in each section from the snapshot. Stage 1 has four slices left.

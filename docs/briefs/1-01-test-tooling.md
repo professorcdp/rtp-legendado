@@ -1,7 +1,7 @@
 # Brief 1-01: test tooling and an offline switch
 
 **Stage:** 1, a safety net (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/1-01-test-tooling
 
 ## Goal
@@ -100,5 +100,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
 - **Checked by the lead, not the reviewer:**
   - Environment: `pipeline/.venv` created before the test-writer started; `.venv/bin/python -m pytest --version` printed `pytest 9.2.0`.
   - Judging point 12: after running the suite, `git status` showed no tracked file changed by the run and no new file under `pipeline/data` or `pipeline/site` (the ignored `data/cache/`, `data/catalogue.json` and `site/` were all there before the slice).
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #78 (importing common creates the data folders) and #79 (test gap on caching a text response), both chore, priority: later.
+- **Merged as:** 6741f4e on 2026-12-12. The suite was run once more before and after the merge: `16 passed`.
