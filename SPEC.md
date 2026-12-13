@@ -1,6 +1,6 @@
 # SPEC: RTP Play Legendado, hardening work
 
-**Status:** final. Approved by Jim on 2026-12-12. Stage 1 may be built. Stages 2 and 3 each wait for one of Jim's decisions (see "Decisions needed from Jim").
+**Status:** final. Approved by Jim on 2026-12-12. Stage 1 may be built. Jim's decisions for Stages 2 and 3 are recorded at the end.
 
 ## What this covers
 The site is live and working. This spec covers making it safer to change and making the Monday rebuild sturdier. It adds no new features to the page that visitors see, apart from two small fixes in Stage 3.
@@ -33,12 +33,12 @@ The site is live and working. This spec covers making it safer to change and mak
 **Work:**
 - Hourly retry until this week's rebuild is in, with a lock file so two runs never overlap, and a stale lock never blocks (#75).
 - When RTP shows its bot check, the Mac shows a "turn off the VPN" notification and the run is retried at the next hour (#76).
-- The classify mode on GitHub can no longer work. Remove it or move it to the Mac (#77, Jim's decision below).
+- The classify mode on GitHub can no longer work. Remove it (#77, decision 0012).
 
 **Exit, shown to be true:**
 1. Tests show: a run does nothing when this week's rebuild is in; does nothing when another run is going; starts when a lock is stale; and starts again after a failed run.
 2. A test shows a bot-check failure produces the VPN notification message.
-3. The classify mode is gone from GitHub or runs on the Mac, per Jim's decision.
+3. The classify mode is gone from GitHub.
 4. Checked by the lead with Jim: the updated job is loaded on the Mac, an hourly tick logs "not due", and the next real Monday run publishes.
 
 ## Stage 3: tidy-ups
@@ -46,14 +46,14 @@ The site is live and working. This spec covers making it safer to change and mak
 - The site address is set in one place only (#28).
 - Rendering stops with a clear error when its input file is missing, instead of using the old 6,268 figure. The "about 1 in 12" sentence is reworded so it needs no number (#11).
 - The empty-section message says the Portugal-only filter is hiding everything, when that is the cause (#41).
-- Section buttons and the Back button (#40, Jim's decision below).
+- A section tap no longer adds a Back-button step: Back leaves the page (#40, decision 0013).
 - README lists the current spreadsheet columns and what changed since September (#30). This is a document, so the lead writes it.
 
 **Exit, shown to be true:**
 1. A test shows rendering fails clearly with no site address and with a missing input file.
 2. A test shows the page no longer contains "1 in 12" or 6,268.
 3. A test shows the correct empty-section message is in the page, and the lead checks it in a real browser.
-4. The Back button behaves as Jim decided, checked by the lead in a real browser.
+4. After tapping several sections, one press of Back leaves the page, checked by the lead in a real browser.
 5. The live site still loads and old links still forward, checked by the lead after publishing.
 
 ## Not in this spec
@@ -61,8 +61,8 @@ The site is live and working. This spec covers making it safer to change and mak
 - Any change to how captions are detected or how sections are assigned.
 - Any new feature on the page.
 
-## Decisions needed from Jim
-These are tracked in DECISIONS-FOR-JIM.md.
-1. **#77, classify mode:** remove it, or move it to the Mac? Needed before Stage 2.
-2. **#40, Back button:** should Back return to the previous section (as today), or leave the page? Needed before Stage 3.
-3. **#11, "about 1 in 12":** is rewording without a number acceptable? Assumed yes. Needed before Stage 3.
+## Decisions made by Jim
+All three were answered on 2026-12-12 (see DECISIONS-FOR-JIM.md).
+1. **#77, classify mode:** remove it from GitHub (decision 0012).
+2. **#40, Back button:** Back leaves the page (decision 0013).
+3. **#11, "about 1 in 12":** reword the sentence so it needs no number.
