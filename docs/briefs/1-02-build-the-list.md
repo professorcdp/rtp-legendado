@@ -1,7 +1,7 @@
 # Brief 1-02: tests for step 5, which builds the list
 
 **Stage:** 1, a safety net (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/1-02-build-the-list
 
 ## Goal
@@ -138,5 +138,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - No change on real data: the new step 5, run on the same scratch copy of the real 7 December inputs, gave 684 rows, and `dataset.json` and `dataset_draft.json` are byte-for-byte identical to the baseline (`cmp` reports no difference; same sha256, `cb102cbe…` and `773966c9…`).
   - Draft mode, as the Monday run uses it first (only `catalogue.json` and `subtitles.json` present, `--draft-only`): ran without error on the real inputs, wrote only `dataset_draft.json` (778 programs), identical to the baseline draft. This covers the builder's note above.
   - After running the suite, `git status` showed no tracked file changed by the run and nothing new under `pipeline/data` or `pipeline/site`.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #80 (bug, later: other seasons can be listed out of date order) and #81 (chore, later: draft mode builds rows it throws away).
+- **Merged as:** e884be4 on 2026-12-12. The suite was run once more before and after the merge: `95 passed`.

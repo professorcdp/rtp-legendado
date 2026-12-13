@@ -351,3 +351,14 @@ Format:
   - A local `pipeline/.venv` (ignored by git) holds pytest on Jim's Mac.
 - **Issues:** opened #78 and #79 (reviewer's non-blocking findings, both later). #10 is partly done (the tooling), still open.
 - **Next:** slice 1-02, a test that step 5 gives the expected count in each section from the snapshot. Stage 1 has four slices left.
+
+## 2026-12-12 (lead: Jim's three decisions and slice 1-02)
+- **Decisions (Jim):** the classify mode is removed from GitHub (#77, decision 0012); Back leaves the page instead of stepping through sections (#40, decision 0013); the "about 1 in 12" sentence is reworded with no number (#11). DECISIONS-FOR-JIM.md has nothing open. SPEC.md updated to match.
+- **Slice 1-02, tests for step 5** (docs/briefs/1-02-build-the-list.md), merged as e884be4:
+  - Step 5's logic moved, unchanged, into `build_rows()` (no file reading or writing) and `load_overrides()`; `main()` calls them.
+  - 79 new tests on small made-up inputs: every section rule, what is left out, merging seasons, the main link, Portugal-only, every row field, the order. The suite is now 95 tests.
+  - The September snapshot could not be used here: it is step 5's output, and step 5's inputs were never saved. It is used in slice 1-03.
+  - The test-writer showed 77 of 79 failing first; the builder changed only step05_dataset.py; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead: step 5 before and after the change, run on a scratch copy of the real 7 December inputs, gave byte-for-byte identical `dataset.json` (684 rows) and `dataset_draft.json`, in full mode and in draft mode.
+- **Issues:** opened #80 (bug, later) and #81 (chore, later) from the reviewer's non-blocking findings. #10 still open.
+- **Next:** slice 1-03, rendering the page and spreadsheet from the September snapshot. Stage 1 has three slices left.
