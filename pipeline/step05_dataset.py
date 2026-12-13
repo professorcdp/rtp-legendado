@@ -94,22 +94,15 @@ def section_for(pid: str, name: str, cats, keywords: str, collections, episodes:
     return "docs"
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--draft-only", action="store_true",
-                    help="write dataset_draft.json only (run before step 4)")
-    args = ap.parse_args()
+def load_overrides(path=CONFIG) -> dict:
+    """Read the overrides file; every list value becomes a set."""
+    ov = json.loads(Path(path).read_text(encoding="utf-8"))
+    return {k: (set(v) if isinstance(v, list) else v) for k, v in ov.items()}
 
-    ov = json.loads(CONFIG.read_text(encoding="utf-8"))
-    ov = {k: (set(v) if isinstance(v, list) else v) for k, v in ov.items()}
+
+def build_rows(catalogue, subs, rights, synopses, ov):
+    """Return (rows, pid_section) from the loaded inputs. Reads and writes no file."""
     excl = re.compile(ov["exclude_title_pattern"], re.I)
-
-    catalogue = load_json("catalogue.json") or {}
-    subs = load_json("subtitles.json") or {}
-    rights = load_json("rights.json", {}) or {}
-    synopses = load_json("synopses.json", {}) or {}
-    if not subs:
-        raise SystemExit("run steps 1-2 first")
 
     pid_section, groups = {}, {}
     for pid, s in subs.items():
@@ -152,12 +145,6 @@ def main():
             "tag": ov.get("page_notes", {}).get(pid, ""),
         })
 
-    if args.draft_only:
-        save_json("dataset_draft.json", {"pid_section": pid_section})
-        log(f"draft: {len(pid_section)} subtitled programmes, "
-            f"{Counter(v['section'] for v in pid_section.values())}")
-        return
-
     rows = []
     for g in groups.values():
         g["items"].sort(key=lambda i: date_key(i["date"]), reverse=True)
@@ -189,6 +176,32 @@ def main():
         })
 
     rows.sort(key=lambda o: (o["s"], -int(o["dk"])))
+
+    return rows, pid_section
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--draft-only", action="store_true",
+                    help="write dataset_draft.json only (run before step 4)")
+    args = ap.parse_args()
+
+    ov = load_overrides()
+    catalogue = load_json("catalogue.json") or {}
+    subs = load_json("subtitles.json") or {}
+    rights = load_json("rights.json", {}) or {}
+    synopses = load_json("synopses.json", {}) or {}
+    if not subs:
+        raise SystemExit("run steps 1-2 first")
+
+    rows, pid_section = build_rows(catalogue, subs, rights, synopses, ov)
+
+    if args.draft_only:
+        save_json("dataset_draft.json", {"pid_section": pid_section})
+        log(f"draft: {len(pid_section)} subtitled programmes, "
+            f"{Counter(v['section'] for v in pid_section.values())}")
+        return
+
     save_json("dataset_draft.json", {"pid_section": pid_section})
     save_json("dataset.json", rows)
     log(f"dataset: {len(rows)} rows, {sum(r['pt'] for r in rows)} with a Portugal-only licence, "
