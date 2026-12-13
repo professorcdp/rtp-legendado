@@ -130,8 +130,11 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - The test-writer says it checked its tests against a throwaway copy of step 5 in the scratchpad (outside the repository), where all 79 passed.
   - No test for point 14 (a reading check for the reviewer) or for the log lines. Possible gap it reported: a missing `vtt_stats` is not tested.
 - **Baseline for the lead's check (taken before the builder started):** today's step 5 run on a scratch copy of the real 7 December inputs gave 684 rows. sha256 of `dataset.json`: `cb102cbee1d0…23e7bf47`; of `dataset_draft.json`: `773966c92865…66c7c841`.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 808706b. The builder changed only pipeline/step05_dataset.py. `git diff 128337c -- pipeline/tests` is empty. Run by the lead (whole suite): `95 passed in 0.11s`. The builder noted one thing: with `--draft-only`, `main()` now also builds the rows (and discards them) where before it returned first.
 - **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer:**
+  - No change on real data: the new step 5, run on the same scratch copy of the real 7 December inputs, gave 684 rows, and `dataset.json` and `dataset_draft.json` are byte-for-byte identical to the baseline (`cmp` reports no difference; same sha256, `cb102cbe…` and `773966c9…`).
+  - Draft mode, as the Monday run uses it first (only `catalogue.json` and `subtitles.json` present, `--draft-only`): ran without error on the real inputs, wrote only `dataset_draft.json` (778 programs), identical to the baseline draft. This covers the builder's note above.
+  - After running the suite, `git status` showed no tracked file changed by the run and nothing new under `pipeline/data` or `pipeline/site`.
 - **Issues opened:**
 - **Merged as:**
