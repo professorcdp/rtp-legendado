@@ -124,7 +124,12 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 3b26e4d
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** 128337c. The test-writer wrote 79 tests in the 3 new files; `git status` showed only those files. Run by the lead (whole suite): `77 failed, 18 passed` (the 18 are the 16 from slice 1-01 plus 2 new).
+  - All 77 fail with `AttributeError: module 'step05_dataset' has no attribute 'build_rows'` or `'load_overrides'` (the functions do not exist yet). No test calls `section_for` directly.
+  - 2 new tests pass already, as judging point 12 allows: `test_main_without_subtitles_file_stops` and `test_main_with_empty_subtitles_file_stops`.
+  - The test-writer says it checked its tests against a throwaway copy of step 5 in the scratchpad (outside the repository), where all 79 passed.
+  - No test for point 14 (a reading check for the reviewer) or for the log lines. Possible gap it reported: a missing `vtt_stats` is not tested.
+- **Baseline for the lead's check (taken before the builder started):** today's step 5 run on a scratch copy of the real 7 December inputs gave 684 rows. sha256 of `dataset.json`: `cb102cbee1d0…23e7bf47`; of `dataset_draft.json`: `773966c92865…66c7c841`.
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
