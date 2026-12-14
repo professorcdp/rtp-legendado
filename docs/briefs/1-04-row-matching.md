@@ -1,7 +1,7 @@
 # Brief 1-04: a row with no program id never matches another row
 
 **Stage:** 1, a safety net (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/1-04-row-matching
 
 ## Goal
@@ -98,5 +98,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
 - **Checked by the lead, not the reviewer:**
   - No change on real data (2026-12-14, the same day as the baseline): the report on the real 14 December list against the 7 December list is identical to the baseline: the 56-line report file, the printed `changed=true` / `untranslated=0`, and the summary line (`cmp` reports no difference on all three).
   - After running the suite and the report, `git status` showed no tracked file changed by them and nothing new under `pipeline/data` or `pipeline/site`.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #86 (chore, later: the tests read the summary line from the printed output, not the report file). #29 closed by this slice.
+- **Merged as:** 9cf6c66 on 2026-12-14. The suite was run once more before and after the merge: `154 passed`.

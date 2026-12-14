@@ -373,3 +373,12 @@ Format:
 - **Question for Jim (open, not blocking):** the snapshot predates the Portugal-only flag, so its Portugal-only count is 0. The count is tested on a copy with five rows flagged. DECISIONS-FOR-JIM.md asks whether that satisfies SPEC.md's Stage 1 exit.
 - **Issues:** opened #83, #84 (chores, later) and #85 (bug, later). #10 still open. Reviews #74 and #82 are open, for a separate chat, started only between slices (it shares this folder).
 - **Next:** slice 1-04, the row-matching fix in report_changes.py (#29). Stage 1 has two slices left.
+
+## 2026-12-14 (lead: slice 1-04)
+- **Decision (Jim):** the Stage 1 exit's Portugal-only count is shown on a copy of the September snapshot with five rows flagged by the test (the snapshot is older than the flag). SPEC.md Stage 1 exit point 2 reworded; DECISIONS-FOR-JIM.md has nothing open.
+- **Slice 1-04, row matching** (docs/briefs/1-04-row-matching.md), merged as 9cf6c66:
+  - `pids()` in report_changes.py now returns real program ids only, so a row whose links have no id never matches another row. Before, all such rows shared the id "?" and could be reported as a rename of an unrelated title, hidden from "Added" or filed under "Removed by RTP".
+  - 14 new tests (the suite is now 154). The test-writer showed 6 failing on the bug itself; the builder changed four lines in `pids`; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead: the change report on the real 14 Dec list against the 7 Dec list is identical before and after (every real row has an id).
+- **Issues:** closed #29. Opened #86 (chore, later). #10 still open (its last part is slice 1-05).
+- **Next:** slice 1-05, GitHub runs the tests before it publishes, and a failing test stops the publish. Then the Stage 1 exit report. Reviews #74 and #82 are still open, for a separate chat between slices.
