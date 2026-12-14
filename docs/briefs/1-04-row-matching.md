@@ -93,7 +93,8 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 8 new tests pass already, all for existing behaviour the brief said might pass (points 1 zigzag, 2, 4 and 8).
   - No test for points 9 and 10 (lead and reviewer checks).
 - **Code commit:** a96c531. The builder changed only pipeline/report_changes.py, and in it only `pids` (it now discards `"?"`; four lines, with a one-line description). `git diff f0c852a -- pipeline/tests` is empty. Run by the lead (whole suite): `154 passed in 0.56s`.
-- **Reviewer verdict:** (the round if reworked, and any findings)
+- **Reviewer verdict:** PASS, first round, nothing blocking. All 10 judging points met; its own run gave `154 passed`; `git status` was clean after the review. One other finding, not blocking:
+  1. The tests read the report's summary line from what the script prints (stderr), not from the first line of the `--out` file. The two are the same today (`main()` prints `md[0]`); if they ever drifted apart the tests would not notice.
 - **Checked by the lead, not the reviewer:**
   - No change on real data (2026-12-14, the same day as the baseline): the report on the real 14 December list against the 7 December list is identical to the baseline: the 56-line report file, the printed `changed=true` / `untranslated=0`, and the summary line (`cmp` reports no difference on all three).
   - After running the suite and the report, `git status` showed no tracked file changed by them and nothing new under `pipeline/data` or `pipeline/site`.
