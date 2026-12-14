@@ -1,32 +1,6 @@
 {
 "_comment": "rows: last run that found each title with captions; first_seen: first run that listed each programme id. See step06b_grace.py.",
 "rows": {
-"16483": {
-"last_seen": "2026-11-09",
-"row": {
-"s": "mag",
-"n": "Ouvir Quem Vê Num Minuto",
-"u": "https://www.rtp.pt/play/p16483/e966057/grande-debate",
-"d": "07 nov. 2026",
-"dk": "20261107",
-"e": 12,
-"c": "RTP1",
-"x": "A opinião dos telespetadores conta…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-7,
-10
-],
-"ne": "Listening to the Viewers in One Minute",
-"xe": "The opinion of viewers counts…"
-}
-},
 "17150": {
 "last_seen": "2026-11-16",
 "row": {
@@ -105,32 +79,6 @@
 "xe": "The most famous kitchen in Portugal opens its doors again…"
 }
 },
-"11101": {
-"last_seen": "2026-11-23",
-"row": {
-"s": "kids",
-"n": "Luke, O Viajante no Tempo",
-"u": "https://www.rtp.pt/play/zigzag/p11101/e968348/luke-o-viajante-no-tempo",
-"d": "18 nov. 2026",
-"dk": "20261118",
-"e": 0,
-"c": "Luke",
-"x": "Vem viver grandes aventuras e viajar no tempo com o Luke! Luke é um rapaz que viaja para vários mundos e épocas diferentes dentro de um elevador muito especial: um elevador que viaja no tempo! Uma emocionante aventura com Luke está prestes a começar!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-3
-],
-"ne": "Luke, the Time Traveler",
-"xe": "Come live great adventures and travel through time with Luke! Luke is a boy who travels to many different worlds and eras inside a very special elevator: an elevator that travels through time! An exciting adventure with Luke is about to begin!"
-}
-},
 "17444": {
 "last_seen": "2026-12-01",
 "row": {
@@ -183,18 +131,18 @@
 "xe": "Discover with Lily Hunter, an eight-year-old meteorology genius, the fascinating world of weather in an adventure full of science, humor, and discoveries. Created by American weather presenter Al Roker, this series follows Lily Hunter, an eight-year-old meteorology genius, and her curious family as they explore the fascinating world of weather, from familiar phenomena like rain…"
 }
 },
-"8775": {
+"17164": {
 "last_seen": "2026-12-07",
 "row": {
-"s": "docs",
-"n": "Jovens Cientistas da Gorongosa",
-"u": "https://www.rtp.pt/play/p8775/e972471/jovens-cientistas-da-gorongosa",
-"d": "06 dez. 2026",
-"dk": "20261206",
-"e": 5,
-"c": "RTP África",
-"x": "Parque Nacional da Gorongosa - (Compacto de 45´) - Turma 2018-2020 - Mestrado em Biologia e Conservação",
-"xs": 0,
+"s": "fun",
+"n": "Tonight Show By Night",
+"u": "https://www.rtp.pt/play/p17164/e971757/tonight-show-by-night",
+"d": "03 dez. 2026",
+"dk": "20261203",
+"e": 11,
+"c": "RTP1",
+"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
+"xs": 1,
 "note": "",
 "tag": "",
 "r": 1,
@@ -202,22 +150,74 @@
 "pt": 0,
 "more": [],
 "cov": [
-1,
-5
+8,
+10
 ],
-"ne": "Young Scientists of Gorongosa",
-"xe": "Gorongosa National Park - (45-minute compilation) - Class of 2018-2020 - Master's in Biology and Conservation"
+"ne": "Tonight Show By Night",
+"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!"
+}
+},
+"15890": {
+"last_seen": "2026-12-07",
+"row": {
+"s": "kids",
+"n": "Leo da Vinci",
+"u": "https://www.rtp.pt/play/zigzag/p15890/e972768/leo-da-vinci",
+"d": "05 dez. 2026",
+"dk": "20261205",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Leo da Vinci",
+"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels."
+}
+},
+"15891": {
+"last_seen": "2026-12-07",
+"row": {
+"s": "kids",
+"n": "A Minha Lancheira - A Minha Lancheira espetada arco-íris",
+"u": "https://www.rtp.pt/play/zigzag/p15891/e906331/a-minha-lancheira",
+"d": "26 nov. 2026",
+"dk": "20261126",
+"e": 1,
+"c": "A Minha Lancheira",
+"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+7,
+10
+],
+"ne": "My Lunchbox - My Rainbow Skewer Lunchbox",
+"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural, spontaneous language, from child to child…"
 }
 },
 "17213": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "ScienceCast",
-"u": "https://www.rtp.pt/play/p17213/e972481/sciencecast",
-"d": "06 dez. 2026",
-"dk": "20261206",
-"e": 9,
+"u": "https://www.rtp.pt/play/p17213/e973889/sciencecast",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 10,
 "c": "RTP2",
 "x": "Uma conversa com ciência onde o conhecimento ganha voz e se transforma em diálogo…",
 "xs": 1,
@@ -228,21 +228,21 @@
 "pt": 1,
 "more": [],
 "cov": [
-7,
-9
+8,
+10
 ],
 "ne": "ScienceCast",
 "xe": "A conversation with science, where knowledge finds its voice and becomes dialogue…"
 }
 },
 "16132": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Hora dos Portugueses",
-"u": "https://www.rtp.pt/play/p16132/e972458/hora-dos-portugueses",
-"d": "05 dez. 2026",
-"dk": "20261205",
+"u": "https://www.rtp.pt/play/p16132/e973862/hora-dos-portugueses",
+"d": "12 dez. 2026",
+"dk": "20261212",
 "e": 12,
 "c": "RTP Mundo",
 "x": "A portugalidade sob diferentes olhares.",
@@ -280,8 +280,60 @@
 "xe": "Portuguese identity seen from different points of view."
 }
 },
+"17471": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "docs",
+"n": "A Dinastia Nehru-Gandhi: A Índia a Qualquer Preço",
+"u": "https://www.rtp.pt/play/p17471/e973058/a-dinastia-nehru-gandhi-a-india-a-qualquer-preco",
+"d": "10 dez. 2026",
+"dk": "20261210",
+"e": 2,
+"c": "RTP2",
+"x": "Uma Herança Impossível - À medida que se aproxima dos 80 anos de independência, a Índia tornou-se um interveniente incontornável do nosso sécul",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "The Nehru-Gandhi Dynasty: India at Any Cost",
+"xe": "An Impossible Inheritance - As it approaches 80 years of independence, India has become an unavoidable player in our centu…"
+}
+},
+"8775": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "docs",
+"n": "Jovens Cientistas da Gorongosa",
+"u": "https://www.rtp.pt/play/p8775/e972471/jovens-cientistas-da-gorongosa",
+"d": "06 dez. 2026",
+"dk": "20261206",
+"e": 5,
+"c": "RTP África",
+"x": "Parque Nacional da Gorongosa - (Compacto de 45´) - Turma 2018-2020 - Mestrado em Biologia e Conservação",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+1,
+5
+],
+"ne": "Young Scientists of Gorongosa",
+"xe": "Gorongosa National Park - (45-minute compilation) - Class of 2018-2020 - Master's in Biology and Conservation"
+}
+},
 "14236": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "As Maçãs Azuis",
@@ -306,34 +358,8 @@
 "xe": "Edila Gaitonde leaves the island of Faial, in the Azores, in 1943 to study piano in Lisbon, where she meets her future husband, Pundalik Gaitonde, a doctor"
 }
 },
-"17471": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "docs",
-"n": "A Dinastia Nehru-Gandhi: A Índia a Qualquer Preço",
-"u": "https://www.rtp.pt/play/p17471/e971736/a-dinastia-nehru-gandhi-a-india-a-qualquer-preco",
-"d": "03 dez. 2026",
-"dk": "20261203",
-"e": 1,
-"c": "RTP2",
-"x": "Um Longo Combate - As vicissitudes desta família contam as transformações da Índia moderna, mas também os amores e as lutas que conferem a esta l",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "The Nehru-Gandhi Dynasty: India at Any Price",
-"xe": "A Long Struggle - The ups and downs of this family tell the story of modern India's transformations, but also the loves and struggles that give this l…"
-}
-},
 "16703": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Som de Lisboa",
@@ -359,7 +385,7 @@
 }
 },
 "13007": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "RTP Sempre",
@@ -385,7 +411,7 @@
 }
 },
 "9138": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "José Afonso, Traz Outro Amigo Também",
@@ -411,7 +437,7 @@
 }
 },
 "17404": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ensino: O Desafio do Superior em Portugal",
@@ -437,7 +463,7 @@
 }
 },
 "9462": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portuguese Soul",
@@ -470,7 +496,7 @@
 }
 },
 "16137": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sempre a Tempo",
@@ -503,7 +529,7 @@
 }
 },
 "13652": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Geografia do Descontentamento",
@@ -529,7 +555,7 @@
 }
 },
 "10400": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Herdeiros do Bairro",
@@ -555,7 +581,7 @@
 }
 },
 "15079": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sopro",
@@ -581,7 +607,7 @@
 }
 },
 "16890": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Teia",
@@ -607,7 +633,7 @@
 }
 },
 "12222": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Matança da Páscoa - Memórias do 11 de Março de 1975",
@@ -633,7 +659,7 @@
 }
 },
 "13200": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Visita Guiada",
@@ -672,7 +698,7 @@
 }
 },
 "17100": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Os Primeiros Alentejanos",
@@ -698,7 +724,7 @@
 }
 },
 "15433": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Bartolomeu Cid dos Santos -  Por Terras Devastadas",
@@ -724,7 +750,7 @@
 }
 },
 "16302": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Repovoadores",
@@ -750,7 +776,7 @@
 }
 },
 "9121": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Othon",
@@ -776,7 +802,7 @@
 }
 },
 "16980": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal no Mundo - Festa de São João em Clermont Ferrand",
@@ -802,7 +828,7 @@
 }
 },
 "10520": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugueses pelo Mundo - Comunidades",
@@ -835,7 +861,7 @@
 }
 },
 "14202": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Outra Goa",
@@ -861,7 +887,7 @@
 }
 },
 "11847": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Churchill na Madeira",
@@ -887,7 +913,7 @@
 }
 },
 "16770": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Viagem na Minha Terra",
@@ -913,7 +939,7 @@
 }
 },
 "16654": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Somos Academia",
@@ -939,7 +965,7 @@
 }
 },
 "16834": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "10 Mil Km, De Regresso ao Japão",
@@ -965,7 +991,7 @@
 }
 },
 "12690": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Concentrados - Depósito de Concentrados Alemães na Ilha Terceira (1916-1919)",
@@ -991,7 +1017,7 @@
 }
 },
 "13598": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "José Fonseca e Costa - A Luz no Olhar",
@@ -1017,7 +1043,7 @@
 }
 },
 "12630": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Daniel Faria: O Silêncio e a Palavra",
@@ -1043,7 +1069,7 @@
 }
 },
 "7533": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Exílio no Atlântico",
@@ -1069,7 +1095,7 @@
 }
 },
 "14796": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "BIAL: 100 Anos Inspirados Pelo Futuro",
@@ -1095,7 +1121,7 @@
 }
 },
 "14728": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "No Táxi do Jack",
@@ -1121,7 +1147,7 @@
 }
 },
 "15022": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Falamos de António Campos",
@@ -1147,7 +1173,7 @@
 }
 },
 "16717": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Submersos no Índico",
@@ -1173,7 +1199,7 @@
 }
 },
 "16692": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Wenceslau de Moraes",
@@ -1199,7 +1225,7 @@
 }
 },
 "9205": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Pólio: O Caminho Para a Erradicação",
@@ -1225,7 +1251,7 @@
 }
 },
 "16602": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Viagem no tempo, à Procura do Socialismo",
@@ -1251,7 +1277,7 @@
 }
 },
 "13315": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Editor Contra",
@@ -1277,7 +1303,7 @@
 }
 },
 "16322": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Fotobox",
@@ -1310,7 +1336,7 @@
 }
 },
 "16471": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Paulo Rocha - Memórias",
@@ -1336,7 +1362,7 @@
 }
 },
 "16423": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Correr a Ponte",
@@ -1362,7 +1388,7 @@
 }
 },
 "15580": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugueses na Nova Inglaterra",
@@ -1388,7 +1414,7 @@
 }
 },
 "15757": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Entre o Mar e a Terra",
@@ -1427,7 +1453,7 @@
 }
 },
 "4196": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sem Fazer Planos do Que Virá Depois",
@@ -1453,7 +1479,7 @@
 }
 },
 "14592": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Nem Toda a Noite a Vida: Vitorino Nemésio",
@@ -1479,7 +1505,7 @@
 }
 },
 "16326": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sou Capaz",
@@ -1505,7 +1531,7 @@
 }
 },
 "16142": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Intervalo para Publicidade",
@@ -1531,7 +1557,7 @@
 }
 },
 "5416": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Eugénio de Andrade",
@@ -1557,7 +1583,7 @@
 }
 },
 "14178": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "João Ayres - Pintor Independente",
@@ -1583,7 +1609,7 @@
 }
 },
 "15587": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Como Eu Atravessei África",
@@ -1609,7 +1635,7 @@
 }
 },
 "7720": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sousa Martins - Vida e Culto",
@@ -1635,7 +1661,7 @@
 }
 },
 "16051": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Minha Tese - Raúl Saraiva",
@@ -1661,7 +1687,7 @@
 }
 },
 "15804": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "À Mesa com Elas",
@@ -1687,7 +1713,7 @@
 }
 },
 "15978": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mar, a Última Fronteira - Best Of",
@@ -1713,7 +1739,7 @@
 }
 },
 "15768": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal Fenomenal",
@@ -1746,7 +1772,7 @@
 }
 },
 "15917": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "As Sibilas do Passo",
@@ -1772,7 +1798,7 @@
 }
 },
 "14279": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Afazeres do Mês",
@@ -1805,7 +1831,7 @@
 }
 },
 "15150": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mata-Bicho",
@@ -1831,7 +1857,7 @@
 }
 },
 "15522": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Se o Mar Deixar",
@@ -1857,7 +1883,7 @@
 }
 },
 "15664": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Olhares - Afrodescendentes no Portugal Contemporâneo",
@@ -1883,7 +1909,7 @@
 }
 },
 "10382": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Frias Martins: Cientista, Professor, Divulgador e Homem de Fé",
@@ -1909,7 +1935,7 @@
 }
 },
 "15758": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Preparados para o Tsunami?",
@@ -1935,7 +1961,7 @@
 }
 },
 "15695": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "ModaLisboa Base - Melhores Momentos",
@@ -1961,7 +1987,7 @@
 }
 },
 "15687": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Minha Indonésia - Making Of",
@@ -1987,7 +2013,7 @@
 }
 },
 "15269": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "João de Lacerda - O Colecionador Visionário",
@@ -2013,7 +2039,7 @@
 }
 },
 "15573": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "The Guitar Barrel Project",
@@ -2039,7 +2065,7 @@
 }
 },
 "15331": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Por Amor à Tradição",
@@ -2072,7 +2098,7 @@
 }
 },
 "10718": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sete Cidades: Da Lenda à Realidade",
@@ -2098,7 +2124,7 @@
 }
 },
 "9010": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Por Isso é que Sou das Ilhas de Bruma",
@@ -2124,7 +2150,7 @@
 }
 },
 "15466": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Aprendiz de Feiticeiro - Uma Viagem ao Imaginário de Zeca Medeiros",
@@ -2150,7 +2176,7 @@
 }
 },
 "15152": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Brumas da Memória: Os Portugueses Contra o III Reich",
@@ -2176,7 +2202,7 @@
 }
 },
 "14647": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Vinhos de Portugal",
@@ -2202,7 +2228,7 @@
 }
 },
 "9042": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "No Reino Secreto dos Bijagós",
@@ -2228,7 +2254,7 @@
 }
 },
 "1025": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Douro - Uma História de Séculos",
@@ -2254,7 +2280,7 @@
 }
 },
 "15384": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Diploma de Saída",
@@ -2287,7 +2313,7 @@
 }
 },
 "11794": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Plateau",
@@ -2313,7 +2339,7 @@
 }
 },
 "15237": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ilha a Cores",
@@ -2339,7 +2365,7 @@
 }
 },
 "15169": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Filhos de Tuga",
@@ -2365,7 +2391,7 @@
 }
 },
 "15195": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sérgio Varella Cid - Um Prodígio no Fio da Navalha - Vícios Privados",
@@ -2391,7 +2417,7 @@
 }
 },
 "14990": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "E Depois da Revolução?",
@@ -2417,7 +2443,7 @@
 }
 },
 "14784": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "As 5 Revoluções Portuguesas",
@@ -2443,7 +2469,7 @@
 }
 },
 "14894": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Trabalho Não É Mercadoria",
@@ -2469,7 +2495,7 @@
 }
 },
 "14847": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Aqueles que Ficaram (Em Toda a Parte Todo o Mundo Tem)",
@@ -2495,7 +2521,7 @@
 }
 },
 "14853": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Reféns no Paraíso",
@@ -2521,7 +2547,7 @@
 }
 },
 "10189": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Antero de Quental: Verbo Vivo da Cultura Açoriana",
@@ -2547,7 +2573,7 @@
 }
 },
 "14415": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal no Mundo - Círio de Nazaré",
@@ -2580,7 +2606,7 @@
 }
 },
 "12977": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mulheres Que Contam",
@@ -2619,7 +2645,7 @@
 }
 },
 "14205": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Hotéis XXI",
@@ -2645,7 +2671,7 @@
 }
 },
 "14620": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Luiza de Jesus - A Macabra História da Maior Serial Killer Portuguesa",
@@ -2671,7 +2697,7 @@
 }
 },
 "14617": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Maçonaria em Portugal - Uma História",
@@ -2697,7 +2723,7 @@
 }
 },
 "14117": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "ModaLisboa Singular - Melhores Momentos",
@@ -2723,7 +2749,7 @@
 }
 },
 "14359": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Os Diários de Thomaz de Mello Breyner",
@@ -2749,7 +2775,7 @@
 }
 },
 "11032": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "No País de Alice",
@@ -2775,7 +2801,7 @@
 }
 },
 "13434": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Salazar Não ia à Bola",
@@ -2801,7 +2827,7 @@
 }
 },
 "11348": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Elogio da Paixão",
@@ -2827,7 +2853,7 @@
 }
 },
 "11189": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Do Bairro",
@@ -2853,7 +2879,7 @@
 }
 },
 "14159": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Naçara: Uma e Outra Vez",
@@ -2879,7 +2905,7 @@
 }
 },
 "14151": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Mundo de Irreversível",
@@ -2905,7 +2931,7 @@
 }
 },
 "13932": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Alexandria",
@@ -2938,7 +2964,7 @@
 }
 },
 "13631": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mesa Portuguesa... com Estrelas Com Certeza!",
@@ -2977,7 +3003,7 @@
 }
 },
 "13924": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal de... Best Of",
@@ -3003,7 +3029,7 @@
 }
 },
 "10172": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Este é o Meu Corpo - Mutilação Genital Feminina",
@@ -3029,7 +3055,7 @@
 }
 },
 "13397": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Os Sobreviventes no Zoo",
@@ -3055,7 +3081,7 @@
 }
 },
 "8080": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Romaria do Meu Coração",
@@ -3081,7 +3107,7 @@
 }
 },
 "14697": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Fanny e a Melancolia",
@@ -3107,7 +3133,7 @@
 }
 },
 "11005": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "50 | 50",
@@ -3133,7 +3159,7 @@
 }
 },
 "10476": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Carlos Lopes - O Homem da Maratona",
@@ -3159,7 +3185,7 @@
 }
 },
 "13721": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Rosas de Ermera (Filme)",
@@ -3185,7 +3211,7 @@
 }
 },
 "13698": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Viagem ao Centro da Minha Terra: Especial Santos Populares",
@@ -3211,7 +3237,7 @@
 }
 },
 "10004": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Terra: Histórias da Cerâmica",
@@ -3237,7 +3263,7 @@
 }
 },
 "13186": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Vinho, O Sangue da Terra",
@@ -3263,7 +3289,7 @@
 }
 },
 "13366": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "... E Antes de Abril?",
@@ -3289,7 +3315,7 @@
 }
 },
 "13170": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Vinhos com História",
@@ -3315,7 +3341,7 @@
 }
 },
 "13273": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Os Olhos da Revolução",
@@ -3341,7 +3367,7 @@
 }
 },
 "5993": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Salgueiro Maia - Rumo à Eternidade",
@@ -3367,7 +3393,7 @@
 }
 },
 "11508": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "José Medeiros Ferreira: Um Pensamento Cintilante",
@@ -3393,7 +3419,7 @@
 }
 },
 "8818": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Maria Helena Mendes Pinto - Uma Vida nas Artes Decorativas em Portugal",
@@ -3419,7 +3445,7 @@
 }
 },
 "13161": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Viva a Democracia - 50 Anos e o Futuro",
@@ -3445,7 +3471,7 @@
 }
 },
 "12233": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal de...",
@@ -3471,7 +3497,7 @@
 }
 },
 "7273": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugu Esses",
@@ -3497,7 +3523,7 @@
 }
 },
 "11787": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Tribunal Constitucional: 40 Anos a Cumprir o Futuro",
@@ -3523,7 +3549,7 @@
 }
 },
 "12437": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Primeiro Estranha Depois Entranha",
@@ -3549,7 +3575,7 @@
 }
 },
 "12781": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Museu da Presidência da República",
@@ -3575,7 +3601,7 @@
 }
 },
 "12617": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Um Corpo que Dança - Ballet Gulbenkian 1965-2005",
@@ -3601,7 +3627,7 @@
 }
 },
 "12293": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Raízes e Frutos",
@@ -3627,7 +3653,7 @@
 }
 },
 "9038": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Bem Bom - Realidade e Ficção",
@@ -3653,7 +3679,7 @@
 }
 },
 "12427": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Pobreza Zero - O Futuro a Construir",
@@ -3679,7 +3705,7 @@
 }
 },
 "7749": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Torres & Cometas",
@@ -3705,7 +3731,7 @@
 }
 },
 "10171": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Carnaval Guiné-Bissau - Do Auge ao Resgate",
@@ -3731,7 +3757,7 @@
 }
 },
 "12231": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Vida é um Autocarro Vazio",
@@ -3757,7 +3783,7 @@
 }
 },
 "12107": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Destino: Portugal",
@@ -3783,7 +3809,7 @@
 }
 },
 "6866": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Resistir à Cegueira do Mundo - Eduardo Prado Coelho",
@@ -3809,7 +3835,7 @@
 }
 },
 "12035": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Salto Mortal",
@@ -3835,7 +3861,7 @@
 }
 },
 "11662": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Conceição Matos: Coragem Hoje, Abraços Amanhã",
@@ -3861,7 +3887,7 @@
 }
 },
 "8946": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Bom Jesus do Monte",
@@ -3887,7 +3913,7 @@
 }
 },
 "11945": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugal, Uma Casa Para Todos",
@@ -3920,7 +3946,7 @@
 }
 },
 "11935": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Fajãs do Tempo",
@@ -3946,7 +3972,7 @@
 }
 },
 "11933": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ecos da Terra",
@@ -3972,7 +3998,7 @@
 }
 },
 "11870": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Pão que o Diabo Amassou",
@@ -3998,7 +4024,7 @@
 }
 },
 "11840": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Prisioneiros de Guerra",
@@ -4024,7 +4050,7 @@
 }
 },
 "11795": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Uma Cidade Imaginada",
@@ -4050,7 +4076,7 @@
 }
 },
 "11589": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Impressões do Oriente: As Viagens de Fernão Mendes Pinto de Goa a Malaca",
@@ -4076,7 +4102,7 @@
 }
 },
 "9539": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Arte da Cura",
@@ -4102,7 +4128,7 @@
 }
 },
 "9030": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Vida e Obra de José Luís Tinoco",
@@ -4128,7 +4154,7 @@
 }
 },
 "10459": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Laurinha",
@@ -4154,7 +4180,7 @@
 }
 },
 "8322": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Nada Será Como Dante",
@@ -4193,7 +4219,7 @@
 }
 },
 "8001": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Encontro D´Águas - Segredos da Ria e do Baixo Vouga Lagunar",
@@ -4219,7 +4245,7 @@
 }
 },
 "8366": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "João Villaret - O Domador da Voz",
@@ -4245,7 +4271,7 @@
 }
 },
 "8602": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Maria Gabriela Llansol - Um Olhar Intenso Pode Incendiar o Texto",
@@ -4271,7 +4297,7 @@
 }
 },
 "10829": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Viagem a Portugal",
@@ -4297,7 +4323,7 @@
 }
 },
 "10795": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Longevidade - Desafios Económicos e Sociais",
@@ -4330,7 +4356,7 @@
 }
 },
 "10770": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Heróis Olímpicos",
@@ -4356,7 +4382,7 @@
 }
 },
 "10769": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "12 de Outubro de 1972: O Dia em que Perdemos o Medo",
@@ -4382,7 +4408,7 @@
 }
 },
 "10660": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Laji, Histórias de Refugiados em Portugal",
@@ -4408,7 +4434,7 @@
 }
 },
 "10630": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Únicos & Singulares",
@@ -4434,7 +4460,7 @@
 }
 },
 "9366": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Francisco Lyon de Castro: Maior que a Censura",
@@ -4460,7 +4486,7 @@
 }
 },
 "10436": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Eunice & Ruy - Viagem ao Princípio",
@@ -4486,7 +4512,7 @@
 }
 },
 "10399": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Lisboa: Cidade Triste e Alegre",
@@ -4512,7 +4538,7 @@
 }
 },
 "10368": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Isabel II e Portugal",
@@ -4538,7 +4564,7 @@
 }
 },
 "2958": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Uma Montanha do Tamanho do Homem",
@@ -4564,7 +4590,7 @@
 }
 },
 "10262": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Compositores Portugueses Contemporâneos: António Ferreira dos Santos",
@@ -4590,7 +4616,7 @@
 }
 },
 "10252": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Juventudes",
@@ -4616,7 +4642,7 @@
 }
 },
 "10170": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Bonecreiros da Folia",
@@ -4642,7 +4668,7 @@
 }
 },
 "10174": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Fundação Inatel - Uma Longa História (Versão 60´)",
@@ -4668,7 +4694,7 @@
 }
 },
 "9808": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "As Coisas em Volta: A Vida Misteriosa dos Objectos",
@@ -4694,7 +4720,7 @@
 }
 },
 "8458": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ni Hao China",
@@ -4720,7 +4746,7 @@
 }
 },
 "9614": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Jornal do Fundão: O Sonho e as Causas",
@@ -4746,7 +4772,7 @@
 }
 },
 "9732": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "António Coimbra de Matos: O Olhar Nos Outros",
@@ -4772,7 +4798,7 @@
 }
 },
 "9694": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Beatriz Costa: A Alegria é a Minha Religião",
@@ -4798,7 +4824,7 @@
 }
 },
 "9402": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Soa",
@@ -4824,7 +4850,7 @@
 }
 },
 "9398": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Future Makers",
@@ -4850,7 +4876,7 @@
 }
 },
 "9267": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Elogio da Luz",
@@ -4876,7 +4902,7 @@
 }
 },
 "9305": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "História do Teatro de Revista em Portugal - A Revista após o 25 de Abril de 1974",
@@ -4902,7 +4928,7 @@
 }
 },
 "9338": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Há 100 Anos, A Seara Nova",
@@ -4928,7 +4954,7 @@
 }
 },
 "9099": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Seis Décadas de Televisão (Minidocs)",
@@ -4954,7 +4980,7 @@
 }
 },
 "9197": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Na Rota dos Vinhos da Ilha do Pico",
@@ -4980,7 +5006,7 @@
 }
 },
 "8795": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Bow",
@@ -5006,7 +5032,7 @@
 }
 },
 "8940": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Começar de Novo",
@@ -5032,7 +5058,7 @@
 }
 },
 "9043": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sou Autor do Meu Nome - Mia Couto",
@@ -5058,7 +5084,7 @@
 }
 },
 "9013": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Selvagens",
@@ -5084,7 +5110,7 @@
 }
 },
 "8451": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Iron Brothers - Irmandade de Ferro",
@@ -5110,7 +5136,7 @@
 }
 },
 "8943": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Bairro Português de Malaca",
@@ -5136,7 +5162,7 @@
 }
 },
 "8902": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mulheres em Portugal",
@@ -5162,7 +5188,7 @@
 }
 },
 "8868": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Senhora Dona Amélia",
@@ -5188,7 +5214,7 @@
 }
 },
 "8770": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mulheres na Resistência",
@@ -5214,7 +5240,7 @@
 }
 },
 "4648": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Sim, Eu Consigo - Ayham - My New Life",
@@ -5240,7 +5266,7 @@
 }
 },
 "8072": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Nós, Portugueses - Um Futuro por Desenhar",
@@ -5266,7 +5292,7 @@
 }
 },
 "6943": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Fabrico Internacional",
@@ -5292,7 +5318,7 @@
 }
 },
 "8028": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Migradores de Longa Distância: Entre o Tejo e o Ártico",
@@ -5318,7 +5344,7 @@
 }
 },
 "7665": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Francisco de Holanda - A Luz Esquecida do Renascimento",
@@ -5344,7 +5370,7 @@
 }
 },
 "7607": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Escolha Impossível",
@@ -5370,7 +5396,7 @@
 }
 },
 "7594": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Hotéis com História",
@@ -5396,7 +5422,7 @@
 }
 },
 "7360": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Príncipes do Nada",
@@ -5429,7 +5455,7 @@
 }
 },
 "7368": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Leva-me Contigo - O Documentário",
@@ -5455,7 +5481,7 @@
 }
 },
 "6274": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Enviado Especial",
@@ -5481,7 +5507,7 @@
 }
 },
 "6910": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "À Procura da Moça Dorita",
@@ -5507,7 +5533,7 @@
 }
 },
 "6919": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Carquejeiras - As Escravas do Porto",
@@ -5533,7 +5559,7 @@
 }
 },
 "7056": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Das Pedras Fez-se Terra: Histórias da Beira Baixa",
@@ -5559,7 +5585,7 @@
 }
 },
 "7020": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Acima das Nossas Possibilidades",
@@ -5585,7 +5611,7 @@
 }
 },
 "6829": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Nós, Portugueses - Nascer Para Não Morrer",
@@ -5611,7 +5637,7 @@
 }
 },
 "6729": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Júlio Isidro - 60 Anos de Televisão",
@@ -5637,7 +5663,7 @@
 }
 },
 "6668": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Beautiful Madeira",
@@ -5663,7 +5689,7 @@
 }
 },
 "4677": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Portugueses pelo Mundo",
@@ -5696,7 +5722,7 @@
 }
 },
 "6252": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Voz do Operário",
@@ -5722,7 +5748,7 @@
 }
 },
 "6110": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ole António Ole",
@@ -5748,7 +5774,7 @@
 }
 },
 "5545": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Cesina Bermudes - Uma Vida Só Não Basta",
@@ -5774,7 +5800,7 @@
 }
 },
 "4680": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Tarrafal",
@@ -5800,7 +5826,7 @@
 }
 },
 "5900": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Ilhas da Macaronésia (Madeira e Cabo Verde)",
@@ -5826,7 +5852,7 @@
 }
 },
 "1687": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Povo Que Ainda Canta",
@@ -5852,7 +5878,7 @@
 }
 },
 "5584": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "À Procura de António Botto",
@@ -5878,7 +5904,7 @@
 }
 },
 "1786": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Palcos Agora - Conhecer a Fundação Eugénio de Almeida em Évora",
@@ -5904,7 +5930,7 @@
 }
 },
 "4488": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Rosas de Ermera",
@@ -5930,7 +5956,7 @@
 }
 },
 "4533": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Arquiteto de Lisboa: Pardal Monteiro",
@@ -5956,7 +5982,7 @@
 }
 },
 "1522": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mulheres de Abril",
@@ -5982,7 +6008,7 @@
 }
 },
 "3438": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Voz e os Ouvidos do MFA",
@@ -6008,7 +6034,7 @@
 }
 },
 "3436": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Quando a Tropa Mandou na RTP",
@@ -6034,7 +6060,7 @@
 }
 },
 "3477": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "O Papa Que Veio do Sul",
@@ -6060,7 +6086,7 @@
 }
 },
 "2576": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Camilo de Oliveira",
@@ -6086,7 +6112,7 @@
 }
 },
 "2148": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Love Me Love Me Not",
@@ -6112,7 +6138,7 @@
 }
 },
 "2130": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Parque da Pena",
@@ -6138,7 +6164,7 @@
 }
 },
 "2095": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Show Me Lisbon",
@@ -6164,7 +6190,7 @@
 }
 },
 "15349": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Eunice Muñoz - Eu de Eunice",
@@ -6190,7 +6216,7 @@
 }
 },
 "1948": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Mundo dos Sentidos",
@@ -6216,7 +6242,7 @@
 }
 },
 "1926": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "Água Vai, Pedra Leva",
@@ -6242,7 +6268,7 @@
 }
 },
 "660": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "docs",
 "n": "A Casa e a Cidade",
@@ -6267,8 +6293,52 @@
 "xe": "The City after the City - This episode looks at the evolution of Portuguese urban space after the establishment of the democratic regime on 25 April…"
 }
 },
+"16815": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "film",
+"n": "San Andreas",
+"u": "https://www.rtp.pt/play/p16815/e973921/san-andreas",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 1,
+"c": "RTP1",
+"x": "Um devastador sismo atinge a Califórnia. Ray, um piloto de helicóptero especializado em operações de resgate e salvamento, junta-se à sua mulher ",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"ne": "San Andreas",
+"xe": "A devastating earthquake strikes California. Ray, a helicopter pilot specializing in search and rescue operations, joins his wife …"
+}
+},
+"12864": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "film",
+"n": "Alice, Nova Iorque e Outras Histórias",
+"u": "https://www.rtp.pt/play/p12864/e973825/alice-nova-iorque-e-outras-historias",
+"d": "12 dez. 2026",
+"dk": "20261212",
+"e": 1,
+"c": "Alice",
+"x": "Sentindo-se perdida, Alice Maia (Sofia Mirpuri), filha de um veterano de guerra alcoólico (Zeca Medeiros) e grávida do namorado que morreu tragicame",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"ne": "Alice, New York and Other Stories",
+"xe": "Feeling lost, Alice Maia (Sofia Mirpuri), the daughter of an alcoholic war veteran (Zeca Medeiros) and pregnant by her boyfriend who tragically die…"
+}
+},
 "16248": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Amo-te Imenso",
@@ -6290,7 +6360,7 @@
 }
 },
 "13192": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Cinco Dias, Cinco Noites",
@@ -6312,7 +6382,7 @@
 }
 },
 "16687": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Grand Tour",
@@ -6334,7 +6404,7 @@
 }
 },
 "13685": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Alma Viva",
@@ -6356,7 +6426,7 @@
 }
 },
 "7943": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Kilas, o Mau da Fita",
@@ -6378,7 +6448,7 @@
 }
 },
 "16771": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Vadio",
@@ -6400,7 +6470,7 @@
 }
 },
 "9064": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Impossibilidade de Estar Só",
@@ -6421,30 +6491,8 @@
 "xe": "Due to a severe immunodeficiency, 20-year-old Alice is unable to leave her house. Her life is reduced to the four walls of her home and a…"
 }
 },
-"5320": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "film",
-"n": "A Família Ventura",
-"u": "https://www.rtp.pt/play/p5320/e965978/a-familia-ventura",
-"d": "08 nov. 2026",
-"dk": "20261108",
-"e": 1,
-"c": "RTP Memória",
-"x": "Em Vale da Figueira, os Ventura preparam-se para, pela primeira vez, passar o Natal sem a companhia dos filhos e netos. Como muitas outras, esta famí",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"ne": "The Ventura Family",
-"xe": "In Vale da Figueira, the Venturas get ready to spend Christmas without their children and grandchildren for the first time. Like many other…"
-}
-},
 "8807": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Uma Vida à Espera",
@@ -6466,7 +6514,7 @@
 }
 },
 "11632": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Sombra - Uma Mãe Sabe",
@@ -6488,7 +6536,7 @@
 }
 },
 "11595": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Vencidos da Vida",
@@ -6510,7 +6558,7 @@
 }
 },
 "16978": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Correr o Fado",
@@ -6532,7 +6580,7 @@
 }
 },
 "16957": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Teu Rosto Será o Último",
@@ -6554,7 +6602,7 @@
 }
 },
 "7347": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Pedro e Inês",
@@ -6576,7 +6624,7 @@
 }
 },
 "8208": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Ego de Egas",
@@ -6598,7 +6646,7 @@
 }
 },
 "8776": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Protagonista",
@@ -6620,7 +6668,7 @@
 }
 },
 "12558": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Nunca Nada Aconteceu",
@@ -6642,7 +6690,7 @@
 }
 },
 "15991": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Idade da Pedra",
@@ -6664,7 +6712,7 @@
 }
 },
 "15954": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Sibila",
@@ -6686,7 +6734,7 @@
 }
 },
 "15725": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Minha Casinha",
@@ -6708,7 +6756,7 @@
 }
 },
 "15572": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Bela América",
@@ -6730,7 +6778,7 @@
 }
 },
 "15487": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "As Noites Ainda Cheiram a Pólvora",
@@ -6752,7 +6800,7 @@
 }
 },
 "13632": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "2 Duros de Roer",
@@ -6774,7 +6822,7 @@
 }
 },
 "13098": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "KM 224",
@@ -6796,7 +6844,7 @@
 }
 },
 "15074": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Excelência",
@@ -6818,7 +6866,7 @@
 }
 },
 "7707": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Uma SMS para Antígona",
@@ -6840,7 +6888,7 @@
 }
 },
 "15046": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Légua",
@@ -6862,7 +6910,7 @@
 }
 },
 "14992": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Anjo do Tesouro de Mafra",
@@ -6884,7 +6932,7 @@
 }
 },
 "14919": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Aplaudido Dramaturgo Curado Pelas Pílulas Pink",
@@ -6906,7 +6954,7 @@
 }
 },
 "14641": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Um Filme do Caraças",
@@ -6928,7 +6976,7 @@
 }
 },
 "14269": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Pôr do Sol - O Mistério do Colar de São Cajó",
@@ -6950,7 +6998,7 @@
 }
 },
 "2495": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Leão da Estrela - Minissérie",
@@ -6972,7 +7020,7 @@
 }
 },
 "12857": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Os Fotocines",
@@ -6994,7 +7042,7 @@
 }
 },
 "13943": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Anel",
@@ -7016,7 +7064,7 @@
 }
 },
 "13902": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Conto do Nadador",
@@ -7038,7 +7086,7 @@
 }
 },
 "13823": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Bully",
@@ -7060,7 +7108,7 @@
 }
 },
 "13828": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Ponte Atlântico",
@@ -7082,7 +7130,7 @@
 }
 },
 "13811": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Chefe do Meu Pai Era um Democrata e Ninguém Sabia",
@@ -7104,7 +7152,7 @@
 }
 },
 "12557": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Criança",
@@ -7126,7 +7174,7 @@
 }
 },
 "7747": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Praia da Amália",
@@ -7148,7 +7196,7 @@
 }
 },
 "13683": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Restos do Vento",
@@ -7170,7 +7218,7 @@
 }
 },
 "13612": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Curral de Moinas - Os Banqueiros do Povo",
@@ -7192,7 +7240,7 @@
 }
 },
 "13272": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Salgueiro Maia - O Implicado",
@@ -7214,7 +7262,7 @@
 }
 },
 "10828": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Cuba Libre nos Bastidores",
@@ -7236,7 +7284,7 @@
 }
 },
 "12186": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Abandonados",
@@ -7258,7 +7306,7 @@
 }
 },
 "12048": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Pôr do Sol - Episódio Especial Bloopers",
@@ -7280,7 +7328,7 @@
 }
 },
 "10580": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Uma Conversa em Família",
@@ -7302,7 +7350,7 @@
 }
 },
 "8764": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Variações",
@@ -7324,7 +7372,7 @@
 }
 },
 "10186": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Juventudes",
@@ -7346,7 +7394,7 @@
 }
 },
 "9769": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Listen",
@@ -7368,7 +7416,7 @@
 }
 },
 "7017": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Djon Africa",
@@ -7390,7 +7438,7 @@
 }
 },
 "8204": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Próximo Futuro",
@@ -7412,7 +7460,7 @@
 }
 },
 "7314": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Escola das Artes",
@@ -7434,7 +7482,7 @@
 }
 },
 "7574": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Até que o Porno nos Separe",
@@ -7456,7 +7504,7 @@
 }
 },
 "3525": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Amor é Lindo... Porque Sim!",
@@ -7478,7 +7526,7 @@
 }
 },
 "3915": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "A Canção de Lisboa",
@@ -7500,7 +7548,7 @@
 }
 },
 "4132": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Pátio das Cantigas",
@@ -7522,7 +7570,7 @@
 }
 },
 "2534": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "O Pátio das Cantigas - Minissérie",
@@ -7544,7 +7592,7 @@
 }
 },
 "1886": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "film",
 "n": "Os Filhos do Rock - Making Of",
@@ -7566,7 +7614,7 @@
 }
 },
 "9023": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "food",
 "n": "Gastronomia Local",
@@ -7592,7 +7640,7 @@
 }
 },
 "7193": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "food",
 "n": "Chefs de Casa",
@@ -7618,7 +7666,7 @@
 }
 },
 "2545": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "food",
 "n": "Manual de Instruções",
@@ -7644,7 +7692,7 @@
 }
 },
 "2398": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "food",
 "n": "Na Cozinha com Henrique Sá Pessoa",
@@ -7670,7 +7718,7 @@
 }
 },
 "17431": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "A Arquiteta",
@@ -7696,7 +7744,7 @@
 }
 },
 "7049": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Silêncio",
@@ -7722,7 +7770,7 @@
 }
 },
 "17432": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Um Dos Rapazes",
@@ -7748,7 +7796,7 @@
 }
 },
 "17422": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Nenhum Anjo",
@@ -7774,7 +7822,7 @@
 }
 },
 "17421": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "All The Way Up: Caminho para A Fama",
@@ -7800,7 +7848,7 @@
 }
 },
 "16035": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "O Corno do Centeio",
@@ -7826,7 +7874,7 @@
 }
 },
 "17297": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Sobretudo de Noite",
@@ -7852,7 +7900,7 @@
 }
 },
 "17310": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "A Ferro e Fogo",
@@ -7878,7 +7926,7 @@
 }
 },
 "15493": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "A Febre",
@@ -7904,7 +7952,7 @@
 }
 },
 "16906": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Isto Não é a Suécia",
@@ -7930,7 +7978,7 @@
 }
 },
 "17008": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Zorras",
@@ -7956,7 +8004,7 @@
 }
 },
 "17001": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "A Idade da Ira",
@@ -7982,7 +8030,7 @@
 }
 },
 "16907": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Dezoito",
@@ -8008,7 +8056,7 @@
 }
 },
 "16905": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "HIT",
@@ -8034,7 +8082,7 @@
 }
 },
 "16926": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Népia",
@@ -8060,7 +8108,7 @@
 }
 },
 "15480": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Um Chá no Deserto",
@@ -8086,7 +8134,7 @@
 }
 },
 "16711": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Viciados",
@@ -8112,7 +8160,7 @@
 }
 },
 "16712": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Não Se Passa Nada",
@@ -8138,7 +8186,7 @@
 }
 },
 "16625": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Pequenos Reis",
@@ -8164,7 +8212,7 @@
 }
 },
 "16624": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Plano de Fuga",
@@ -8190,7 +8238,7 @@
 }
 },
 "16477": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Tu e Eu",
@@ -8216,7 +8264,7 @@
 }
 },
 "16573": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Em Fuga",
@@ -8242,7 +8290,7 @@
 }
 },
 "16570": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Depois da Festa",
@@ -8268,7 +8316,7 @@
 }
 },
 "16482": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "À Escuta",
@@ -8294,7 +8342,7 @@
 }
 },
 "16480": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Histórias Eróticas",
@@ -8320,7 +8368,7 @@
 }
 },
 "16479": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "As Golpistas",
@@ -8346,7 +8394,7 @@
 }
 },
 "16476": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Lindos de Morrer",
@@ -8372,7 +8420,7 @@
 }
 },
 "16270": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "O Casal da Porta ao Lado - Atração Fatal",
@@ -8398,7 +8446,7 @@
 }
 },
 "16269": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "O Casal da Porta ao Lado",
@@ -8424,7 +8472,7 @@
 }
 },
 "15980": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Somos As Lady Parts",
@@ -8457,7 +8505,7 @@
 }
 },
 "15981": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "foreign",
 "n": "Tudo O Que Sei Sobre O Amor",
@@ -8482,76 +8530,43 @@
 "xe": "When a work trip to New York turns into a solo holiday, Maggie unexpectedly finds herself caught up in a turbulent romance…"
 }
 },
-"17275": {
-"last_seen": "2026-12-07",
+"15726": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "fun",
+"n": "Missão: 100% Português",
+"u": "https://www.rtp.pt/play/p15726/e973909/missao-100-portugues",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 3,
+"c": "RTP1",
+"x": "João Paulo Rodrigues e Catarina Maia vão descobrir o que Portugal tem de melhor…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+3
+],
+"ne": "Mission: 100% Portuguese",
+"xe": "João Paulo Rodrigues and Catarina Maia set out to discover the best that Portugal has to offer…"
+}
+},
+"15334": {
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "O Preço Certo",
-"u": "https://www.rtp.pt/play/p17275/e972374/o-preco-certo",
-"d": "04 dez. 2026",
-"dk": "20261204",
+"u": "https://www.rtp.pt/play/p15334/e973777/o-preco-certo",
+"d": "12 dez. 2026",
+"dk": "20261212",
 "e": 12,
 "c": "RTP1",
 "x": "No \"Preço Certo\", as emoções são garantidas!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p15334/e971739/o-preco-certo",
-"d": "03 dez. 2026",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-6,
-10
-],
-"ne": "The Price Is Right",
-"xe": "On \"O Preço Certo\", emotions are guaranteed!"
-}
-},
-"17324": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "fun",
-"n": "Gabinete de Curiosidades",
-"u": "https://www.rtp.pt/play/p17324/e971975/gabinete-de-curiosidades",
-"d": "04 dez. 2026",
-"dk": "20261204",
-"e": 12,
-"c": "RTP2",
-"x": "Porque só a curiosidade mata a ignorância…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-6,
-10
-],
-"ne": "Cabinet of Curiosities",
-"xe": "Because only curiosity kills ignorance…"
-}
-},
-"17164": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "fun",
-"n": "Tonight Show By Night",
-"u": "https://www.rtp.pt/play/p17164/e971757/tonight-show-by-night",
-"d": "03 dez. 2026",
-"dk": "20261203",
-"e": 11,
-"c": "RTP1",
-"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
 "xs": 1,
 "note": "",
 "tag": "",
@@ -8563,12 +8578,38 @@
 8,
 10
 ],
-"ne": "Tonight Show By Night",
-"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!"
+"ne": "The Price Is Right",
+"xe": "On \"O Preço Certo\", emotions are guaranteed!"
+}
+},
+"17324": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "fun",
+"n": "Gabinete de Curiosidades",
+"u": "https://www.rtp.pt/play/p17324/e973547/gabinete-de-curiosidades",
+"d": "11 dez. 2026",
+"dk": "20261211",
+"e": 12,
+"c": "RTP2",
+"x": "Porque só a curiosidade mata a ignorância…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+9,
+10
+],
+"ne": "Cabinet of Curiosities",
+"xe": "Because only curiosity kills ignorance…"
 }
 },
 "17442": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Em Casa d´Amália: Dia Mundial do Fado - Especial Assembleia da República",
@@ -8594,7 +8635,7 @@
 }
 },
 "16549": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Agarra-me Se Puderes",
@@ -8620,7 +8661,7 @@
 }
 },
 "17048": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "The Floor",
@@ -8646,7 +8687,7 @@
 }
 },
 "17153": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Caixa Alfama - Em Casa d´Amália ao Vivo",
@@ -8685,7 +8726,7 @@
 }
 },
 "16913": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Em Casa d´ Amália",
@@ -8724,7 +8765,7 @@
 }
 },
 "16775": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Porta Pró Milhão",
@@ -8750,7 +8791,7 @@
 }
 },
 "16661": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Herói Nacional",
@@ -8783,7 +8824,7 @@
 }
 },
 "16886": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "IPMA - International Portuguese Music Awards 2026",
@@ -8809,7 +8850,7 @@
 }
 },
 "16606": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Tradição Z",
@@ -8842,7 +8883,7 @@
 }
 },
 "16745": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Taskmaster - Melhores Momentos",
@@ -8881,7 +8922,7 @@
 }
 },
 "16438": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Taskmaster",
@@ -8914,7 +8955,7 @@
 }
 },
 "15601": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Joker",
@@ -8940,7 +8981,7 @@
 }
 },
 "16439": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Um Mundo na Aldeia",
@@ -8966,7 +9007,7 @@
 }
 },
 "16275": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Alguém Tem de o Fazer",
@@ -8999,7 +9040,7 @@
 }
 },
 "15902": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Rebobinar Portugal",
@@ -9025,7 +9066,7 @@
 }
 },
 "16036": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Taskmaster - Especial de Fim de Ano",
@@ -9051,7 +9092,7 @@
 }
 },
 "14673": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Em Casa d´ Amália - Brejão",
@@ -9077,7 +9118,7 @@
 }
 },
 "1399": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Portugueses Pelo Mundo - Especial Beirais",
@@ -9103,7 +9144,7 @@
 }
 },
 "9223": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Joga Quem Quizzer",
@@ -9129,7 +9170,7 @@
 }
 },
 "13306": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Mesa Portuguesa... com Estrelas Com Certeza! - Especial 1974",
@@ -9155,7 +9196,7 @@
 }
 },
 "12144": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Curral de Moinas - Os Banqueiros do Povo",
@@ -9181,7 +9222,7 @@
 }
 },
 "10389": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Depois, Vai-se a Ver e Nada",
@@ -9207,7 +9248,7 @@
 }
 },
 "2069": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Nelo & Idália",
@@ -9233,7 +9274,7 @@
 }
 },
 "9468": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Unidos ao Clube",
@@ -9266,7 +9307,7 @@
 }
 },
 "6631": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Ano em Revista 2019",
@@ -9292,7 +9333,7 @@
 }
 },
 "9531": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "#SÓQNÃO",
@@ -9331,7 +9372,7 @@
 }
 },
 "9165": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Pôr do Sol",
@@ -9357,7 +9398,7 @@
 }
 },
 "8194": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Patrulha da Noite - Especial",
@@ -9383,7 +9424,7 @@
 }
 },
 "7402": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Desliga a Televisão",
@@ -9409,7 +9450,7 @@
 }
 },
 "7647": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Eduardo Madeira Convida",
@@ -9435,7 +9476,7 @@
 }
 },
 "4249": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Janela Indiscreta",
@@ -9468,7 +9509,7 @@
 }
 },
 "4287": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Excursões Air Lino",
@@ -9494,7 +9535,7 @@
 }
 },
 "4460": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "1986",
@@ -9520,7 +9561,7 @@
 }
 },
 "2882": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "fun",
 "n": "Animais Anónimos",
@@ -9552,18 +9593,44 @@
 "xe": "Nuno Markl and Ana Galvão celebrating the love of pets…"
 }
 },
+"16694": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "intl",
+"n": "Como o Dinheiro Moldou o Mundo",
+"u": "https://www.rtp.pt/play/p16694/e973062/como-o-dinheiro-moldou-o-mundo",
+"d": "10 dez. 2026",
+"dk": "20261210",
+"e": 6,
+"c": "RTP2",
+"x": "O Caminho Chinês - Na China, tudo começou nos túmulos de figuras importantes há cerca de cinco mil anos, onde foram colocadas conchas de cauri que",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+6,
+6
+],
+"ne": "How Money Shaped the World",
+"xe": "The Chinese Way - In China, it all began in the tombs of important figures about five thousand years ago, where cowrie shells were placed that…"
+}
+},
 "16838": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Castelos do Ar",
-"u": "https://www.rtp.pt/play/p16838/e972589/castelos-do-ar",
-"d": "07 dez. 2026",
-"dk": "20261207",
-"e": 6,
+"u": "https://www.rtp.pt/play/p16838/e973037/castelos-do-ar",
+"d": "10 dez. 2026",
+"dk": "20261210",
+"e": 8,
 "c": "RTP2",
-"x": "França - França conta com mais de 40 000 castelos. Desde antigas fortalezas que remontam ao século XI até castelos de montanha e palácios de cont",
-"xs": 0,
+"x": "Uma perspetiva inédita dos castelos mais majestosos de França, Itália, Áustria e Roménia…",
+"xs": 1,
 "note": "",
 "tag": "",
 "r": 0,
@@ -9578,15 +9645,15 @@
 }
 ],
 "cov": [
-5,
-5
+8,
+8
 ],
-"ne": "Castles in the Air",
-"xe": "France - France has more than 40,000 castles. From ancient fortresses dating back to the 11th century to mountain castles and palaces of cont…"
+"ne": "Castles from the Air",
+"xe": "A never-before-seen perspective on the most majestic castles of France, Italy, Austria and Romania…"
 }
 },
 "15400": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Ecos da História",
@@ -9611,60 +9678,8 @@
 "xe": "Tito and Stalin: From Harmony to Hatred - Although in 1945 Stalin had imposed his leadership over the socialist world, this well-oiled machine quickly…"
 }
 },
-"16694": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "intl",
-"n": "Como o Dinheiro Moldou o Mundo",
-"u": "https://www.rtp.pt/play/p16694/e971717/como-o-dinheiro-moldou-o-mundo",
-"d": "03 dez. 2026",
-"dk": "20261203",
-"e": 5,
-"c": "RTP2",
-"x": "A Era dos Impérios - A partir do século IV a.C., os grandes impérios utilizaram a moeda como combustível para a sua expansão. Esta nova era come�",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-5,
-5
-],
-"ne": "How Money Shaped the World",
-"xe": "The Age of Empires - Starting in the 4th century BC, great empires used coins as fuel for their expansion. This new era beg…"
-}
-},
-"17371": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "intl",
-"n": "Do Rio ao Mar",
-"u": "https://www.rtp.pt/play/p17371/e970732/do-rio-ao-mar",
-"d": "28 nov. 2026",
-"dk": "20261128",
-"e": 1,
-"c": "RTP1",
-"x": "Tamisa - François Pécheux navega pelo rio Tamisa, desde a sua nascente, junto à fronteira com o País de Gales, até à foz no Mar do Norte, passan",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "From River to Sea",
-"xe": "Thames - François Pécheux sails along the River Thames, from its source near the border with Wales to its mouth at the North Sea, passing…"
-}
-},
 "17408": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Múmias do Egito - Em Busca da Imortalidade",
@@ -9689,34 +9704,8 @@
 "xe": "Non-invasive imaging of mummies provides paleopathological and cultural information, revealing the life, beliefs, and anatomical knowledge…"
 }
 },
-"15140": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "intl",
-"n": "Shakespeare: A Ascensão de um Génio",
-"u": "https://www.rtp.pt/play/p15140/e969311/shakespeare-a-ascensao-de-um-genio",
-"d": "22 nov. 2026",
-"dk": "20261122",
-"e": 1,
-"c": "RTP2",
-"x": "A vida e o legado de Shakespeare são ameaçados quando a Conspiração da Pólvora revela um segredo que ele toda a vida tentou esconder: a sua famí",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Shakespeare: The Rise of a Genius",
-"xe": "Shakespeare's life and legacy are threatened when the Gunpowder Plot reveals a secret he has tried to hide all his life: his family…"
-}
-},
 "17426": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Mulheres Aventureiras de Bicicleta",
@@ -9742,7 +9731,7 @@
 }
 },
 "17423": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Maravilhosa Provença",
@@ -9768,7 +9757,7 @@
 }
 },
 "17335": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Deus e Ciência",
@@ -9794,7 +9783,7 @@
 }
 },
 "17406": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Miguel Ângelo: Escândalo na Capela Sistina",
@@ -9820,7 +9809,7 @@
 }
 },
 "14135": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "1874 - O Despertar do Impressionismo",
@@ -9846,7 +9835,7 @@
 }
 },
 "17209": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Ibéria: Uma Terra de Paixões",
@@ -9872,7 +9861,7 @@
 }
 },
 "17206": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Atenas: Berço da Democracia",
@@ -9898,7 +9887,7 @@
 }
 },
 "17350": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "O Misterioso Norte do Vietname: No Reino das Florestas Montanhosas",
@@ -9924,7 +9913,7 @@
 }
 },
 "17322": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Floresta Selvagem",
@@ -9950,7 +9939,7 @@
 }
 },
 "17258": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Como Burlar Meio Mundo",
@@ -9976,7 +9965,7 @@
 }
 },
 "16774": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Espíritos do Deserto: Os Leões da Costa dos Esqueletos",
@@ -10002,7 +9991,7 @@
 }
 },
 "17281": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Austrália Tropical Original",
@@ -10028,7 +10017,7 @@
 }
 },
 "17304": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Estátua da Liberdade - Segredos de um Ícone",
@@ -10054,7 +10043,7 @@
 }
 },
 "17303": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Sozinho num Atol Secreto",
@@ -10080,7 +10069,7 @@
 }
 },
 "17302": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Vivam os Micróbios!",
@@ -10106,7 +10095,7 @@
 }
 },
 "17137": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Guerra Aérea - A História",
@@ -10132,7 +10121,7 @@
 }
 },
 "17264": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Catatuas-Negras em Risco de Vida",
@@ -10158,7 +10147,7 @@
 }
 },
 "16726": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Guerra dos Mundos: O Romance Profético",
@@ -10184,7 +10173,7 @@
 }
 },
 "17260": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "O Negócio do ADN - O Novo Eldorado",
@@ -10210,7 +10199,7 @@
 }
 },
 "17142": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Homo Gastronomicus - Redescobrir o Sabor",
@@ -10236,7 +10225,7 @@
 }
 },
 "17138": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Mao: Vida e Legado",
@@ -10262,7 +10251,7 @@
 }
 },
 "17134": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "O Vivente",
@@ -10288,7 +10277,7 @@
 }
 },
 "17169": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Viva Varda!",
@@ -10314,7 +10303,7 @@
 }
 },
 "17136": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Renoir, A Ode ao Amor",
@@ -10340,7 +10329,7 @@
 }
 },
 "15137": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Segredos das Casas e Jardins Históricos da Grã-Bretanha",
@@ -10373,7 +10362,7 @@
 }
 },
 "16560": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Cidades de Ouro: O Grande Mal-Entendido",
@@ -10399,7 +10388,7 @@
 }
 },
 "16399": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Viagem de Ulisses no Mediterrâneo",
@@ -10425,7 +10414,7 @@
 }
 },
 "16937": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Verdade Nua e Crua",
@@ -10451,7 +10440,7 @@
 }
 },
 "16557": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Os Rosenberg: Espiões Atómicos",
@@ -10477,7 +10466,7 @@
 }
 },
 "16617": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "De Istambul ao Cairo: Mil e Uma Maneiras de Ser Moderno",
@@ -10503,7 +10492,7 @@
 }
 },
 "16554": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Os Últimos Segredos da Humanidade",
@@ -10529,7 +10518,7 @@
 }
 },
 "16966": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "O Grande Nevoeiro",
@@ -10555,7 +10544,7 @@
 }
 },
 "16918": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "As Últimas Pegadas do Neandertal",
@@ -10581,7 +10570,7 @@
 }
 },
 "16449": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Ilha dos Museus de Berlim: A História de uma Nação",
@@ -10607,7 +10596,7 @@
 }
 },
 "12413": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Mais Longa Jornada",
@@ -10633,7 +10622,7 @@
 }
 },
 "16447": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Ilhas Japonesas Vistas do Ar",
@@ -10659,7 +10648,7 @@
 }
 },
 "16372": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Camboja Visto do Céu",
@@ -10685,7 +10674,7 @@
 }
 },
 "15193": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Sussex, a Joia de Inglaterra",
@@ -10711,7 +10700,7 @@
 }
 },
 "16015": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Maldição do Açúcar",
@@ -10737,7 +10726,7 @@
 }
 },
 "15174": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Supercidade: Banguecoque",
@@ -10763,7 +10752,7 @@
 }
 },
 "15638": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Ida Lupino: A Noiva Rebelde de Hollywood",
@@ -10789,7 +10778,7 @@
 }
 },
 "15177": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Supercidade: Tóquio",
@@ -10815,7 +10804,7 @@
 }
 },
 "12990": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Cidades Impossíveis",
@@ -10841,7 +10830,7 @@
 }
 },
 "14482": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Timex: Uma Revolução Por Contar",
@@ -10867,7 +10856,7 @@
 }
 },
 "10836": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Distopia",
@@ -10893,7 +10882,7 @@
 }
 },
 "13562": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Havana de Padura",
@@ -10919,7 +10908,7 @@
 }
 },
 "10193": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "No Reino do Dragão",
@@ -10945,7 +10934,7 @@
 }
 },
 "10062": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "A Máscara e as Aldeias",
@@ -10971,7 +10960,7 @@
 }
 },
 "8670": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Big Cities",
@@ -10997,7 +10986,7 @@
 }
 },
 "7391": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "intl",
 "n": "Megaoperação",
@@ -11022,14 +11011,40 @@
 "xe": "More than designing infrastructure, engineering is about building dreams, overcoming obstacles, and having the ambition to grow and go further. …"
 }
 },
-"17486": {
-"last_seen": "2026-12-07",
+"11101": {
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
-"n": "As Aventuras de Lia - O Senhor da Palha",
-"u": "https://www.rtp.pt/play/zigzag/p17486/e972579/as-aventuras-de-lia",
-"d": "07 dez. 2026",
-"dk": "20261207",
+"n": "Luke, O Viajante no Tempo - A rapariga que sonha em tornar-se cavaleira",
+"u": "https://www.rtp.pt/play/zigzag/p11101/e973990/luke-o-viajante-no-tempo",
+"d": "14 dez. 2026",
+"dk": "20261214",
+"e": 0,
+"c": "Luke",
+"x": "Vem viver grandes aventuras e viajar no tempo com o Luke! Luke é um rapaz que viaja para vários mundos e épocas diferentes dentro de um elevador muito especial: um elevador que viaja no tempo! Uma emocionante aventura com Luke está prestes a começar!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+6,
+10
+],
+"ne": "Luke, the Time Traveler - The Girl Who Dreams of Becoming a Knight",
+"xe": "Come live great adventures and travel through time with Luke! Luke is a boy who travels to many different worlds and eras inside a very special elevator: an elevator that travels through time! An exciting adventure with Luke is about to begin!"
+}
+},
+"17486": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "kids",
+"n": "As Aventuras de Lia - Os Hamsterríveis",
+"u": "https://www.rtp.pt/play/zigzag/p17486/e973982/as-aventuras-de-lia",
+"d": "14 dez. 2026",
+"dk": "20261214",
 "e": 0,
 "c": "As Aventuras de Lia",
 "x": "Uma viagem ao mundo da Idade Média, repleta de aventura, humor, amizade e personagens inesquecíveis! Lia é uma jovem corajosa, astuta e irreverente que vive na Cidade da Névoa, uma cidade medieval. Ágil e destemida, tanto é capaz de saltar de telhado em telhado como de se disfarçar de princesa para cumprir as suas missões. Ao lado dos seus inseparáveis companheiros - um cavaleiro trapalhão, um bob…",
@@ -11041,21 +11056,21 @@
 "pt": 1,
 "more": [],
 "cov": [
-4,
-6
+8,
+10
 ],
-"ne": "The Adventures of Lia - The Straw Lord",
-"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship, and unforgettable characters! Lia is a brave, cunning, and irreverent young woman who lives in the City of Mist, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a bob…"
+"ne": "The Adventures of Lia - The Hamsterrible Ones",
+"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship and unforgettable characters! Lia is a brave, clever and irreverent young woman who lives in the City of Mist, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a bob…"
 }
 },
 "17466": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Mush-Mush e os Mushimelos",
-"u": "https://www.rtp.pt/play/zigzag/p17466/e972575/mush-mush-e-os-mushimelos",
-"d": "07 dez. 2026",
-"dk": "20261207",
+"u": "https://www.rtp.pt/play/zigzag/p17466/e973979/mush-mush-e-os-mushimelos",
+"d": "14 dez. 2026",
+"dk": "20261214",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Mush-Mush e os Mushimelos estão de volta para novas aventuras repletas de humor no seu maravilhoso mundo mágico! Numa pequena aldeia, no coração de uma floresta tranquila, Mush-Mush e os Mushimelos exploram e descobrem como a vida pode ser divertida e cheia de surpresas. Rodeados por uma comunidade acolhedora de todas as idades, formas e cores, vão aprender a conhecer-se melhor, a desenvolver os s…",
@@ -11067,21 +11082,21 @@
 "pt": 1,
 "more": [],
 "cov": [
-6,
-8
+9,
+10
 ],
 "ne": "Mush-Mush and the Mushimals",
 "xe": "Mush-Mush and the Mushimals are back for new adventures full of humor in their wonderful magical world! In a small village in the heart of a peaceful forest, Mush-Mush and the Mushimals explore and discover how life can be fun and full of surprises. Surrounded by a welcoming community of all ages, shapes, and colors, they learn to get to know each other better, to develop their…"
 }
 },
 "13603": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "O Refúgio da Audrey",
-"u": "https://www.rtp.pt/play/zigzag/p13603/e972763/audreys-shelter",
-"d": "06 dez. 2026",
-"dk": "20261206",
+"u": "https://www.rtp.pt/play/zigzag/p13603/e973883/audreys-shelter",
+"d": "13 dez. 2026",
+"dk": "20261213",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
@@ -11101,13 +11116,13 @@
 }
 },
 "9395": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Power Players",
-"u": "https://www.rtp.pt/play/zigzag/p9395/e972760/power-players",
-"d": "06 dez. 2026",
-"dk": "20261206",
+"u": "https://www.rtp.pt/play/zigzag/p9395/e974157/power-players",
+"d": "13 dez. 2026",
+"dk": "20261213",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Axel consegue fazer uma coisa que muitos meninos também gostariam: consegue transformar-se num mini super-herói! Axel é um menino de 9 anos que pode transformar-se num brinquedo vivo! Com a sua impressionante altura de brinquedo de 20 cm, este mini super-herói lidera um esquadrão de coloridos brinquedos animados!",
@@ -11127,13 +11142,13 @@
 }
 },
 "11658": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Nefertine no Nilo",
-"u": "https://www.rtp.pt/play/zigzag/p11658/e972766/nefertine-no-nilo",
-"d": "05 dez. 2026",
-"dk": "20261205",
+"u": "https://www.rtp.pt/play/zigzag/p11658/e974167/nefertine-no-nilo",
+"d": "12 dez. 2026",
+"dk": "20261212",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Nefertine é uma menina cheia de coragem e curiosidade e vive grandes aventuras com o seu melhor amigo Piramsés e a gata Micerina Nefertine é uma menina de oito anos que vive no antigo Egito e é dotada de uma curiosidade e coragem inesgotáveis. Ela aspira ser a primeira escriba mulher na história do Egito e está constantemente a registar as suas excitantes aventuras no seu papiro-diário. De vez em…",
@@ -11145,24 +11160,24 @@
 "pt": 1,
 "more": [],
 "cov": [
-9,
+10,
 10
 ],
 "ne": "Nefertine on the Nile",
 "xe": "Nefertine is a girl full of courage and curiosity who has great adventures with her best friend Piramsés and the cat Micerina. Nefertine is an eight-year-old girl who lives in ancient Egypt and has endless curiosity and courage. She aspires to be the first female scribe in Egyptian history and is constantly recording her exciting adventures in her papyrus diary. From time to…"
 }
 },
-"15890": {
-"last_seen": "2026-12-07",
+"17487": {
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
-"n": "Leo da Vinci",
-"u": "https://www.rtp.pt/play/zigzag/p15890/e972768/leo-da-vinci",
-"d": "05 dez. 2026",
-"dk": "20261205",
+"n": "Runes - O Poço de Urd",
+"u": "https://www.rtp.pt/play/zigzag/p17487/e973505/runes",
+"d": "11 dez. 2026",
+"dk": "20261211",
 "e": 0,
-"c": "RTP Zig Zag",
-"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
+"c": "Runes",
+"x": "Um jovem príncipe, uma identidade secreta e uma gruta repleta de mistérios: uma aventura épica onde as lendas normandas e vikings ganham vida! Normandia, século XI. O jovem Guilherme tem 12 anos e está destinado a tornar-se o futuro Duque da Normandia e Rei de Inglaterra. Após a morte do pai, e para escapar às intenções criminosas daqueles que ambicionam ocupar o trono, vive incógnito com uma famí…",
 "xs": 1,
 "note": "",
 "tag": "",
@@ -11171,21 +11186,47 @@
 "pt": 1,
 "more": [],
 "cov": [
-10,
-10
+1,
+7
 ],
-"ne": "Leo da Vinci",
-"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels."
+"ne": "Runes - The Well of Urd",
+"xe": "A young prince, a secret identity and a cave full of mysteries: an epic adventure where Norman and Viking legends come to life! Normandy, 11th century. Young William is 12 years old and is destined to become the future Duke of Normandy and King of England. After his father's death, and to escape the criminal intentions of those who covet the throne, he lives incognito with a fam…"
+}
+},
+"10686": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "kids",
+"n": "Ideiafix e os Irredutíveis",
+"u": "https://www.rtp.pt/play/zigzag/p10686/e973757/ideiafix-e-os-irredutiveis",
+"d": "11 dez. 2026",
+"dk": "20261211",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Ideiafix, o cão de Obelix, na luta contra os invasores Ano 52 a.C. Lutécia é inteiramente ocupada pelos romanos... bem, não é bem assim! Ideiafix e os Irredutíveis ainda resistem, agora e sempre, aos invasores! Com as suas travessuras, perseguições em alta velocidade e um toque de magia, Ideiafix e os Irredutíveis proporcionam muita diversão e aventuras para todos!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+3,
+3
+],
+"ne": "Dogmatix and the Indomitables",
+"xe": "Dogmatix, Obelix's dog, fighting the invaders. The year is 52 BC. Lutetia is completely occupied by the Romans... well, not quite! Dogmatix and the Indomitables still resist the invaders, now and always! With their mischief, high-speed chases and a touch of magic, Dogmatix and the Indomitables provide lots of fun and adventures for everyone!"
 }
 },
 "17172": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo",
-"u": "https://www.rtp.pt/play/zigzag/p17172/e971690/sim-eu-consigo",
-"d": "03 dez. 2026",
-"dk": "20261203",
+"u": "https://www.rtp.pt/play/zigzag/p17172/e973042/sim-eu-consigo",
+"d": "10 dez. 2026",
+"dk": "20261210",
 "e": 11,
 "c": "Sim",
 "x": "Crianças e jovens de diversos países narram a sua vida e dizem quais são os seus sonhos Conjunto de documentários de vários países em que crianças e jovens narram a sua vida e se propõem a cumprir um desafio. Ao longo de cada documentário ficamos a saber onde vivem, como é a sua família e quais são os seus sonhos.",
@@ -11212,13 +11253,13 @@
 }
 },
 "17159": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
-"n": "A Minha Lancheira - A Minha Lancheira do Frasco, Frasquinho, Frascão",
-"u": "https://www.rtp.pt/play/zigzag/p17159/e971185/a-minha-lancheira",
-"d": "01 dez. 2026",
-"dk": "20261201",
+"n": "A Minha Lancheira - A Minha Lancheira das perguntas malucas",
+"u": "https://www.rtp.pt/play/zigzag/p17159/e972808/a-minha-lancheira",
+"d": "08 dez. 2026",
+"dk": "20261208",
 "e": 0,
 "c": "A Minha Lancheira",
 "x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
@@ -11233,18 +11274,18 @@
 9,
 10
 ],
-"ne": "My Lunchbox - My Jar, Little Jar, Big Jar Lunchbox",
-"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With spontaneous language, from kid to kid…"
+"ne": "My Lunchbox - My Lunchbox of Crazy Questions",
+"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural language, from kid to ki…"
 }
 },
 "17339": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
-"n": "Descomplica - Atenção",
-"u": "https://www.rtp.pt/play/zigzag/p17339/e971224/descomplica",
-"d": "30 nov. 2026",
-"dk": "20261130",
+"n": "Descomplica - O que vês é arte?",
+"u": "https://www.rtp.pt/play/zigzag/p17339/e972597/descomplica",
+"d": "07 dez. 2026",
+"dk": "20261207",
 "e": 0,
 "c": "Descomplica",
 "x": "Se gostas de saber como funciona o mundo que te rodeia, o teu corpo e as emoções do dia a dia, junta-te à equipa \"Descomplica\"! Porque é que as coisas caem ao chão? O nosso corpo tem vontade de se mexer quando ouvimos música, mas porquê? Afinal de que é feito o Sol? E porque é que ficamos doentes? Estas e muitas mais perguntas... Queres descobrir as respostas? Se gostas de saber como funciona o mu…",
@@ -11256,15 +11297,15 @@
 "pt": 0,
 "more": [],
 "cov": [
-5,
-7
+6,
+8
 ],
-"ne": "Simplify It - Attention",
-"xe": "If you like to know how the world around you, your body, and everyday emotions work, join the \"Descomplica\" team! Why do things fall to the ground? Our body feels like moving when we hear music, but why? What is the Sun actually made of? And why do we get sick? These and many more questions... Do you want to find the answers? If you like to know how the…"
+"ne": "Simplify It - Is What You See Art?",
+"xe": "If you like knowing how the world around you, your body and everyday emotions work, join the \"Descomplica\" team! Why do things fall to the ground? Our body feels like moving when we hear music, but why? What is the Sun actually made of? And why do we get sick? These and many more questions... Do you want to discover the answers? If you like knowing how the…"
 }
 },
 "14210": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "As Aventuras de Ladybug em Xangai: A Lenda da LadyDragão",
@@ -11289,60 +11330,8 @@
 "xe": "In the vibrant city of Shanghai, the superheroine faces ancient secrets that could change everything. Marinette is on vacation and everything is going well for her... until she learns that Adrien had to leave with his father for Shanghai. Luckily, that's where her uncle Wang lives. To join her crush and learn about her origins, Marinette decides to visit her uncle, whose birthday is coming up. But shortly after arriving in China…"
 }
 },
-"14215": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "kids",
-"n": "Nova Iorque, Heróis Unidos",
-"u": "https://www.rtp.pt/play/zigzag/p14215/e970683/miraculous-world-nova-iorque-herois-unidos",
-"d": "28 nov. 2026",
-"dk": "20261128",
-"e": 0,
-"c": "Nova Iorque",
-"x": "Ladybug e Cat Noir embarcam numa missão especial onde vão descobrir o poder da união e da amizade na luta contra o mal A turma de Marinette viaja até Nova Iorque, a cidade dos super-heróis, para a semana da amizade franco-americana. Ladybug pede a Gato Noir que tome conta de Paris mas, quando Marinette convence Gabriel a deixar o filho viajar com os colegas, Adrien vê-se a braços com um problema.…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "New York, United Heroes",
-"xe": "Ladybug and Cat Noir embark on a special mission where they discover the power of unity and friendship in the fight against evil. Marinette's class travels to New York, the city of superheroes, for French-American friendship week. Ladybug asks Cat Noir to look after Paris, but when Marinette convinces Gabriel to let his son travel with his classmates, Adrien finds himself with a problem on his hands.…"
-}
-},
-"15891": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "kids",
-"n": "A Minha Lancheira - A Minha Lancheira espetada arco-íris",
-"u": "https://www.rtp.pt/play/zigzag/p15891/e906331/a-minha-lancheira",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 1,
-"c": "A Minha Lancheira",
-"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-7,
-10
-],
-"ne": "My Lunchbox - My Rainbow Skewer Lunchbox",
-"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural, spontaneous language, from child to child…"
-}
-},
 "9289": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sempre Atrasados",
@@ -11368,7 +11357,7 @@
 }
 },
 "12334": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Mouk",
@@ -11394,7 +11383,7 @@
 }
 },
 "13864": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "O Leonel das Moscas - Adeus, Alberto",
@@ -11420,7 +11409,7 @@
 }
 },
 "3410": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Houdini",
@@ -11446,7 +11435,7 @@
 }
 },
 "11989": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Pirata & Capitão",
@@ -11472,7 +11461,7 @@
 }
 },
 "14029": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Academia de Super-Heróis",
@@ -11505,7 +11494,7 @@
 }
 },
 "17341": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Da Vinci - O Grande Inventor",
@@ -11531,7 +11520,7 @@
 }
 },
 "15529": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Descomplica - Comida do Futuro",
@@ -11557,7 +11546,7 @@
 }
 },
 "17208": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "A Fábrica dos Sonhos",
@@ -11583,7 +11572,7 @@
 }
 },
 "15997": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Gonçalo, Missão Kickflip",
@@ -11608,60 +11597,8 @@
 "xe": "\"Mission: Kickflip\" is the documentary that gets our adrenaline going and is contagiously good-humored \"Mission: Kickflip\" is the title of the documentary that introduces Gonçalo, an amazing 11-year-old skater. Skateboarding is his greatest passion, but when we get to know him better we discover a smiling, generous child who, above all, wants to help his friends and classmates make progress and achieve their dreams…"
 }
 },
-"11551": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "kids",
-"n": "Tom Sawyer",
-"u": "https://www.rtp.pt/play/zigzag/p11551/e953707/tom-sawyer",
-"d": "13 set. 2026",
-"dk": "20260913",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Com o Tom Sawyer vais viver muitas aventuras cheias de liberdade e amizade Tom Sawyer vive a fantasia de todas as crianças: ser livre como um pássaro, ousado, curioso e corajoso. Cada história de Tom Sawyer é repleta de aventuras: que criança não sonharia desafiar os seus pais e uma tempestade furiosa para procurar um tesouro com um melhor amigo como Huckleberry Finn? Através das suas aventuras, T…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Tom Sawyer",
-"xe": "With Tom Sawyer you'll have lots of adventures full of freedom and friendship. Tom Sawyer lives out every child's fantasy: to be free as a bird, daring, curious and brave. Every Tom Sawyer story is packed with adventure: what child wouldn't dream of defying their parents and a raging storm to go looking for treasure with a best friend like Huckleberry Finn? Through his adventures, T…"
-}
-},
-"15170": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "kids",
-"n": "As Férias do Menino Nicolau",
-"u": "https://www.rtp.pt/play/zigzag/p15170/e945697/as-ferias-do-menino-nicolau",
-"d": "11 set. 2026",
-"dk": "20260911",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Nicolau e os seus amigos vivem grandes aventuras no verão! Junta-te ao Nicolau e ao seu alegre grupo nas suas férias, enquanto constroem castelos de areia, exploram novos parques infantis e vão à caça de tesouros! Eles vão catapultar-te para o seu mundo encantador, cheio de travessuras e aventuras. Que verão fantástico para o Nicolau e os seus amigos!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Nicholas's Holidays",
-"xe": "Nicolau and his friends have great adventures in the summer! Join Nicolau and his cheerful gang on their holidays as they build sandcastles, explore new playgrounds and go treasure hunting! They will whisk you off into their charming world, full of mischief and adventure. What a fantastic summer for Nicolau and his friends!"
-}
-},
 "15996": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "O Rio que Corre ao Contrário - A Gota do Rio Qjar",
@@ -11687,7 +11624,7 @@
 }
 },
 "15889": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Anselmo Wannabe - O Professor",
@@ -11713,7 +11650,7 @@
 }
 },
 "15998": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Tiddler",
@@ -11739,7 +11676,7 @@
 }
 },
 "16055": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "D´Artacão e os Três Moscãoteiros",
@@ -11765,7 +11702,7 @@
 }
 },
 "16005": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Tabby Mctat",
@@ -11791,7 +11728,7 @@
 }
 },
 "13858": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "À Boleia da Ciência - Uma dose de Sarampo",
@@ -11817,7 +11754,7 @@
 }
 },
 "13878": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo - Kika toca Jazz",
@@ -11843,7 +11780,7 @@
 }
 },
 "5728": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "A Filha do Grufalão",
@@ -11869,7 +11806,7 @@
 }
 },
 "12614": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "No Mundo dos Animais - Coati",
@@ -11895,7 +11832,7 @@
 }
 },
 "13166": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "25 Curiosidades, 25 de Abril - O dia da revolução",
@@ -11921,7 +11858,7 @@
 }
 },
 "12597": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Game Over",
@@ -11947,7 +11884,7 @@
 }
 },
 "12593": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Os Smeds e Os Smoos",
@@ -11973,7 +11910,7 @@
 }
 },
 "12840": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo - Hanka, A Falcoeira",
@@ -11999,7 +11936,7 @@
 }
 },
 "11878": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "No Mundo dos Animais - Leão",
@@ -12025,7 +11962,7 @@
 }
 },
 "7863": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Ana Beatriz, Uma Caminhada Especial",
@@ -12051,7 +11988,7 @@
 }
 },
 "10483": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "O Panda e o Galo",
@@ -12077,7 +12014,7 @@
 }
 },
 "9591": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Míriam, A Onda Perfeita",
@@ -12103,7 +12040,7 @@
 }
 },
 "9569": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo - Luka - O Guerreiro do Arco-Íris",
@@ -12129,7 +12066,7 @@
 }
 },
 "7111": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Hora do Conto",
@@ -12155,7 +12092,7 @@
 }
 },
 "8580": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "No Tempo em Que Víamos as Cidades Pela Janela",
@@ -12181,7 +12118,7 @@
 }
 },
 "1970": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "As Aventuras do Max - Atlantos",
@@ -12207,7 +12144,7 @@
 }
 },
 "8142": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Magazine Zig Zag Especial Natal",
@@ -12233,7 +12170,7 @@
 }
 },
 "8144": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Tiago, Mãos Que Falam",
@@ -12259,7 +12196,7 @@
 }
 },
 "7864": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: Rafael, O Observador de Pássaros",
@@ -12285,7 +12222,7 @@
 }
 },
 "6817": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Isto não é um Chapéu",
@@ -12311,7 +12248,7 @@
 }
 },
 "7657": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo - Jaka - O Motocross e Eu",
@@ -12337,7 +12274,7 @@
 }
 },
 "6533": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Conta um Conto - A Víuva e o Papagaio",
@@ -12363,7 +12300,7 @@
 }
 },
 "7219": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Ziguipédia Monumentos",
@@ -12389,7 +12326,7 @@
 }
 },
 "5707": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "O Grufalão",
@@ -12415,7 +12352,7 @@
 }
 },
 "6743": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo: A Onda da Maria",
@@ -12441,7 +12378,7 @@
 }
 },
 "5181": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Conta Um Conto - A Lenga-Lenga da Lena, a Hiena!",
@@ -12467,7 +12404,7 @@
 }
 },
 "8412": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "kids",
 "n": "Sim, Eu Consigo - Jonas (Suíça)",
@@ -12493,7 +12430,7 @@
 }
 },
 "14843": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "A Pequena Biblioteca",
@@ -12519,7 +12456,7 @@
 }
 },
 "12890": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Afinal Eles Leem - Concurso Nacional de Leitura 2022",
@@ -12545,7 +12482,7 @@
 }
 },
 "6157": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Plano Nacional de Leitura 2018",
@@ -12571,7 +12508,7 @@
 }
 },
 "3991": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Cuidado com a Língua!",
@@ -12604,7 +12541,7 @@
 }
 },
 "4370": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Literatura Aqui",
@@ -12643,7 +12580,7 @@
 }
 },
 "1747": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Literatura Agora",
@@ -12669,7 +12606,7 @@
 }
 },
 "1688": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "lang",
 "n": "Contentor 13",
@@ -12694,40 +12631,14 @@
 "xe": "Contentor 13 is a series of 13 episodes revealing the life and work of 13 writers. At the start of the program the author talks abou…"
 }
 },
-"17246": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "mag",
-"n": "Negócio Fechado",
-"u": "https://www.rtp.pt/play/p17246/e972620/negocio-fechado",
-"d": "07 dez. 2026",
-"dk": "20261207",
-"e": 12,
-"c": "RTP1",
-"x": "Cada objeto tem uma história, cada história tem um valor e cada negociação pode acabar num Negócio Fechado…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-4,
-10
-],
-"ne": "Deal Closed",
-"xe": "Every object has a story, every story has a value, and every negotiation can end in a Closed Deal…"
-}
-},
 "16210": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Faça Chuva Faça Sol",
-"u": "https://www.rtp.pt/play/p16210/e972462/faca-chuva-faca-sol",
-"d": "05 dez. 2026",
-"dk": "20261205",
+"u": "https://www.rtp.pt/play/p16210/e973867/faca-chuva-faca-sol",
+"d": "12 dez. 2026",
+"dk": "20261212",
 "e": 12,
 "c": "RTP2",
 "x": "10 temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro…",
@@ -12759,8 +12670,86 @@
 "xe": "The 10th season of the program that opens up our horizons to a new view of rural life and the economy of the future…"
 }
 },
+"16483": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "mag",
+"n": "Ouvir Quem Vê Num Minuto",
+"u": "https://www.rtp.pt/play/p16483/e973870/grande-debate",
+"d": "12 dez. 2026",
+"dk": "20261212",
+"e": 12,
+"c": "RTP1",
+"x": "A opinião dos telespetadores conta…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+8,
+10
+],
+"ne": "Listening to the Viewers in One Minute",
+"xe": "The opinion of viewers counts…"
+}
+},
+"17246": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "mag",
+"n": "Negócio Fechado",
+"u": "https://www.rtp.pt/play/p17246/e973538/negocio-fechado",
+"d": "11 dez. 2026",
+"dk": "20261211",
+"e": 12,
+"c": "RTP1",
+"x": "Cada objeto tem uma história, cada história tem um valor e cada negociação pode acabar num Negócio Fechado…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+4,
+10
+],
+"ne": "Deal Closed",
+"xe": "Every object has a story, every story has a value, and every negotiation can end in a Closed Deal…"
+}
+},
+"17248": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "mag",
+"n": "Parte de Nós",
+"u": "https://www.rtp.pt/play/p17248/e972928/parte-de-nos",
+"d": "09 dez. 2026",
+"dk": "20261209",
+"e": 5,
+"c": "RTP1",
+"x": "A vida e a história de oito imigrantes que escolheram Portugal para viver e trabalhar…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+4,
+5
+],
+"ne": "Part of Us",
+"xe": "The lives and stories of eight immigrants who chose Portugal to live and work…"
+}
+},
 "16274": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Primeira Pessoa",
@@ -12817,7 +12806,7 @@
 }
 },
 "16608": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Ouvir Quem Vê",
@@ -12842,34 +12831,8 @@
 "xe": "The opinion of viewers counts…"
 }
 },
-"17248": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "mag",
-"n": "Parte de Nós",
-"u": "https://www.rtp.pt/play/p17248/e968633/parte-de-nos",
-"d": "18 nov. 2026",
-"dk": "20261118",
-"e": 4,
-"c": "RTP1",
-"x": "A vida e a história de oito imigrantes que escolheram Portugal para viver e trabalhar…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-3,
-4
-],
-"ne": "Part of Us",
-"xe": "The lives and stories of eight immigrants who chose Portugal to live and work…"
-}
-},
 "12532": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Investigação Europa",
@@ -12895,7 +12858,7 @@
 }
 },
 "16303": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Outras Histórias",
@@ -12946,7 +12909,7 @@
 }
 },
 "16245": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Dicas.ANACOM",
@@ -12972,7 +12935,7 @@
 }
 },
 "16136": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Linha da Frente",
@@ -13023,7 +12986,7 @@
 }
 },
 "14371": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Temos Programa",
@@ -13062,7 +13025,7 @@
 }
 },
 "15846": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Angola, Meio Século de Vida",
@@ -13088,7 +13051,7 @@
 }
 },
 "14354": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Voz do Cidadão",
@@ -13145,7 +13108,7 @@
 }
 },
 "5429": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "What´s Up  - Olhar a Moda",
@@ -13171,7 +13134,7 @@
 }
 },
 "11588": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Verdade do Vinho",
@@ -13197,7 +13160,7 @@
 }
 },
 "13876": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "O Outro Lado de Patrick - Making of",
@@ -13223,7 +13186,7 @@
 }
 },
 "13014": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "A Essência",
@@ -13249,7 +13212,7 @@
 }
 },
 "12777": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "ABC Direito Europa",
@@ -13275,7 +13238,7 @@
 }
 },
 "1700": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Termas no Centro de Si",
@@ -13301,7 +13264,7 @@
 }
 },
 "13401": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Seara Vermelha - A Ceifeira de Baleizão",
@@ -13327,7 +13290,7 @@
 }
 },
 "13427": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Uma Primavera Portuguesa",
@@ -13353,7 +13316,7 @@
 }
 },
 "12583": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Longe de Cabul",
@@ -13379,7 +13342,7 @@
 }
 },
 "10954": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Mythos",
@@ -13405,7 +13368,7 @@
 }
 },
 "5703": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Parlamento Europeu - Ideias Feitas e Desfeitas",
@@ -13431,7 +13394,7 @@
 }
 },
 "6756": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Novo Mundo Digital",
@@ -13457,7 +13420,7 @@
 }
 },
 "7417": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Os Pastores do Deserto",
@@ -13483,7 +13446,7 @@
 }
 },
 "9063": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "O Que Ficará dos Fundos Europeus",
@@ -13509,7 +13472,7 @@
 }
 },
 "8961": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Salvador - Podias Ser Tu",
@@ -13535,7 +13498,7 @@
 }
 },
 "8373": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Sem Fronteiras",
@@ -13561,7 +13524,7 @@
 }
 },
 "8622": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Um Dia Num Ano de Pandemia",
@@ -13587,7 +13550,7 @@
 }
 },
 "8508": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Fernão de Magalhães 2020",
@@ -13613,7 +13576,7 @@
 }
 },
 "1803": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Histórias de Mar",
@@ -13639,7 +13602,7 @@
 }
 },
 "7777": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Nós, Portugueses - Partir Para Não Chegar",
@@ -13665,7 +13628,7 @@
 }
 },
 "5446": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "À Roda da Alimentação",
@@ -13691,7 +13654,7 @@
 }
 },
 "5421": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Teorias da Conspiração",
@@ -13717,7 +13680,7 @@
 }
 },
 "5726": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Ruas com História e Memória",
@@ -13743,7 +13706,7 @@
 }
 },
 "5740": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "A Imagem de Abril",
@@ -13769,7 +13732,7 @@
 }
 },
 "2786": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Madeira Prima",
@@ -13795,7 +13758,7 @@
 }
 },
 "2317": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "mag",
 "n": "Sociedade Civil",
@@ -13821,7 +13784,7 @@
 }
 },
 "17249": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Kevinho - O Sol da Caparica",
@@ -13847,7 +13810,7 @@
 }
 },
 "16912": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Napa ao Vivo no Coliseu de Lisboa",
@@ -13873,7 +13836,7 @@
 }
 },
 "15794": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Sons de Vitória - Novas Gerações - Parte II",
@@ -13899,7 +13862,7 @@
 }
 },
 "15523": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Resistência - Concerto de Ano Novo",
@@ -13925,7 +13888,7 @@
 }
 },
 "16806": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Fernando Pereira & The New Age Band: Momentum - Do Vale até à Lua",
@@ -13951,7 +13914,7 @@
 }
 },
 "17101": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Caixa Ribeira 2026 - Jorge Fernando e Fábia Rebordão",
@@ -13977,7 +13940,7 @@
 }
 },
 "17002": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Caixa Ribeira - Em Casa d´ Amália ao Vivo",
@@ -14003,7 +13966,7 @@
 }
 },
 "15078": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "D.A.M.A ao Vivo na Meo Arena",
@@ -14029,7 +13992,7 @@
 }
 },
 "16889": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Em Casa d´ Amália  ao Vivo em Estremoz",
@@ -14062,7 +14025,7 @@
 }
 },
 "16115": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Seara - A Música Portuguesa em Evolução",
@@ -14088,7 +14051,7 @@
 }
 },
 "16635": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Play - Prémios da Música Portuguesa - Melhores Momentos",
@@ -14127,7 +14090,7 @@
 }
 },
 "16241": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Capitão Fausto - Um Ensaio para o Futuro",
@@ -14153,7 +14116,7 @@
 }
 },
 "15322": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "La Meccanica del Colore - Documentário",
@@ -14179,7 +14142,7 @@
 }
 },
 "15986": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "A Bela Adormecida - O Musical",
@@ -14205,7 +14168,7 @@
 }
 },
 "15719": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Festival F - Concerto Tiago Nacarato & Orquestra Bamba Social",
@@ -14231,7 +14194,7 @@
 }
 },
 "14230": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Pedro Abrunhosa - Viagens 3.0",
@@ -14257,7 +14220,7 @@
 }
 },
 "15241": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Laura - O Musical",
@@ -14283,7 +14246,7 @@
 }
 },
 "14194": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "David Fonseca - Still 25",
@@ -14309,7 +14272,7 @@
 }
 },
 "13244": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "José Afonso e as Gerações de Abril",
@@ -14335,7 +14298,7 @@
 }
 },
 "13861": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Em Casa d´ Amália ao Vivo",
@@ -14361,7 +14324,7 @@
 }
 },
 "12547": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Música de Graça",
@@ -14387,7 +14350,7 @@
 }
 },
 "12611": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Axel - O Meu Natal Live in São Paulo",
@@ -14413,7 +14376,7 @@
 }
 },
 "12162": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "A Música para Mudar o Mundo: Luz, Paz, Fé, Amor",
@@ -14439,7 +14402,7 @@
 }
 },
 "1113": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Música Maestro - O Quebra Nozes - Tchaikovsky",
@@ -14465,7 +14428,7 @@
 }
 },
 "11606": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "A Pequena Sereia: O Musical",
@@ -14491,7 +14454,7 @@
 }
 },
 "4327": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Cantar de Reis",
@@ -14517,7 +14480,7 @@
 }
 },
 "9117": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "O Pimba é Nosso",
@@ -14543,7 +14506,7 @@
 }
 },
 "8070": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Histórias do Fado - Nova Vaga: Gaspar Varela, João Filipe e Teresinha Landeiro",
@@ -14569,7 +14532,7 @@
 }
 },
 "6333": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "A Guitarra de Coimbra",
@@ -14595,7 +14558,7 @@
 }
 },
 "3011": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Romani",
@@ -14621,7 +14584,7 @@
 }
 },
 "5767": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "Kota Bonga",
@@ -14647,7 +14610,7 @@
 }
 },
 "2094": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "music",
 "n": "A Arte Elétrica em Portugal - A Idade Adulta",
@@ -14672,8 +14635,171 @@
 "xe": "Adulthood - The 90s are the culmination of a process that began in the 60s. These years are marked by the closure of Rock Rendez-Vou…"
 }
 },
+"17498": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Felinos Selvagens",
+"u": "https://www.rtp.pt/play/p17498/e973896/felinos-selvagens",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 1,
+"c": "RTP2",
+"x": "Felinos Africanos - A África subsariana é o último grande bastião dos felinos selvagens. No entanto, até nestes espaços imensos as suas vidas s�",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Wild Cats",
+"xe": "African Cats - Sub-Saharan Africa is the last great stronghold of wild cats. However, even in these vast spaces their lives …"
+}
+},
+"13812": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Montado - O Bosque do Lince Ibérico",
+"u": "https://www.rtp.pt/play/p13812/e973817/montado-o-bosque-do-lince-iberico",
+"d": "12 dez. 2026",
+"dk": "20261212",
+"e": 2,
+"c": "RTP1",
+"x": "Existe um bosque ancestral na Península Ibérica que conserva uma biodiversidade extraordinária: é o Montado. Na Idade Média as comunidades rurais",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p12698/e970994/montado-o-bosque-do-lince-iberico",
+"d": "28 nov. 2026",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+2,
+2
+],
+"ne": "Montado - The Forest of the Iberian Lynx",
+"xe": "There is an ancient forest in the Iberian Peninsula that preserves extraordinary biodiversity: the Montado. In the Middle Ages, rural communities…"
+}
+},
+"17496": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Entre o Céu e o Mar",
+"u": "https://www.rtp.pt/play/p17496/e973511/entre-ecume-et-nuages",
+"d": "11 dez. 2026",
+"dk": "20261211",
+"e": 1,
+"c": "RTP2",
+"x": "Promontório rochoso fustigado pelos ventos e pelas ondas: o Cabo de Carteret, na Normandia, alberga um ecossistema único e frágil. Outrora ameaçad",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Between Sky and Sea",
+"xe": "A rocky headland battered by winds and waves: Cap de Carteret, in Normandy, is home to a unique and fragile ecosystem. Once threaten…"
+}
+},
+"17359": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Terra: As Forças da Vida",
+"u": "https://www.rtp.pt/play/p17359/e973673/terra-as-forcas-da-vida",
+"d": "11 dez. 2026",
+"dk": "20261211",
+"e": 2,
+"c": "RTP2",
+"x": "Uma viagem fascinante ao coração da extraordinária história do nosso planeta que explora a forma como o mundo mineral e os seres vivos se entrela�",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+2,
+2
+],
+"ne": "Earth: The Forces of Life",
+"xe": "A fascinating journey to the heart of the extraordinary story of our planet, exploring how the mineral world and living beings are intertwined…"
+}
+},
+"14791": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Habitat",
+"u": "https://www.rtp.pt/play/p14791/e973038/habitat",
+"d": "10 dez. 2026",
+"dk": "20261210",
+"e": 3,
+"c": "RTP2",
+"x": "Montanhas - Neste episódio, viajamos pelas Montanhas de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação co",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+3,
+3
+],
+"ne": "Habitat",
+"xe": "Mountains - In this episode, we travel through the Mountains of Portugal, where we meet three different people who live their relationship with …"
+}
+},
+"17069": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "nature",
+"n": "Os Estreitos do Mundo",
+"u": "https://www.rtp.pt/play/p17069/e972609/os-estreitos-do-mundo",
+"d": "07 dez. 2026",
+"dk": "20261207",
+"e": 4,
+"c": "RTP2",
+"x": "Pas-de-Calais: Uma Passagem em Perpétuo Movimento - O estreito de Pas-de-Calais, ou estreito de Dover, liga o Mar do Norte ao Atlântico e separa o R",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "The World's Straits",
+"xe": "Pas-de-Calais: A Passage in Perpetual Motion - The Strait of Pas-de-Calais, or Strait of Dover, connects the North Sea to the Atlantic and separates the U…"
+}
+},
 "16577": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Brasil - A Floresta Atlântica",
@@ -14698,93 +14824,8 @@
 "xe": "The state of Bahia, in Brazil, is home to a forest far less well known than the Amazon: the Atlantic Forest. Dense and humid, it stretches along the oc…"
 }
 },
-"13812": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "Montado - O Bosque do Lince Ibérico",
-"u": "https://www.rtp.pt/play/p13812/e972355/montado-o-bosque-do-lince-iberico",
-"d": "05 dez. 2026",
-"dk": "20261205",
-"e": 1,
-"c": "RTP1",
-"x": "Existe um bosque ancestral na Península Ibérica que conserva uma biodiversidade extraordinária: é o Montado. Na Idade Média as comunidades rurais",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p12698/e970994/montado-o-bosque-do-lince-iberico",
-"d": "28 nov. 2026",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-1,
-1
-],
-"ne": "Montado - The Forest of the Iberian Lynx",
-"xe": "There is an ancient forest in the Iberian Peninsula that preserves extraordinary biodiversity: the Montado. In the Middle Ages, rural communities…"
-}
-},
-"17069": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "Os Estreitos do Mundo",
-"u": "https://www.rtp.pt/play/p17069/e971995/os-estreitos-do-mundo",
-"d": "04 dez. 2026",
-"dk": "20261204",
-"e": 3,
-"c": "RTP2",
-"x": "Gibraltar - Um Refúgio às Portas do Mediterrâneo - Situado entre África e a Europa, o Estreito de Gibraltar liga o Mediterrâneo ao Atlântico. Es",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-3,
-3
-],
-"ne": "The World's Straits",
-"xe": "Gibraltar - A Refuge at the Gates of the Mediterranean - Located between Africa and Europe, the Strait of Gibraltar connects the Mediterranean to the Atlantic. It…"
-}
-},
-"14791": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "Habitat",
-"u": "https://www.rtp.pt/play/p14791/e971683/habitat",
-"d": "03 dez. 2026",
-"dk": "20261203",
-"e": 2,
-"c": "RTP2",
-"x": "Rios - Neste episódio, viajamos pelos Rios de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação com a nature",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Habitat",
-"xe": "Rivers - In this episode, we travel along the rivers of Portugal, where we meet three different people who passionately live their relationship with nature…"
-}
-},
 "17443": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Hokkaido - As Terras Selvagens do Japão",
@@ -14810,7 +14851,7 @@
 }
 },
 "17447": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Eurodisseia: A Europa pelos Caminhos da Água",
@@ -14836,7 +14877,7 @@
 }
 },
 "17453": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Vozes Selvagens",
@@ -14862,7 +14903,7 @@
 }
 },
 "17392": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Vida de Leão",
@@ -14888,7 +14929,7 @@
 }
 },
 "17378": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Timor-Leste: Terra do Crocodilo Adormecido",
@@ -14914,7 +14955,7 @@
 }
 },
 "17376": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Conhece os Lagomorfos?",
@@ -14940,7 +14981,7 @@
 }
 },
 "17375": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "O Mistério do Templo da Idade da Pedra",
@@ -14965,34 +15006,8 @@
 "xe": "On top of a hill in Turkey lies one of the most important archaeological discoveries of our time. Gobekli Tepe, the oldest temple …"
 }
 },
-"17359": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "Terra: As Forças da Vida",
-"u": "https://www.rtp.pt/play/p17359/e964057/terra-as-forcas-da-vida",
-"d": "30 out. 2026",
-"dk": "20261030",
-"e": 1,
-"c": "RTP2",
-"x": "Uma viagem fascinante ao coração da extraordinária história do nosso planeta que explora a forma como o mundo mineral e os seres vivos se entrela�",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Earth: The Forces of Life",
-"xe": "A fascinating journey to the heart of the extraordinary story of our planet, exploring how the mineral world and living beings are intertwined…"
-}
-},
 "17358": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Floresta Ancestral de Bornéu",
@@ -15018,7 +15033,7 @@
 }
 },
 "17068": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Floresta",
@@ -15044,7 +15059,7 @@
 }
 },
 "16849": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "O Sopro da Terra",
@@ -15070,7 +15085,7 @@
 }
 },
 "16940": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "O Regresso da Natureza",
@@ -15096,7 +15111,7 @@
 }
 },
 "16840": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Os Segredos Selvagens da China",
@@ -15122,7 +15137,7 @@
 }
 },
 "16943": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Armadilhas e Emboscadas",
@@ -15148,7 +15163,7 @@
 }
 },
 "16555": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Atenção - Frágil: As Lagoas de Brenne",
@@ -15173,60 +15188,8 @@
 "xe": "Brenne, the land of a thousand lakes, located in the heart of France, between Berry, Touraine and Poitou, is home to one of the largest inland wetlands…"
 }
 },
-"16314": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "E a Bosta Aqui Tão Perto",
-"u": "https://www.rtp.pt/play/p16314/e952557/e-a-bosta-aqui-tao-perto",
-"d": "09 set. 2026",
-"dk": "20260909",
-"e": 1,
-"c": "RTP2",
-"x": "Ignorada, evitada ou desvalorizada nas nossas sociedades modernas, a bosta merece ser redescoberta. Fonte de inspiração, de jogos ou de criação ar",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "And the Dung So Close By",
-"xe": "Ignored, avoided or undervalued in our modern societies, dung deserves to be rediscovered. A source of inspiration, of games or of artistic creat…"
-}
-},
-"15784": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "nature",
-"n": "Terra de Lendas",
-"u": "https://www.rtp.pt/play/p15784/e952358/terra-de-lendas",
-"d": "08 set. 2026",
-"dk": "20260908",
-"e": 1,
-"c": "RTP2",
-"x": "Sob o Reinado do Ar - Elemento invisível e intangível, o ar cria eventos espetaculares, como os poderosos tornados nos Estados Unidos, as violentas ",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "Land of Legends",
-"xe": "Under the Reign of Air - An invisible and intangible element, air creates spectacular events, such as the powerful tornadoes in the United States, the violent …"
-}
-},
 "16645": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Glaciares - Uma Corrida Contra o Tempo",
@@ -15252,7 +15215,7 @@
 }
 },
 "16524": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Vale Savé: Um Milagre Selvagem",
@@ -15278,7 +15241,7 @@
 }
 },
 "16865": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Onde Está a Água?",
@@ -15304,7 +15267,7 @@
 }
 },
 "16817": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Gronelândia sob Pressão",
@@ -15330,7 +15293,7 @@
 }
 },
 "16575": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Inteligência Portuguesa",
@@ -15356,7 +15319,7 @@
 }
 },
 "16663": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "As Ilhas de Nicobar - A Ressurreição de um Arquipélago",
@@ -15382,7 +15345,7 @@
 }
 },
 "16441": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Um Planeta Inquieto",
@@ -15408,7 +15371,7 @@
 }
 },
 "15813": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Natureza: Um Apelo à Reconciliação",
@@ -15434,7 +15397,7 @@
 }
 },
 "14287": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Biosfera",
@@ -15485,7 +15448,7 @@
 }
 },
 "15616": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Tubarões: Máquinas Assassinas",
@@ -15511,7 +15474,7 @@
 }
 },
 "14672": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "O Mar do Nosso Futuro",
@@ -15537,7 +15500,7 @@
 }
 },
 "13057": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Era Bonito Vê-la Pensar",
@@ -15563,7 +15526,7 @@
 }
 },
 "13091": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Furnas - O Vulcão da água",
@@ -15589,7 +15552,7 @@
 }
 },
 "14962": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Para Além do Cérebro",
@@ -15615,7 +15578,7 @@
 }
 },
 "15176": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Parques Naturais dos Açores - 10 Anos",
@@ -15641,7 +15604,7 @@
 }
 },
 "14706": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Lisboa, Outras Formas de Vida",
@@ -15667,7 +15630,7 @@
 }
 },
 "14054": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Portugal, uma História Natural",
@@ -15693,7 +15656,7 @@
 }
 },
 "14153": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Revolução da Energia Limpa",
@@ -15726,7 +15689,7 @@
 }
 },
 "13860": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Fauna Ibérica",
@@ -15752,7 +15715,7 @@
 }
 },
 "13725": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Gorongosa - Regresso ao Paraíso Selvagem",
@@ -15778,7 +15741,7 @@
 }
 },
 "13620": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Península",
@@ -15804,7 +15767,7 @@
 }
 },
 "13322": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Segredos Médicos de Lisboa",
@@ -15830,7 +15793,7 @@
 }
 },
 "12536": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "O Mundo dos Pica-Paus",
@@ -15856,7 +15819,7 @@
 }
 },
 "12446": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Cegonha Branca - Entre a Igreja e o Penhasco",
@@ -15882,7 +15845,7 @@
 }
 },
 "12227": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Guerreiras pela Natureza",
@@ -15908,7 +15871,7 @@
 }
 },
 "11948": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Madeira Profunda",
@@ -15934,7 +15897,7 @@
 }
 },
 "9768": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Vírus - Parasitas Obrigatórios",
@@ -15960,7 +15923,7 @@
 }
 },
 "10414": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Ilha dos Gigantes",
@@ -15986,7 +15949,7 @@
 }
 },
 "10504": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Ecomare - Investigação e Salvamento de Espécies Marinhas",
@@ -16012,7 +15975,7 @@
 }
 },
 "10485": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Sardinha Portuguesa - Uma Riqueza Natural",
@@ -16038,7 +16001,7 @@
 }
 },
 "10207": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Planeta A",
@@ -16064,7 +16027,7 @@
 }
 },
 "9047": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "As Novas Viagens Philosophicas",
@@ -16090,7 +16053,7 @@
 }
 },
 "8433": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Um Ano de Gorongosa",
@@ -16116,7 +16079,7 @@
 }
 },
 "8431": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "A Nossa Gorongosa",
@@ -16142,7 +16105,7 @@
 }
 },
 "8364": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "As Febres do Século",
@@ -16168,7 +16131,7 @@
 }
 },
 "8309": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Deus Cérebro",
@@ -16194,7 +16157,7 @@
 }
 },
 "8046": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Ahh! Ciência nos Açores",
@@ -16220,7 +16183,7 @@
 }
 },
 "6437": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Mar, a Última Fronteira",
@@ -16246,7 +16209,7 @@
 }
 },
 "5639": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "nature",
 "n": "Grande é Belo",
@@ -16271,14 +16234,92 @@
 "xe": "The world is full of giants, enormous animals that fill us with fear and awe but also with fascination. There are various ways to define 'big'…"
 }
 },
+"17515": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "series",
+"n": "Porni",
+"u": "https://www.rtp.pt/play/p17515/e973555/porni",
+"d": "14 dez. 2026",
+"dk": "20261214",
+"e": 6,
+"c": "Originais RTP Play",
+"x": "Uma comédia dramática sensível e bem-humorada que aborda temas como a vida familiar, a identidade, o orgulho e a comunidade LGBTQ+…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+6,
+6
+],
+"ne": "Porni",
+"xe": "A sensitive and good-humored dramatic comedy that addresses themes such as family life, identity, pride and the LGBTQ+ community…"
+}
+},
+"6242": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "series",
+"n": "Sul",
+"u": "https://www.rtp.pt/play/p6242/e973812/sul",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 4,
+"c": "RTP Memória",
+"x": "Uma série de investigação policial baseada na crise financeira do país, realizada por Ivo M. Ferreira…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "South",
+"xe": "A police investigation series based on the country's financial crisis, directed by Ivo M. Ferreira…"
+}
+},
+"15937": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "series",
+"n": "O Grito",
+"u": "https://www.rtp.pt/play/p15937/e970122/o-grito",
+"d": "13 dez. 2026",
+"dk": "20261213",
+"e": 8,
+"c": "RTP1",
+"x": "Suspense e emoção numa série que aprofunda as fragilidades humanas…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+8,
+8
+],
+"ne": "The Scream",
+"xe": "Suspense and emotion in a series that delves into human frailties…"
+}
+},
 "16884": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "A Escrava Isaura",
-"u": "https://www.rtp.pt/play/p16884/e972618/a-escrava-isaura",
-"d": "07 dez. 2026",
-"dk": "20261207",
+"u": "https://www.rtp.pt/play/p16884/e973520/a-escrava-isaura",
+"d": "11 dez. 2026",
+"dk": "20261211",
 "e": 6,
 "c": "RTP1",
 "x": "Remake da novela que marcou a televisão portuguesa. Uma jovem escrava luta pela liberdade e pelo amor num mundo marcado pela injustiça, paixão e poder…",
@@ -16297,69 +16338,17 @@
 "xe": "A remake of the soap opera that left its mark on Portuguese television. A young enslaved woman fights for freedom and for love in a world shaped by injustice, passion and power…"
 }
 },
-"6242": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "series",
-"n": "Sul",
-"u": "https://www.rtp.pt/play/p6242/e972380/sul",
-"d": "06 dez. 2026",
-"dk": "20261206",
-"e": 3,
-"c": "RTP Memória",
-"x": "Uma série de investigação policial baseada na crise financeira do país, realizada por Ivo M. Ferreira…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-3,
-3
-],
-"ne": "South",
-"xe": "A police investigation series based on the country's financial crisis, directed by Ivo M. Ferreira…"
-}
-},
-"15937": {
-"last_seen": "2026-12-07",
-"row": {
-"s": "series",
-"n": "O Grito",
-"u": "https://www.rtp.pt/play/p15937/e970119/o-grito",
-"d": "06 dez. 2026",
-"dk": "20261206",
-"e": 7,
-"c": "RTP1",
-"x": "Suspense e emoção numa série que aprofunda as fragilidades humanas…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-7,
-7
-],
-"ne": "The Scream",
-"xe": "Suspense and emotion in a series that delves into human frailties…"
-}
-},
 "17247": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Ruído",
-"u": "https://www.rtp.pt/play/p17247/e971256/ruido",
-"d": "01 dez. 2026",
-"dk": "20261201",
-"e": 9,
+"u": "https://www.rtp.pt/play/p17247/e972865/ruido",
+"d": "08 dez. 2026",
+"dk": "20261208",
+"e": 10,
 "c": "RTP1",
-"x": "O regime caiu. Livres da prisão e da clandestinidade, o grupo percebe o sucesso que os seus sketches tiveram um pouco por todo o país. A…",
+"x": "Segunda temporada da série de Bruno Nogueira…",
 "xs": 1,
 "note": "",
 "tag": "",
@@ -16375,21 +16364,21 @@
 }
 ],
 "cov": [
-9,
-9
+10,
+10
 ],
 "ne": "Noise",
-"xe": "The regime has fallen. Free from prison and from hiding, the group realizes how successful their sketches were all over the country. The…"
+"xe": "Second season of Bruno Nogueira's series…"
 }
 },
 "17399": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Leonor, Marquesa de Alorna",
-"u": "https://www.rtp.pt/play/p17399/e970995/leonor-marquesa-de-alorna",
-"d": "30 nov. 2026",
-"dk": "20261130",
+"u": "https://www.rtp.pt/play/p17399/e972624/leonor-marquesa-de-alorna",
+"d": "07 dez. 2026",
+"dk": "20261207",
 "e": 4,
 "c": "Leonor",
 "x": "Inspirada no best-seller de Maria João Lopo de Carvalho, a série dá vida à história de uma mulher à frente do seu tempo…",
@@ -16409,7 +16398,7 @@
 }
 },
 "17451": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Amici",
@@ -16434,8 +16423,34 @@
 "xe": "A story about first love, grief, and everything that remains when someone leaves, starring Madalena Aragão, Lucca Picon, and Gonçalo Braga…"
 }
 },
+"17342": {
+"last_seen": "2026-12-14",
+"row": {
+"s": "series",
+"n": "#FALASÉRIO!",
+"u": "https://www.rtp.pt/play/p17342/e961163/falaserio",
+"d": "03 nov. 2026",
+"dk": "20261103",
+"e": 13,
+"c": "Originais RTP Play",
+"x": "Série juvenil brasileira que acompanha Mel, uma adolescente de 16 anos, que desafia normas sociais e explora os temas da identidade, do feminismo e da sexualidade…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "#SPEAKSERIOUSLY!",
+"xe": "Brazilian teen series following Mel, a 16-year-old girl who challenges social norms and explores themes of identity, feminism and sexuality…"
+}
+},
 "17189": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Jones",
@@ -16461,7 +16476,7 @@
 }
 },
 "17147": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Se Eu Quiser, Choro",
@@ -16487,7 +16502,7 @@
 }
 },
 "17099": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Evadidos",
@@ -16513,7 +16528,7 @@
 }
 },
 "17059": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Felp",
@@ -16546,7 +16561,7 @@
 }
 },
 "17009": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Salto de Fé",
@@ -16585,7 +16600,7 @@
 }
 },
 "16930": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Millennial Mal",
@@ -16611,7 +16626,7 @@
 }
 },
 "2395": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "O Alto",
@@ -16644,7 +16659,7 @@
 }
 },
 "16742": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Ecos do Mar",
@@ -16670,7 +16685,7 @@
 }
 },
 "16725": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Adónis",
@@ -16696,7 +16711,7 @@
 }
 },
 "16515": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "O Bairro do Humor",
@@ -16729,7 +16744,7 @@
 }
 },
 "16705": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Novas Narrativas de Caça",
@@ -16755,7 +16770,7 @@
 }
 },
 "16574": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Madrugada Suja",
@@ -16781,7 +16796,7 @@
 }
 },
 "14671": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Finisterra",
@@ -16807,7 +16822,7 @@
 }
 },
 "16484": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Fernão Lopes: O Renegado",
@@ -16833,7 +16848,7 @@
 }
 },
 "16534": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "3000 Depois de Cristo",
@@ -16859,7 +16874,7 @@
 }
 },
 "16470": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Algodão a Frio",
@@ -16885,7 +16900,7 @@
 }
 },
 "16393": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Um Filme do Caraças",
@@ -16911,7 +16926,7 @@
 }
 },
 "16364": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Homens de Honra",
@@ -16937,7 +16952,7 @@
 }
 },
 "16345": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Sangue & Mármore",
@@ -16963,7 +16978,7 @@
 }
 },
 "16257": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Refúgio do Medo",
@@ -16989,7 +17004,7 @@
 }
 },
 "15745": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Casa Abrigo",
@@ -17015,7 +17030,7 @@
 }
 },
 "15679": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Pedro e Inês",
@@ -17041,7 +17056,7 @@
 }
 },
 "15506": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Espias",
@@ -17067,7 +17082,7 @@
 }
 },
 "15648": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Filmar para o Boneco",
@@ -17093,7 +17108,7 @@
 }
 },
 "15139": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Situações Delicadas",
@@ -17119,7 +17134,7 @@
 }
 },
 "15099": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Lume",
@@ -17145,7 +17160,7 @@
 }
 },
 "8352": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Até Que a Vida Nos Separe",
@@ -17171,7 +17186,7 @@
 }
 },
 "14856": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Daqui Houve Resistência",
@@ -17197,7 +17212,7 @@
 }
 },
 "14147": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "O Americano",
@@ -17223,7 +17238,7 @@
 }
 },
 "11670": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Salgueiro Maia - O Implicado",
@@ -17249,7 +17264,7 @@
 }
 },
 "13656": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Hotel do Rio",
@@ -17275,7 +17290,7 @@
 }
 },
 "13094": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Ministério do Tempo",
@@ -17301,7 +17316,7 @@
 }
 },
 "3868": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Caminhos da Alma - Fátima",
@@ -17327,7 +17342,7 @@
 }
 },
 "12606": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "KM 224",
@@ -17353,7 +17368,7 @@
 }
 },
 "12425": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Lusitânia",
@@ -17379,7 +17394,7 @@
 }
 },
 "12280": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Codex 632",
@@ -17405,7 +17420,7 @@
 }
 },
 "11186": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Regresso a Ítaca",
@@ -17431,7 +17446,7 @@
 }
 },
 "12076": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Ao Largo",
@@ -17457,7 +17472,7 @@
 }
 },
 "4996": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Sara",
@@ -17483,7 +17498,7 @@
 }
 },
 "11653": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Capitães do Açúcar",
@@ -17509,7 +17524,7 @@
 }
 },
 "11652": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Emília",
@@ -17535,7 +17550,7 @@
 }
 },
 "11392": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Motel Valkirias",
@@ -17561,7 +17576,7 @@
 }
 },
 "11364": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Operação Maré Negra",
@@ -17587,7 +17602,7 @@
 }
 },
 "11073": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Abandonados",
@@ -17613,7 +17628,7 @@
 }
 },
 "9875": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Crimes Submersos",
@@ -17639,7 +17654,7 @@
 }
 },
 "10683": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Cuba Libre",
@@ -17665,7 +17680,7 @@
 }
 },
 "10209": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "3 Mulheres - Pós Revolução",
@@ -17691,7 +17706,7 @@
 }
 },
 "6633": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Refrigerantes e Canções de Amor",
@@ -17717,7 +17732,7 @@
 }
 },
 "9213": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Chegar a Casa",
@@ -17743,7 +17758,7 @@
 }
 },
 "8013": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Crónica dos Bons Malandros",
@@ -17769,7 +17784,7 @@
 }
 },
 "8741": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Vento Norte",
@@ -17795,7 +17810,7 @@
 }
 },
 "8690": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Ordem Moral",
@@ -17821,7 +17836,7 @@
 }
 },
 "7675": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "O Atentado",
@@ -17847,7 +17862,7 @@
 }
 },
 "1055": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Hotel 5 Estrelas",
@@ -17873,7 +17888,7 @@
 }
 },
 "6570": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "A Canção de Lisboa - Minissérie",
@@ -17899,7 +17914,7 @@
 }
 },
 "2198": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Os Maias",
@@ -17925,7 +17940,7 @@
 }
 },
 "5188": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Circo Paraíso",
@@ -17951,7 +17966,7 @@
 }
 },
 "4862": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Verão M",
@@ -17977,7 +17992,7 @@
 }
 },
 "3354": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Vidago Palace",
@@ -18003,7 +18018,7 @@
 }
 },
 "1366": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Os Filhos do Rock",
@@ -18029,7 +18044,7 @@
 }
 },
 "3019": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "O Sábio",
@@ -18055,7 +18070,7 @@
 }
 },
 "2773": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Dentro",
@@ -18081,7 +18096,7 @@
 }
 },
 "3909": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "4Play",
@@ -18107,7 +18122,7 @@
 }
 },
 "3676": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Sim, Chef!",
@@ -18140,7 +18155,7 @@
 }
 },
 "2774": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Miúdo Graúdo",
@@ -18166,7 +18181,7 @@
 }
 },
 "1222": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Bem-vindos a Beirais",
@@ -18205,7 +18220,7 @@
 }
 },
 "1844": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Os Nossos Dias",
@@ -18238,7 +18253,7 @@
 }
 },
 "1895": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Agora a Sério",
@@ -18264,7 +18279,7 @@
 }
 },
 "1699": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "series",
 "n": "Água de Mar",
@@ -18303,7 +18318,7 @@
 }
 },
 "4320": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "stage",
 "n": "Júlia",
@@ -18329,7 +18344,7 @@
 }
 },
 "7084": {
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-14",
 "row": {
 "s": "stage",
 "n": "Ver Mais Sobre Ti",
@@ -18661,6 +18676,7 @@
 "10630": "2026-09-11",
 "10660": "2026-09-11",
 "10683": "2026-09-11",
+"10686": "2026-12-14",
 "10718": "2026-09-11",
 "10758": "2026-09-11",
 "10769": "2026-09-11",
@@ -18760,6 +18776,7 @@
 "12821": "2026-09-11",
 "12840": "2026-09-11",
 "12857": "2026-09-11",
+"12864": "2026-12-14",
 "12876": "2026-09-11",
 "12890": "2026-09-11",
 "12977": "2026-09-11",
@@ -19120,6 +19137,7 @@
 "16774": "2026-10-20",
 "16775": "2026-09-11",
 "16806": "2026-09-11",
+"16815": "2026-12-14",
 "16817": "2026-09-11",
 "16826": "2026-10-10",
 "16834": "2026-09-11",
@@ -19215,6 +19233,7 @@
 "17335": "2026-11-02",
 "17339": "2026-10-27",
 "17341": "2026-10-26",
+"17342": "2026-12-14",
 "17350": "2026-11-02",
 "17358": "2026-11-02",
 "17359": "2026-11-02",
@@ -19243,6 +19262,10 @@
 "17466": "2026-12-01",
 "17471": "2026-12-07",
 "17485": "2026-12-01",
-"17486": "2026-12-01"
+"17486": "2026-12-01",
+"17487": "2026-12-14",
+"17496": "2026-12-14",
+"17498": "2026-12-14",
+"17515": "2026-12-14"
 }
 }

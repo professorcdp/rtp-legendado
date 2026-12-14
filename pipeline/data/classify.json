@@ -3769,5 +3769,59 @@
 "evidence": "Intérpretes: Adriano Luz, Jani Zhao, Afonso Pimentel, Margarida Vila-Nova, Ivo Canelas, Margarida Marinho, Adriano Carvalho, Nuno Lopes, Beatriz Batarda, Miguel Seabra, José Raposo, Filipa Cardoso, Miguel Guilherme, António Fonseca, Américo Silva; Realização: Ivo M. Ferreira; Produção: Arquipélago Filmes; Autoria: Autoria: Edgar Medina e Guilherme Mendonça; Ano: 2019; Duração: 45; RTP labels: Séri",
 "model": "claude-sonnet-5-5",
 "date": "2026-12-07"
+},
+"17471:5760db90eb04": {
+"pid": "17471",
+"n": "A Dinastia Nehru-Gandhi: A Índia a Qualquer Preço",
+"verdict": "foreign",
+"reason": "French original title, produced by Cinétévé and ARTE France, directed by Karim Miské; acquired documentary.",
+"evidence": "Título Original: La Dynastie Nehru-Gandhi: La Inde à tout Prix; Realização: Karim Miské; Produção: Cinétévé, ARTE France; Autoria: Autoria: Karim Miské; Música: Samuel Hirsch; Ano: 2025; Duração: 53; RTP labels: Todos, Documentários; Part of: Documentários de Personalidades de Portugal e do Mundo",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
+},
+"16815:b1e7ee5ce431": {
+"pid": "16815",
+"n": "San Andreas",
+"verdict": "foreign",
+"reason": "Hollywood film with Dwayne Johnson, directed by Brad Peyton; tagged Cinema Internacional.",
+"evidence": "Título Original: San Andreas; Intérpretes: Dwayne Johnson, Carla Gugino, Alexandra Daddario, Paul Giamatti, Archie Panjabi, Hugo Johnstone-Burt, Kylie Minogue; Realização: Brad Peyton; Autoria: Carlton Cuse; Ano: 114; Duração: 2015; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
+},
+"12864:1b15da78c291": {
+"pid": "12864",
+"n": "Alice, Nova Iorque e Outras Histórias",
+"verdict": "portuguese",
+"reason": "Portuguese director Tiago Durão and Portuguese-named cast and writers; Portuguese-led film despite the Cinema Internacional tag.",
+"evidence": "Título Original: Tales from the Rabbit Hole: A Curious Kitsch Novel; Intérpretes: Sofia Mirpuri, Naomi Livingstone, Troy Tripicchio; Realização: Tiago Durão; Produção: Sofia Mirpuri, Starr Street Media; Autoria: Autoria: Tiago Durão / Argumento e Guião: Tiago Durão, André Tavares, António Rodrigues; Ano: 2019; Duração: 114; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
+},
+"17515:d5891ed0698a": {
+"pid": "17515",
+"n": "Porni",
+"verdict": "foreign",
+"reason": "Norwegian series (Pernille) with Scandinavian cast; labelled Séries Estrangeiras.",
+"evidence": "Título Original: Porni / Pernille; Intérpretes: Vivild Falk Berg, Ebba Jacobsen Oberg, Henriette Steenstrup, Nils Ole Oftebro, Gunnar Eiriksson, Deniz Kaya, Ulrikke Hansen Dovigen, Agnes Kittelsen, Jon Ranes, Jan Gunnar Roise; Realização: Hallvar Witzo, Charlotte Blom, Petter Naess, Gunnar Vikene; Ano: 2021; Duração: 30; RTP labels: Séries Estrangeiras",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
+},
+"17247:ad58e461b162": {
+"pid": "17247",
+"n": "Ruído",
+"verdict": "portuguese",
+"reason": "Bruno Nogueira's Portuguese series, tagged Séries nacionais, with Portuguese cast.",
+"evidence": "Intérpretes: Bruno Nogueira, Rita Cabaço, Gabriela Barros, Gonçalo Waddington, Albano Jerónimo, Cristóvão Campos; Autoria: Argumento: Bruno Nogueira, Carlos Coutinho Vilhena, Frederico Pombares, Luís Araújo; Ano: 2026; Duração: 30; RTP labels: 16, Séries Nacionais; Part of: Séries nacionais, Natal em Família",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
+},
+"17342:a563b4301bb9": {
+"pid": "17342",
+"n": "#FALASÉRIO!",
+"verdict": "portuguese",
+"reason": "Brazilian youth series, Brazilian production company Oficina de Criação; Brazilian Portuguese audio.",
+"evidence": "Título Original: Get Real; Intérpretes: Sarah Sampp, Ladobmc, Alax Henrryck, Laura Evelyn, Lucas Marra Garcia; Realização: Silvia Godinho; Produção: Oficina de Criação; Autoria: Argumento: Silvia Godinho; Ano: 2026; Duração: 26; RTP labels: Séries Estrangeiras; Part of: Exclusivas RTP Play, Gen Z",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-14"
 }
 }
