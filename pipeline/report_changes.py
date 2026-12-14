@@ -67,7 +67,10 @@ def pid(url: str) -> str:
 
 
 def pids(r) -> set[str]:
-    return {pid(u) for u in [r["u"]] + [m["u"] for m in r.get("more", [])]}
+    """Real program ids only; a link without an id contributes nothing."""
+    found = {pid(u) for u in [r["u"]] + [m["u"] for m in r.get("more", [])]}
+    found.discard("?")
+    return found
 
 
 def match(rows, others) -> dict[int, dict]:
