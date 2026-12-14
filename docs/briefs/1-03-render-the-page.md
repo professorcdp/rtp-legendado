@@ -116,7 +116,12 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 62c2038
 - **Baseline for the lead's check (taken 2026-12-14, before the test-writer started):** today's step 7 rendered into a scratch folder. Real list: 692 rows, page 838,573 bytes (sha256 `77759a6931f3d00e…`), spreadsheet `d7eae3e1ca42c7c7…`, CNAME `7613e288f602b55b…`. Snapshot (`--checked-on "11 Sep 2026" --site-url https://example.test`): 649 rows, page 748,152 bytes (`64cdc137ca5e7628…`), spreadsheet `efea457d8014b0ed…`, CNAME `b72803918dcfd524…`.
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** 575d79f. The test-writer wrote 45 tests in the 3 new files; `git status` showed only those files. Run by the lead (whole suite): `24 failed, 101 passed, 15 errors` (the 101 are the 95 earlier tests plus 6 new).
+  - All 24 failures and 15 errors are `AttributeError: module 'step07_render' has no attribute 'build_page'` or `'csv_table'` (the functions do not exist yet). The 15 errors come from one shared fixture that builds the snapshot page.
+  - 6 new tests pass already. All six call `main()` only and guard behaviour the slice must not change (no CNAME for a github.io address, build_info saved with subtitles.json, saved build_info used without it, `--build-date`, new counted from the checked-on date, no dataset stops). Point 15 is one of them, as the brief allowed; the other five are extra guards on `main()`.
+  - No test for points 16 and 17 (lead and reviewer checks).
+  - Notes from the test-writer: the csv tests accept the Episodes cell as a number or as text (today it is a number); the brief's `--build-date` example in point 14 would count as new even without the option, because a first-seen date in the future gives a negative number of days in `is_new`, so it added a stricter test.
+  - Checked by the lead against the baseline snapshot page: it contains no `data-blocked="1"`, `data-new="1"`, `data-sec="new"`, `@import` or Portugal-only flag, so the counts in points 5, 7 and 9 are not thrown off by the page's own script or styles.
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
