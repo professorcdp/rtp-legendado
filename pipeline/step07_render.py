@@ -154,33 +154,8 @@ def row_html(r, new: bool = False) -> str:
     return "".join(out)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="site/index.html")
-    ap.add_argument("--csv", default="site/rtp-play-legendado.csv")
-    ap.add_argument("--site-url", default=os.environ.get("SITE_URL") or "https://legendado.professorcdp.com")
-    ap.add_argument("--checked-on", help="date shown on the page, e.g. '11 Sep 2026' (default: today)")
-    ap.add_argument("--build-date", help="date 'New this week' counts back from, YYYY-MM-DD "
-                                         "(default: the date shown on the page)")
-    args = ap.parse_args()
-
-    rows = load_json("dataset.json")
-    if not rows:
-        raise SystemExit("run steps 1-6 first")
-
-    today = date.today()
-    subtitles = load_json("subtitles.json") or {}
-    if subtitles:                                  # fresh rebuild: record when and how much
-        checked_on = args.checked_on or f"{today.day:02d} {MONTHS_EN[today.month - 1]} {today.year}"
-        checked_n = len(subtitles)
-        save_json("build_info.json", {"checked_on": checked_on, "checked_n": checked_n})
-    else:                                          # re-render of the committed dataset
-        info = load_json("build_info.json") or {}
-        checked_on = args.checked_on or info.get("checked_on") or "11 Sep 2026"
-        checked_n = info.get("checked_n") or 6268
-
-    d, mon, y = checked_on.split()
-    built = date.fromisoformat(args.build_date) if args.build_date else date(int(y), MONTHS_EN.index(mon) + 1, int(d))
+def build_page(rows, *, site_url, checked_on, checked_n, today, built) -> str:
+    """The whole page as one string. Reads only the templates; writes nothing."""
     new_n = sum(1 for r in rows if is_new(r, built))
 
     portuguese = [r for r in rows if r["s"] not in NON_PORTUGUESE]
@@ -235,9 +210,57 @@ def main():
         raise SystemExit(f"template slots left unfilled: {left}")
 
     doc = ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
-           + HEAD_META.format(site=args.site_url.rstrip("/"), n=len(rows))
+           + HEAD_META.format(site=site_url.rstrip("/"), n=len(rows))
            + head + "</head>\n<body>\n\n" + body + "</body>\n</html>\n")
     doc = doc.replace("�", "")
+    return doc
+
+
+def csv_table(rows) -> list:
+    """The spreadsheet as a list of lists: the header row, then one list per row."""
+    order = {s[0]: i for i, s in enumerate(SECTIONS)}
+    table = [["Section", "Program", "English title", "Episodes", "Latest episode",
+              "Portugal-only license", "Note", "Description (PT)", "Description (EN)", "Link",
+              "Recent episodes captioned", "First seen"]]
+    for r in sorted(rows, key=lambda r: order[r["s"]]):
+        eps = "film" if r["s"] == "film" else (("12+" if r["e"] >= 12 else r["e"]) if r["e"] else "special")
+        table.append([CSV_LABELS.get(r["s"], r["s"]), r["n"], r.get("ne", ""), eps, r["d"],
+                      "yes" if r.get("pt") else "no", "; ".join(x for x in (r.get("tag", ""), grace_label(r)) if x),
+                      r["x"], r.get("xe", ""), r["u"],
+                      f"{r['cov'][0]}/{r['cov'][1]}" if r.get("cov") else "", r.get("fs", "")])
+    return table
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="site/index.html")
+    ap.add_argument("--csv", default="site/rtp-play-legendado.csv")
+    ap.add_argument("--site-url", default=os.environ.get("SITE_URL") or "https://legendado.professorcdp.com")
+    ap.add_argument("--checked-on", help="date shown on the page, e.g. '11 Sep 2026' (default: today)")
+    ap.add_argument("--build-date", help="date 'New this week' counts back from, YYYY-MM-DD "
+                                         "(default: the date shown on the page)")
+    args = ap.parse_args()
+
+    rows = load_json("dataset.json")
+    if not rows:
+        raise SystemExit("run steps 1-6 first")
+
+    today = date.today()
+    subtitles = load_json("subtitles.json") or {}
+    if subtitles:                                  # fresh rebuild: record when and how much
+        checked_on = args.checked_on or f"{today.day:02d} {MONTHS_EN[today.month - 1]} {today.year}"
+        checked_n = len(subtitles)
+        save_json("build_info.json", {"checked_on": checked_on, "checked_n": checked_n})
+    else:                                          # re-render of the committed dataset
+        info = load_json("build_info.json") or {}
+        checked_on = args.checked_on or info.get("checked_on") or "11 Sep 2026"
+        checked_n = info.get("checked_n") or 6268
+
+    d, mon, y = checked_on.split()
+    built = date.fromisoformat(args.build_date) if args.build_date else date(int(y), MONTHS_EN.index(mon) + 1, int(d))
+    new_n = sum(1 for r in rows if is_new(r, built))
+    doc = build_page(rows, site_url=args.site_url, checked_on=checked_on, checked_n=checked_n,
+                     today=today, built=built)
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -251,18 +274,8 @@ def main():
 
     csv_path = Path(args.csv)
     csv_path.parent.mkdir(parents=True, exist_ok=True)
-    order = {s[0]: i for i, s in enumerate(SECTIONS)}
     with csv_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["Section", "Program", "English title", "Episodes", "Latest episode",
-                    "Portugal-only license", "Note", "Description (PT)", "Description (EN)", "Link",
-                    "Recent episodes captioned", "First seen"])
-        for r in sorted(rows, key=lambda r: order[r["s"]]):
-            eps = "film" if r["s"] == "film" else (("12+" if r["e"] >= 12 else r["e"]) if r["e"] else "special")
-            w.writerow([CSV_LABELS.get(r["s"], r["s"]), r["n"], r.get("ne", ""), eps, r["d"],
-                        "yes" if r.get("pt") else "no", "; ".join(x for x in (r.get("tag", ""), grace_label(r)) if x),
-                        r["x"], r.get("xe", ""), r["u"],
-                        f"{r['cov'][0]}/{r['cov'][1]}" if r.get("cov") else "", r.get("fs", "")])
+        csv.writer(f).writerows(csv_table(rows))
     log(f"wrote {csv_path}")
 
 
