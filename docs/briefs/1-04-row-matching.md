@@ -88,7 +88,10 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** d52712d
 - **Baseline for the lead's check (taken 2026-12-14, before the test-writer started):** today's report on the real 14 December list against the 7 December list (from commit e0d4907): `691 → 692 titles, 13 added, 0 removed, 8 removed by RTP, 4 renamed, 8 kept without captions this week`, `changed=true`, `untranslated=0`, a 56-line report.
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** f0c852a. The test-writer wrote 14 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `6 failed, 148 passed` (the 148 are the 140 earlier tests plus 8 new).
+  - The 6 failures are the bug itself: `pids` returns `{"?", "123"}` and `{"?"}` instead of `{"123"}` and the empty set; two rows without ids match two other rows without ids; the report calls an old and a new row without ids a rename instead of `1 added, 1 removed`; a new row without an id is not added when the reviewed list holds `"?"`; an old row without an id is put under "Removed by RTP" because a pulled row also has no id.
+  - 8 new tests pass already, all for existing behaviour the brief said might pass (points 1 zigzag, 2, 4 and 8).
+  - No test for points 9 and 10 (lead and reviewer checks).
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
