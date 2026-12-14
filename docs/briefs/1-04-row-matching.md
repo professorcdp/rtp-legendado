@@ -92,8 +92,10 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - The 6 failures are the bug itself: `pids` returns `{"?", "123"}` and `{"?"}` instead of `{"123"}` and the empty set; two rows without ids match two other rows without ids; the report calls an old and a new row without ids a rename instead of `1 added, 1 removed`; a new row without an id is not added when the reviewed list holds `"?"`; an old row without an id is put under "Removed by RTP" because a pulled row also has no id.
   - 8 new tests pass already, all for existing behaviour the brief said might pass (points 1 zigzag, 2, 4 and 8).
   - No test for points 9 and 10 (lead and reviewer checks).
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** a96c531. The builder changed only pipeline/report_changes.py, and in it only `pids` (it now discards `"?"`; four lines, with a one-line description). `git diff f0c852a -- pipeline/tests` is empty. Run by the lead (whole suite): `154 passed in 0.56s`.
 - **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer:**
+  - No change on real data (2026-12-14, the same day as the baseline): the report on the real 14 December list against the 7 December list is identical to the baseline: the 56-line report file, the printed `changed=true` / `untranslated=0`, and the summary line (`cmp` reports no difference on all three).
+  - After running the suite and the report, `git status` showed no tracked file changed by them and nothing new under `pipeline/data` or `pipeline/site`.
 - **Issues opened:**
 - **Merged as:**
