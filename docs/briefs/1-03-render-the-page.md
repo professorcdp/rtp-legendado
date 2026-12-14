@@ -122,8 +122,11 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - No test for points 16 and 17 (lead and reviewer checks).
   - Notes from the test-writer: the csv tests accept the Episodes cell as a number or as text (today it is a number); the brief's `--build-date` example in point 14 would count as new even without the option, because a first-seen date in the future gives a negative number of days in `is_new`, so it added a stricter test.
   - Checked by the lead against the baseline snapshot page: it contains no `data-blocked="1"`, `data-new="1"`, `data-sec="new"`, `@import` or Portugal-only flag, so the counts in points 5, 7 and 9 are not thrown off by the page's own script or styles.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** aeb0ce2. The builder changed only pipeline/step07_render.py. `git diff 575d79f -- pipeline/tests` is empty. Run by the lead (whole suite): `140 passed in 0.48s`. The builder noted one thing: `main()` still counts the new rows itself for its log line, and `build_page` counts them again for the chip (a one-line sum each).
 - **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer:**
+  - No change on real data (2026-12-14, the same day as the baseline): the new step 7 rendered the real 14 December list (692 rows, 838,573 bytes, "8 new since 2026-12-08") and the September snapshot into a scratch folder. All six files (page, spreadsheet and CNAME for each) are byte-for-byte identical to the baseline (`cmp` reports no difference).
+  - The scratch data folders held only their input files afterwards (no `build_info.json` written for the snapshot).
+  - After running the suite, `git status` showed no tracked file changed by the run and nothing new under `pipeline/data` or `pipeline/site`.
 - **Issues opened:**
 - **Merged as:**
