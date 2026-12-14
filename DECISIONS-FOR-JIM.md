@@ -18,6 +18,15 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 **Meanwhile:** what the lead is doing until Jim answers (the safe assumption it's working on, or "this blocks [slice]").
 -->
 
+### Stage 1 exit: the Portugal-only count cannot come from the September snapshot. Is the substitute acceptable?
+**Asked:** 2026-12-14, during brief 1-03-render-the-page
+**Why it matters:** SPEC.md's Stage 1 exit says the test shows "the expected Portugal-only count" from the September snapshot. The snapshot was saved before the Portugal-only flag existed, so today's page shows 0 Portugal-only titles for it. The step 5 inputs that would let us work the flag out were never saved.
+**Options:**
+- A: accept two tests in its place: the snapshot renders with a Portugal-only count of 0, and a copy of the snapshot with five rows flagged by the test renders with a count of 5 (on the page and in the spreadsheet). Step 5's own Portugal-only rule is already tested in slice 1-02.
+- B: also save a newer snapshot (for example today's list, 692 rows, 250-odd Portugal-only) and test its real count.
+**Recommended:** A, because it proves the counting works without adding a second large sample file. B can be added later as its own slice.
+**Meanwhile:** the lead is working on A. Slice 1-03 is not blocked; this only affects the wording of the Stage 1 report.
+
 ## Answered
 
 <!-- ### [Short question]
