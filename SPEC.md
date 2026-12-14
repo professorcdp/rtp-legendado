@@ -23,7 +23,7 @@ The site is live and working. This spec covers making it safer to change and mak
 
 **Exit, shown to be true:**
 1. One command runs the suite, with no network, and it passes.
-2. From the September snapshot the test shows 649 rows, the expected count in each section, the expected Portugal-only count, and a rendered page with no unfilled template slot.
+2. From the September snapshot the test shows 649 rows, the expected count in each section, and a rendered page with no unfilled template slot. The snapshot is older than the Portugal-only flag, so the Portugal-only count is shown on a copy of the snapshot with five rows flagged by the test: the page and the spreadsheet then show five (Jim, 2026-12-14).
 3. A test shows two rows without a programme id are not treated as the same programme.
 4. On GitHub, a deliberately failing test stops the publish. The lead checks this on a throwaway branch, not on the live site.
 
