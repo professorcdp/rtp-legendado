@@ -1,7 +1,7 @@
 # Brief 1-03: tests for step 7, which renders the page and the spreadsheet
 
 **Stage:** 1, a safety net (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/1-03-render-the-page
 
 ## Goal
@@ -130,5 +130,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - No change on real data (2026-12-14, the same day as the baseline): the new step 7 rendered the real 14 December list (692 rows, 838,573 bytes, "8 new since 2026-12-08") and the September snapshot into a scratch folder. All six files (page, spreadsheet and CNAME for each) are byte-for-byte identical to the baseline (`cmp` reports no difference).
   - The scratch data folders held only their input files afterwards (no `build_info.json` written for the snapshot).
   - After running the suite, `git status` showed no tracked file changed by the run and nothing new under `pipeline/data` or `pipeline/site`.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #83 (chore, later: new rows counted twice), #84 (chore, later: test could fail once at new year), #85 (bug, later: a first-seen date in the future counts as new; noticed by the test-writer).
+- **Merged as:** c0743c4 on 2026-12-14. The suite was run once more before and after the merge: `140 passed`.

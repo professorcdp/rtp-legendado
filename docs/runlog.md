@@ -362,3 +362,14 @@ Format:
   - Checked by the lead: step 5 before and after the change, run on a scratch copy of the real 7 December inputs, gave byte-for-byte identical `dataset.json` (684 rows) and `dataset_draft.json`, in full mode and in draft mode.
 - **Issues:** opened #80 (bug, later) and #81 (chore, later) from the reviewer's non-blocking findings. #10 still open.
 - **Next:** slice 1-03, rendering the page and spreadsheet from the September snapshot. Stage 1 has three slices left.
+
+## 2026-12-14 (lead: Monday run checked, slice 1-03)
+- **Monday rebuild (checked, no change made):** the 14 Dec launchd run started by itself at 09:00, began from a clean slate ("checking 6514 programmes (0 already done)"), and pushed at 09:57. GitHub published it (run 49328461013) and opened review #82. The live site says "captions checked 14 Dec 2026": 691 → 692 titles. It ran with the step 5 code from slice 1-02.
+- **Slice 1-03, tests for step 7** (docs/briefs/1-03-render-the-page.md), merged as c0743c4:
+  - Step 7's page and spreadsheet logic moved, unchanged, into `build_page()` (returns the page as text, never reads the clock or the data folder) and `csv_table()`; `main()` calls them.
+  - 45 new tests, most on the September snapshot: 649 rows, the count in each of the 13 sections, no unfilled template slot, the stats, nothing that makes an outside request, the spreadsheet's header and cells, and what `main()` writes. The suite is now 140 tests.
+  - The test-writer showed 39 of 45 failing first; the builder changed only step07_render.py; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead: the page, spreadsheet and CNAME rendered from the real 14 Dec list (692 rows) and from the snapshot, before and after the change, are byte-for-byte identical.
+- **Question for Jim (open, not blocking):** the snapshot predates the Portugal-only flag, so its Portugal-only count is 0. The count is tested on a copy with five rows flagged. DECISIONS-FOR-JIM.md asks whether that satisfies SPEC.md's Stage 1 exit.
+- **Issues:** opened #83, #84 (chores, later) and #85 (bug, later). #10 still open. Reviews #74 and #82 are open, for a separate chat, started only between slices (it shares this folder).
+- **Next:** slice 1-04, the row-matching fix in report_changes.py (#29). Stage 1 has two slices left.
