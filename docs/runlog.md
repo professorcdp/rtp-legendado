@@ -382,3 +382,12 @@ Format:
   - Checked by the lead: the change report on the real 14 Dec list against the 7 Dec list is identical before and after (every real row has an id).
 - **Issues:** closed #29. Opened #86 (chore, later). #10 still open (its last part is slice 1-05).
 - **Next:** slice 1-05, GitHub runs the tests before it publishes, and a failing test stops the publish. Then the Stage 1 exit report. Reviews #74 and #82 are still open, for a separate chat between slices.
+
+## 2026-12-15 (lead: slice 1-05, Stage 1 exit report)
+- **Slice 1-05, tests before publishing** (docs/briefs/1-05-tests-before-publishing.md), merged as 36d12a4:
+  - In `.github/workflows/site.yml`, the `render` job now installs `requirements-dev.txt` and runs `python -m pytest` before it renders the page. A failing test fails the job, so `deploy` is skipped and the live site keeps the last good list; the existing "Weekly rebuild FAILED" issue tells Jim.
+  - 20 new tests that read the workflow file (the suite is now 174); `pyyaml` added to requirements-dev.txt for them. The test-writer showed 13 failing first; the builder changed only site.yml and one README sentence; the reviewer's verdict was PASS in the first round with no findings.
+  - Checked by the lead: the suite passes on a fresh clone in a new Python 3.12 environment. On GitHub, a throwaway branch with one always-failing test, run by hand in publish mode (run 49476337541): `1 failed, 174 passed`, the render and upload steps and the `deploy` job skipped, the live site and its newest Pages deployment unchanged. The alert issue it opened (#87) is closed and the throwaway branch deleted.
+- **Stage 1 exit:** all five slices are merged and the report is in docs/evidence/stage-1.md. The stage is closed only when Jim has read it and said so.
+- **Issues:** closed #10. No new issues. Reviews #74 and #82 are still open, for a separate chat; this is a between-slices moment, so it is safe to run it now.
+- **Next:** Jim reads the Stage 1 report. Then Stage 2 (a sturdier Monday run: #75, #76, #77), best started in a fresh /lead chat.

@@ -1,7 +1,7 @@
 # Brief 1-05: GitHub runs the tests before it publishes
 
 **Stage:** 1, a safety net (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/1-05-tests-before-publishing
 
 ## Goal
@@ -118,3 +118,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
     - After: the live site still said "captions checked 14 Dec 2026" and the newest Pages deployment was still 8540661849.
     - Clean-up: #87 closed with a comment saying it was this check; the throwaway branch deleted from GitHub; its local copy lived only in a scratch folder, now removed. The failing test file was never on the slice branch or main.
   - After running the suite, `git status` showed no tracked file changed by it.
+- **Issues opened:** none from the review. #87 was opened by the workflow during the lead's check and closed as part of it. #10 closed by this slice (its last part).
+- **Merged as:** 36d12a4 on 2026-12-15. The suite was run once more before and after the merge: `174 passed`.
