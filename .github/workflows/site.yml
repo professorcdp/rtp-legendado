@@ -65,7 +65,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install requests
+      - run: pip install -r requirements-dev.txt
+
+      # A failing test stops the publish: this step fails the job before the page is
+      # rendered, so deploy is skipped and the live site keeps the last good list.
+      - name: Run the tests
+        run: python -m pytest
 
       - name: Render the committed list
         run: |

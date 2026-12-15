@@ -37,6 +37,7 @@ Run from inside `pipeline/` (in the local virtual environment: `.venv/bin/python
 The tests never contact RTP or the translation service: the suite sets
 `RTP_OFFLINE=1`, which makes `fetch` refuse to go online, and they use only saved
 sample data in `snapshot/` and small made-up files.
+GitHub runs the suite before it publishes the site, and a failing test stops the publish.
 
 ## Steps
 
