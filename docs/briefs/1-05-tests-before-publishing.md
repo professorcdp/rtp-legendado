@@ -103,3 +103,7 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** fc110cf
 - **Before the test-writer started (lead, 2026-12-15):** the suite on a fresh clone of main gave `154 passed`; `pyyaml` installed in `pipeline/.venv`; GitHub's `github-pages` environment allows deployments from `main` only. Issues #74 and #82 (rebuild reviews) were still open; Jim was reminded not to run the review chat until this slice is merged.
+- **Tests commit:** 13a9185. The test-writer wrote 20 tests in the one new file and added `pyyaml` to pipeline/requirements-dev.txt; `git status` showed only those two files. Run by the lead (whole suite): `13 failed, 161 passed` (the 161 are the 154 earlier tests plus 7 new).
+  - 12 failures are "no matching step": `render` has no `python -m pytest` step and no `pip install -r requirements-dev.txt` step yet. The 13th fails because the bare `pip install requests` step is still there.
+  - 7 new tests pass already: the five unchanged-behaviour tests of point 7, the requirements-dev.txt test (the test-writer added `pyyaml` itself, as the brief says), and the guard that the `render` job has no `continue-on-error`.
+  - No test for point 8 (lead check), the diff part of point 9 (reviewer) or point 10 (README wording, reviewer).
