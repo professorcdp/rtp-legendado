@@ -1,7 +1,7 @@
 # Stage 1 report: a safety net
 
 **Date:** 15 December 2026
-**Status:** all five slices merged. Waiting for Jim to read this and close the stage.
+**Status:** closed. Jim read this report and closed the stage on 15 December 2026.
 
 ## What Stage 1 was for
 Before this stage the project had no automated tests. An automated test is a small program that checks one thing the project should do, and says pass or fail. Any change to the code that builds the list or the page had to be trusted on sight. Stage 1 added a set of 174 tests, fixed one bug in the weekly change report, and made GitHub run the tests before it publishes the site.

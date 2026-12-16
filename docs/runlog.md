@@ -391,3 +391,8 @@ Format:
 - **Stage 1 exit:** all five slices are merged and the report is in docs/evidence/stage-1.md. The stage is closed only when Jim has read it and said so.
 - **Issues:** closed #10. No new issues. Reviews #74 and #82 are still open, for a separate chat; this is a between-slices moment, so it is safe to run it now.
 - **Next:** Jim reads the Stage 1 report. Then Stage 2 (a sturdier Monday run: #75, #76, #77), best started in a fresh /lead chat.
+
+## 2026-12-15 (lead: Stage 1 closed)
+- **Stage 1 closed by Jim.** He read docs/evidence/stage-1.md and said to record the stage as closed. All four exit points are proven; the one gap the report names is that no real Monday rebuild has yet passed through the new test step (first one: Monday 21 December).
+- **Issues:** none touched. Reviews #74 and #82 are still open, for a separate chat.
+- **Next:** Stage 2 (a sturdier Monday run: #75, #76, #77), in a fresh /lead chat. Its first step is to show Jim the list of slices.
