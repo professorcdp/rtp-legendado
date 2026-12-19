@@ -431,3 +431,10 @@ Format:
   - **Not live yet.** It goes out with the next publish: the Monday 21 December rebuild, or a hand-run if Jim says so.
 - **Issues:** closed #88. Reviews #74 and #82 are still open, for a separate chat.
 - **Next:** slice 2-03, the "turn off the VPN" notification (#76). This chat has now run four slices; a fresh /lead chat is a good idea before the next one.
+
+## 2026-12-19 (lead: hand-run publish)
+- **Published by hand, with Jim's yes** (run 50459516930, on main at 6ff9005): the hide-sections button (slice 3-01) is live at https://legendado.professorcdp.com/. The page still says "captions checked 14 Dec 2026" and lists the same 692 titles; only the templates changed.
+- **This also closes two "not yet proven" items.** It was the first real publish through the test step (Stage 1 report) and the first from `main` with the edited workflow (slice 2-01: no inputs, no stored key, read-only on the repository). On GitHub: `249 passed`, `render` success, `deploy` success, no alert issue.
+- **Checked by the lead after publishing:** the live page holds the new script (`rtp-legendado-sections`) and no longer hides the button on wide screens; professorcdp.github.io/rtp-legendado/ still forwards (301) to the site; the jamminalley.github.io forwarding page still loads and points to the site; the spreadsheet link still downloads.
+- **Still to come:** the Monday 21 December rebuild is the first real weekly run through the test step. For Jim: try the button on the TV.
+- **Next:** slice 2-03, the "turn off the VPN" notification (#76), best in a fresh /lead chat.

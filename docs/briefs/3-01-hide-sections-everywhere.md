@@ -152,5 +152,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
     8. Console: no script error. Network: the page itself and its two embedded fonts (`data:` addresses) only. The one 404 was the browser's own automatic request for `favicon.ico` from the scratch server, not something the page asks for.
   - Not checked: a real TV's own browser, and Safari or Firefox. The script uses nothing newer than the rest of the page already uses (`matchMedia`, `classList`, `localStorage`).
 - **Issues opened:** none. #88 closed by this slice.
-- **Still to do:** the change reaches the live site with the next publish (the Monday 21 December rebuild, or a hand-run by the lead if Jim says so).
+- **Published (lead, 2026-12-19, with Jim's yes):** hand-run 50459516930 on main; `render` and `deploy` succeeded; the live page holds the new script and no longer hides the button on wide screens; old addresses still forward. See the runlog.
 - **Merged as:** aa40671 on 2026-12-19. The suite was run once more before and after the merge: `249 passed`.
