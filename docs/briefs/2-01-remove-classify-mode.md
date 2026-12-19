@@ -116,7 +116,7 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 7 new tests pass already (unchanged behaviour, point 8): a hand-run is possible; the push and schedule triggers; the push half of `render`'s `if`; `render` names `workflow_dispatch`; no job sets its own permissions; step05d_classify.py exists.
   - No test for point 10 or the diff part of point 7 (reviewer), or point 9 (lead check).
 - **Code commit:** f5eadcb. The builder changed only .github/workflows/site.yml: the `classify` job and its comment deleted; `workflow_dispatch:` now a bare key with no inputs; `render`'s `if` ends `|| github.event_name == 'workflow_dispatch'`; `contents: read      # check out the code`; the header comment's classify lines deleted and the hand-run line reworded. `git diff 28e804e -- pipeline/tests` is empty. Run by the lead (whole suite): `191 passed in 1.04s`; `git status` afterwards showed no file changed by the run.
-- **Reviewer verdict:** (the round if reworked, and any findings)
+- **Reviewer verdict:** PASS, first round, nothing blocking and no other findings. All 10 judging points met; its own run gave `191 passed`. It confirmed no remaining `needs:` points at the deleted job, and that the tests read the real workflow file and were not changed since the tests commit.
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
 - **Merged as:**
