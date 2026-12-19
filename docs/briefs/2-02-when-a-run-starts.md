@@ -1,7 +1,7 @@
 # Brief 2-02: the rules for when a rebuild run starts
 
 **Stage:** 2, a sturdier Monday run (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/2-02-when-a-run-starts
 
 ## Goal
@@ -167,5 +167,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
     3. A planted held lock (a fresh, empty lock folder): `another rebuild is running; stopping`. Exit 0; the planted folder was still there, untouched. The lead then removed it.
   - Afterwards: the rebuild folder held only `repo` and `venv`; no temporary gate copy was left in `$TMPDIR`; no rebuild had started; the script's own copy of the repository was at main (7753cdc), which still holds the old script, so the Monday 21 December run uses the script it has always used.
   - **Still to check, after the Monday 21 December run:** the launchd path (the script copied to `$TMPDIR`, the gate found in the script's own copy of the repository). It goes in the brief for slice 2-04.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #91 (bug, later: two runs starting in the same instant can both take over one stale lock), from the reviewer's first finding. Its second finding needs no issue: the lead now does its own bookkeeping on main. #75 stays open (the hourly schedule is slice 2-04).
+- **Merged as:** 8e7cc5b on 2026-12-19. The suite was run once more before and after the merge: `231 passed`.

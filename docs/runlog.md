@@ -408,3 +408,15 @@ Format:
 - **Questions for Jim (open, neither blocks):** may the lead delete the unused `ANTHROPIC_API_KEY` secret on GitHub; and how often a failing hourly retry should report itself (the lead assumes: first failure of the week only).
 - **Issues:** closed #77. Opened #88 and #90 (chore, later: pipeline/README.md's "Scheduled rebuilds" section is out of date). Reviews #74 and #82 are still open, for a separate chat.
 - **Next:** slice 2-02, the "should a run start?" rules (#75).
+
+## 2026-12-19 (lead: slice 2-02)
+- **Decision (Jim):** delete the unused `ANTHROPIC_API_KEY` secret from GitHub. Done by the lead; `gh secret list` is empty. The Mac's Keychain copy is untouched. DECISIONS-FOR-JIM.md has one question open (how often a failing hourly retry reports itself; the lead assumes the first failure of the week only).
+- **Slice 2-02, the rules for when a run starts** (docs/briefs/2-02-when-a-run-starts.md), merged as 8e7cc5b:
+  - New file `pipeline/tools/weekly_gate.py` (standard library only, runs on the Mac's Python 3.9) holds the two decisions: is a rebuild due (the same rule as before), and may this run take the lock. The lock folder now holds a `pid` file naming the process that has it. A lock whose process is gone, or is no longer a rebuild script, is stale and is taken over; an old-style empty lock is stale after 6 hours.
+  - `weekly_local.sh` takes a private copy of the gate before anything else, asks it for the lock and for the due check, and releases the lock through it. If the gate is missing or cannot decide, the run does not start and the Mac shows a notification.
+  - 40 new tests (the suite is now 231). The test-writer showed 39 failing first; the builder wrote the gate and changed the script; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead on the Mac: the real script run by hand three times with `--if-due`. With no lock it logged "not due"; with a planted stale lock it logged "removed a stale lock left by an earlier run" and then "not due"; with a planted held lock it logged "another rebuild is running; stopping" and left the lock alone. No rebuild started. The gate also runs under `/usr/bin/python3` (3.9).
+  - **The Monday 21 December rebuild still uses the old script**: the script's own copy of the repository holds main as of slice 2-01, and launchd copies the script before each run updates that copy. The new script first runs for real on 28 December (or sooner if someone runs it by hand).
+  - Not yet checked: the launchd path, where the script runs from `$TMPDIR` and finds the gate in its own copy of the repository. To do after the 21 December run; it goes in the brief for slice 2-04.
+- **Issues:** opened #91 (bug, later), from the reviewer. #75 stays open until slice 2-04. Reviews #74 and #82 are still open, for a separate chat.
+- **Next:** slice 2-03, the "turn off the VPN" notification when RTP shows its bot check (#76), and with it how often a failing run reports itself.
