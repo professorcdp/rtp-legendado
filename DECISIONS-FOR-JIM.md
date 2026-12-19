@@ -18,15 +18,6 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 **Meanwhile:** what the lead is doing until Jim answers (the safe assumption it's working on, or "this blocks [slice]").
 -->
 
-### May the lead delete the unused API key stored on GitHub?
-**Asked:** 2026-12-19, after slice 2-01
-**Why it matters:** GitHub holds a copy of the Anthropic API key (the secret `ANTHROPIC_API_KEY`). Only the classify mode used it, and that mode is now gone. A stored key nobody uses is a small risk for no benefit. The Mac's own copy in the Keychain is separate and is not affected.
-**Options:**
-- A: delete it from GitHub. If it were ever needed again, Jim would have to paste the key in again.
-- B: leave it.
-**Recommended:** A, because decision 0012 already says it can go once the mode is removed.
-**Meanwhile:** it stays. Nothing is blocked.
-
 ### Hourly retries: how often should a failing rebuild report itself?
 **Asked:** 2026-12-19, while planning Stage 2 (slices 2-02 and 2-03)
 **Why it matters:** today each failed run comments on the "Weekly rebuild FAILED" issue. Once the Mac retries every hour (#75), a problem lasting two days would mean about 48 comments, and 48 attempts on RTP.
@@ -53,3 +44,6 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 
 ### Stage 1 exit: the Portugal-only count cannot come from the September snapshot. Is the substitute acceptable?
 **Answered:** 2026-12-14: yes, go with the five flagged rows (option A). Recorded in SPEC.md, Stage 1 exit, point 2.
+
+### May the lead delete the unused API key stored on GitHub?
+**Answered:** 2026-12-19: yes. The lead deleted the `ANTHROPIC_API_KEY` secret from the repository the same day (`gh secret list` is now empty). The Mac's copy in the Keychain is untouched. Recorded in docs/briefs/2-02-when-a-run-starts.md and the runlog.
