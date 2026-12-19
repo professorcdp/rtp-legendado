@@ -420,3 +420,14 @@ Format:
   - Not yet checked: the launchd path, where the script runs from `$TMPDIR` and finds the gate in its own copy of the repository. To do after the 21 December run; it goes in the brief for slice 2-04.
 - **Issues:** opened #91 (bug, later), from the reviewer. #75 stays open until slice 2-04. Reviews #74 and #82 are still open, for a separate chat.
 - **Next:** slice 2-03, the "turn off the VPN" notification when RTP shows its bot check (#76), and with it how often a failing run reports itself.
+
+## 2026-12-19 (lead: the hide-sections button, slice 3-01)
+- **Decision (Jim):** add the hide-sections button on every screen size (#88) to SPEC.md and build it next, ahead of slice 2-03. SPEC.md Stage 3 now lists it, with exit point 6; it is the one new page feature in the spec.
+- **Slice 3-01, the "Sections" button on every screen size** (docs/briefs/3-01-hide-sections-everywhere.md), merged as aa40671:
+  - On screens wider than 640px the button now shows in the pinned bar. The filters start out showing; the button hides them, so the bar is one row, and shows them again. The choice is remembered in the browser (`rtp-legendado-sections`). On wide screens only the button hides them. The phone layout is unchanged.
+  - 18 new tests on the page's text (the suite is now 249). The test-writer showed 8 failing first; the builder changed only the two template files; the reviewer's verdict was PASS in the first round with no findings.
+  - Checked by the lead in Chrome, on a scratch copy of the page: at desktop width the bar went from 361px to 106px and back; hidden survived a reload; a chip, an outside click and Escape left the filters showing; at TV width the pinned bar went from 41% of the screen height to 12%; the phone drop-down opened and closed as before; no script error and no outside request.
+  - Not checked: a real TV's browser, Safari, Firefox.
+  - **Not live yet.** It goes out with the next publish: the Monday 21 December rebuild, or a hand-run if Jim says so.
+- **Issues:** closed #88. Reviews #74 and #82 are still open, for a separate chat.
+- **Next:** slice 2-03, the "turn off the VPN" notification (#76). This chat has now run four slices; a fresh /lead chat is a good idea before the next one.

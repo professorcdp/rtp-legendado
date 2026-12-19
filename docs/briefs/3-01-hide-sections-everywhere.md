@@ -1,7 +1,7 @@
 # Brief 3-01: the "Sections" button hides the filters on every screen size
 
 **Stage:** 3, tidy-ups (SPEC.md). Built ahead of the rest of Stage 3, between Stage 2's slices, at Jim's request (2026-12-19).
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/3-01-hide-sections-everywhere
 
 ## Goal
@@ -143,7 +143,7 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - After the code, the suite passed and `git status` showed no tracked file changed by the run.
   - **In a real browser (Chrome).** The page was rendered from the committed 14 December list (692 rows) into a scratch folder, served on this Mac only, and opened in a fresh browser profile with nothing saved. Clicks were made by script; sizes and states were read from the page.
     1. Desktop, 1280 wide: the "Sections" button is in the bar. Filters showing at first: bar 361px tall, `aria-expanded="true"`. One click: filters hidden, bar 106px (one row), `aria-expanded="false"`, class `shut`, saved value `shut`. Second click: back to 361px, saved value `open`.
-    2. Reload with `shut` saved: the filters stayed hidden (bar 106px). (Staying shown after a reload with `open` saved was seen at the TV size: the start state there followed the saved value each time.)
+    2. Reload with `shut` saved: the filters stayed hidden (bar 106px). A reload with `open` saved was not done as a separate step: the script adds `shut` on load only when the saved value is exactly `shut`, and with nothing saved the filters showed.
     3. Desktop, filters showing: a click on the "Portuguese TV series" chip filtered the list (address `#portuguese-tv-series`, chip active) and the filters stayed showing; so did a click outside the bar and Escape.
     4. Filters hidden, reload at the address ending `#portuguese-tv-series`: the page opened on that section alone, its heading directly below the one-row bar; the section's jump margin read 90px.
     5. TV, 1920 wide (the window was 873 high): with the page scrolled, the pinned bar took 41% of the screen height with the filters showing and 12% with them hidden.
@@ -151,5 +151,6 @@ Filled in by the lead as each step finishes, and committed each time, not at the
     7. `aria-expanded` matched what was showing in every case, including after widening the window from phone to desktop (it went to `true` with the filters showing).
     8. Console: no script error. Network: the page itself and its two embedded fonts (`data:` addresses) only. The one 404 was the browser's own automatic request for `favicon.ico` from the scratch server, not something the page asks for.
   - Not checked: a real TV's own browser, and Safari or Firefox. The script uses nothing newer than the rest of the page already uses (`matchMedia`, `classList`, `localStorage`).
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** none. #88 closed by this slice.
+- **Still to do:** the change reaches the live site with the next publish (the Monday 21 December rebuild, or a hand-run by the lead if Jim says so).
+- **Merged as:** aa40671 on 2026-12-19. The suite was run once more before and after the merge: `249 passed`.
