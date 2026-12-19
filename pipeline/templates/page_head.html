@@ -110,7 +110,9 @@ h1{font-size:clamp(40px,7vw,68px);max-width:12em;margin-bottom:24px;text-wrap:ba
 .searchnote{font-size:13px;color:var(--ink-soft);margin:16px 0 0}
 .edge{height:1px;background:var(--hair)}
 .panel{display:flex;flex-direction:column;gap:14px}
-.sections-btn{display:none}
+.sections-btn{display:flex;align-items:center;gap:6px;flex:none;font:inherit;font-size:14px;padding:0 14px;
+  border-radius:var(--rm);border:1px solid var(--hair);background:var(--raised);color:var(--ink);cursor:pointer}
+.sections-btn span{transition:transform .15s}
 
 main{padding-bottom:8px}
 section{padding:44px 0 8px;scroll-margin-top:190px}
@@ -151,15 +153,18 @@ footer ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;
   .wrap{padding:0 18px}
   .row{padding:16px}
 }
-/* Phones: the pinned bar is one row (search + "Sections" + scheme toggle); the chips and
-   checkboxes drop down as a panel when "Sections" is tapped (issue #22). */
+/* "Sections" is on every screen size (#22, #88). Wide screens: the filters show under the bar and the
+   button hides and shows them (class "shut" = hidden; the page remembers it). Phones: the pinned bar is
+   one row (search + "Sections" + scheme toggle) and the button opens the filters as a drop-down panel. */
+@media (min-width:641px){
+  .controls.shut .panel{display:none}
+  .controls:not(.shut) .sections-btn span{transform:rotate(180deg)}
+  .controls.shut~main section{scroll-margin-top:90px}
+}
 @media (max-width:640px){
   .controls .wrap{position:relative;padding-top:12px;padding-bottom:12px;gap:12px}
   #q{padding:11px 14px}
   .theme-btn{width:44px}
-  .sections-btn{display:flex;align-items:center;gap:6px;flex:none;font:inherit;font-size:14px;padding:0 14px;
-    border-radius:var(--rm);border:1px solid var(--hair);background:var(--raised);color:var(--ink);cursor:pointer}
-  .sections-btn span{transition:transform .15s}
   .controls.open .sections-btn{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
   .controls.open .sections-btn span{transform:rotate(180deg)}
   .panel{display:none;position:absolute;left:0;right:0;top:100%;padding:16px 18px 18px;background:var(--raised);

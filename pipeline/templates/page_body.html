@@ -155,13 +155,28 @@
   });
   if(dm.addEventListener)dm.addEventListener('change',paintToggle);
   paintToggle();
-  // Phone layout: "Sections" opens the chips and checkboxes as a drop-down
-  // panel; a chip, a tap outside or Escape closes it. Desktop never shows the button.
+  // "Sections" is on every screen size. On a phone (640px or less) it opens the chips and
+  // checkboxes as a drop-down panel; a chip, a tap outside or Escape closes it. On a wider
+  // screen the filters start showing and only the button hides them ("shut"); that choice is
+  // remembered in the browser.
   var ctl=document.getElementById('controls'),btn=document.getElementById('sections-btn');
-  function setOpen(o){ctl.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');}
-  btn.addEventListener('click',function(){setOpen(!ctl.classList.contains('open'));});
-  document.querySelector('.chips').addEventListener('click',function(e){if(e.target.closest('a'))setOpen(false);});
-  document.addEventListener('click',function(e){if(!ctl.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')setOpen(false);});
+  var pm=window.matchMedia('(max-width:640px)');
+  function paintBtn(){
+    var showing=pm.matches?ctl.classList.contains('open'):!ctl.classList.contains('shut');
+    btn.setAttribute('aria-expanded',showing?'true':'false');
+  }
+  function setOpen(o){ctl.classList.toggle('open',o);paintBtn();}
+  try{if(localStorage.getItem('rtp-legendado-sections')==='shut')ctl.classList.add('shut');}catch(e){}
+  btn.addEventListener('click',function(){
+    if(pm.matches){setOpen(!ctl.classList.contains('open'));return;}
+    var shut=ctl.classList.toggle('shut');
+    try{localStorage.setItem('rtp-legendado-sections',shut?'shut':'open');}catch(e){}
+    paintBtn();
+  });
+  document.querySelector('.chips').addEventListener('click',function(e){if(pm.matches&&e.target.closest('a'))setOpen(false);});
+  document.addEventListener('click',function(e){if(pm.matches&&!ctl.contains(e.target))setOpen(false);});
+  document.addEventListener('keydown',function(e){if(pm.matches&&e.key==='Escape')setOpen(false);});
+  if(pm.addEventListener)pm.addEventListener('change',paintBtn);
+  paintBtn();
 })();
 </script>
