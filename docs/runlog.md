@@ -396,3 +396,15 @@ Format:
 - **Stage 1 closed by Jim.** He read docs/evidence/stage-1.md and said to record the stage as closed. All four exit points are proven; the one gap the report names is that no real Monday rebuild has yet passed through the new test step (first one: Monday 21 December).
 - **Issues:** none touched. Reviews #74 and #82 are still open, for a separate chat.
 - **Next:** Stage 2 (a sturdier Monday run: #75, #76, #77), in a fresh /lead chat. Its first step is to show Jim the list of slices.
+
+## 2026-12-19 (lead: Stage 2 planned, slice 2-01)
+- **Stage 2 plan shown to Jim** (four slices): 2-01 remove the classify mode from GitHub (#77); 2-02 the "should a run start?" rules, with a lock that cannot go stale (#75); 2-03 the "turn off the VPN" notification on RTP's bot check (#76); 2-04 the hourly tick in the launchd schedule file and loading the new job on the Mac with Jim (#75). The lead recommends loading the new job on the Mac only after the Monday 21 December rebuild has published, since that run is also the first through the test step.
+- **Slice 2-01, the classify mode is removed from GitHub** (docs/briefs/2-01-remove-classify-mode.md), merged as 69ed9d2:
+  - `.github/workflows/site.yml` has no `classify` job, a hand-run takes no inputs and always means "re-render and publish", the workflow uses no stored secret, and its permission on the repository's contents is lowered from write to read. `step05d_classify.py` stays and still runs in the Mac's Monday rebuild.
+  - 17 new tests that read the workflow file, and one existing test updated for the four jobs (the suite is now 191). The test-writer showed 11 failing first; the builder changed only site.yml; the reviewer's verdict was PASS in the first round with no findings.
+  - Checked by the lead: a hand-run of the workflow on the slice branch (run 50455410257). `render` succeeded with the lower permission (`191 passed` on GitHub), there was no classify job, and the publish was refused because GitHub publishes from `main` only. The live site still says "captions checked 14 Dec 2026". The alert issue the run opened (#89) is closed and the branch deleted.
+  - Not yet proven: a publish from `main` with the edited workflow. The Monday 21 December rebuild is the first.
+- **New request (Jim):** show the hide-sections button on every screen size, not just phones (he needed it on a TV). Logged as #88 (feature, next). It is a page feature, which SPEC.md leaves out, so when it is built is Jim's call (advisor chat).
+- **Questions for Jim (open, neither blocks):** may the lead delete the unused `ANTHROPIC_API_KEY` secret on GitHub; and how often a failing hourly retry should report itself (the lead assumes: first failure of the week only).
+- **Issues:** closed #77. Opened #88 and #90 (chore, later: pipeline/README.md's "Scheduled rebuilds" section is out of date). Reviews #74 and #82 are still open, for a separate chat.
+- **Next:** slice 2-02, the "should a run start?" rules (#75).

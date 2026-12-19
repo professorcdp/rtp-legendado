@@ -18,6 +18,25 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 **Meanwhile:** what the lead is doing until Jim answers (the safe assumption it's working on, or "this blocks [slice]").
 -->
 
+### May the lead delete the unused API key stored on GitHub?
+**Asked:** 2026-12-19, after slice 2-01
+**Why it matters:** GitHub holds a copy of the Anthropic API key (the secret `ANTHROPIC_API_KEY`). Only the classify mode used it, and that mode is now gone. A stored key nobody uses is a small risk for no benefit. The Mac's own copy in the Keychain is separate and is not affected.
+**Options:**
+- A: delete it from GitHub. If it were ever needed again, Jim would have to paste the key in again.
+- B: leave it.
+**Recommended:** A, because decision 0012 already says it can go once the mode is removed.
+**Meanwhile:** it stays. Nothing is blocked.
+
+### Hourly retries: how often should a failing rebuild report itself?
+**Asked:** 2026-12-19, while planning Stage 2 (slices 2-02 and 2-03)
+**Why it matters:** today each failed run comments on the "Weekly rebuild FAILED" issue. Once the Mac retries every hour (#75), a problem lasting two days would mean about 48 comments, and 48 attempts on RTP.
+**Options:**
+- A: the first failure of the week opens the issue as now; later failed retries that week are written to the log only. The Wednesday check on GitHub still alerts if no rebuild has arrived.
+- B: every failed retry comments on the issue.
+- C: as A, and also stop retrying after a set number of failures in a week (for example 12).
+**Recommended:** A, because one alert is enough to act on and the log keeps the detail.
+**Meanwhile:** the briefs for 2-02 and 2-03 are written assuming A. Tell the lead before slice 2-02 starts if you want B or C.
+
 ## Answered
 
 <!-- ### [Short question]

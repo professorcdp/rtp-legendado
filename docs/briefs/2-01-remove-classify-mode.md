@@ -1,7 +1,7 @@
 # Brief 2-01: the classify mode is removed from GitHub
 
 **Stage:** 2, a sturdier Monday run (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/2-01-remove-classify-mode
 
 ## Goal
@@ -127,5 +127,6 @@ Filled in by the lead as each step finishes, and committed each time, not at the
     - After: the live site still said "captions checked 14 Dec 2026". GitHub's deployment list gained one record for the refused attempt (8682893535, state `failure`); the last successful one is still 8540661849.
     - Clean-up: #89 closed with a comment saying it was this check.
   - Not proven by this check: a hand-run on `main` that goes all the way to publishing. `deploy` and its permissions were not changed by this slice. The first real proof is the Monday 21 December rebuild.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #90 (chore, later: pipeline/README.md's "Scheduled rebuilds" section is out of date), found by the lead, not the reviewer. #89 was opened by the workflow during the lead's check and closed as part of it. #77 closed by this slice.
+- **Still to do (needs Jim's OK, asked in DECISIONS-FOR-JIM.md):** delete the `ANTHROPIC_API_KEY` secret stored on GitHub. After the merge, `gh workflow view site.yml` is to be checked once main is pushed (see the runlog).
+- **Merged as:** 69ed9d2 on 2026-12-19. The suite was run once more before and after the merge: `191 passed`. The slice branch was deleted here and on GitHub.
