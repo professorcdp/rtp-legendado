@@ -111,7 +111,10 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 7787030
 - **Before the test-writer started (lead, 2026-12-19):** the suite on main gave `174 passed`; `gh auth status` showed jamminalley (matches the business stamp).
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** 28e804e. The test-writer wrote 17 tests in the new file and changed the one job-list test in test_workflow_gate.py (name and expected set only); `git status` showed only those two files. Run by the lead (whole suite): `11 failed, 180 passed`.
+  - The 11 failures: the `classify` job still exists (2 tests, one in each file); `workflow_dispatch` still has inputs; `render`'s `if` still reads `inputs.mode`; `contents` is still `write`; the file text still holds `classify`, `ANTHROPIC_API_KEY`, `recheck_unsure`, `inputs.` and `secrets.` (5 tests); a step still commits and pushes.
+  - 7 new tests pass already (unchanged behaviour, point 8): a hand-run is possible; the push and schedule triggers; the push half of `render`'s `if`; `render` names `workflow_dispatch`; no job sets its own permissions; step05d_classify.py exists.
+  - No test for point 10 or the diff part of point 7 (reviewer), or point 9 (lead check).
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
