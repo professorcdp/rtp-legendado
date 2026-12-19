@@ -3,7 +3,7 @@
 **Status:** final. Approved by Jim on 2026-12-12. Stage 1 may be built. Jim's decisions for Stages 2 and 3 are recorded at the end.
 
 ## What this covers
-The site is live and working. This spec covers making it safer to change and making the Monday rebuild sturdier. It adds no new features to the page that visitors see, apart from two small fixes in Stage 3.
+The site is live and working. This spec covers making it safer to change and making the Monday rebuild sturdier. It adds no new features to the page that visitors see, apart from two small fixes in Stage 3 and one feature Jim added on 2026-12-19 (the hide-sections button on every screen size, #88).
 
 ## Rules for every stage
 - **Tests never contact RTP or the translation service.** They run on saved sample data only (the September snapshot in `pipeline/snapshot/` and small made-up files).
@@ -47,6 +47,7 @@ The site is live and working. This spec covers making it safer to change and mak
 - Rendering stops with a clear error when its input file is missing, instead of using the old 6,268 figure. The "about 1 in 12" sentence is reworded so it needs no number (#11).
 - The empty-section message says the Portugal-only filter is hiding everything, when that is the cause (#41).
 - A section tap no longer adds a Back-button step: Back leaves the page (#40, decision 0013).
+- The "Sections" button, which hides and shows the section filters, is on every screen size, not just phones (#88). On wider screens the filters start out showing, the button hides them, and the page remembers the choice. Added by Jim on 2026-12-19 and built ahead of the rest of this stage, between Stage 2's slices, because the filters covered about half the screen on a TV.
 - README lists the current spreadsheet columns and what changed since September (#30). This is a document, so the lead writes it.
 
 **Exit, shown to be true:**
@@ -55,11 +56,12 @@ The site is live and working. This spec covers making it safer to change and mak
 3. A test shows the correct empty-section message is in the page, and the lead checks it in a real browser.
 4. After tapping several sections, one press of Back leaves the page, checked by the lead in a real browser.
 5. The live site still loads and old links still forward, checked by the lead after publishing.
+6. A test shows the page no longer hides the "Sections" button on wider screens, and the lead checks in a real browser, at desktop and TV sizes, that the button hides and shows the filters and that the phone layout works as before.
 
 ## Not in this spec
 - Reviewing the weekly rebuild (#74 and its successors). That is a checking job, not a build.
 - Any change to how captions are detected or how sections are assigned.
-- Any new feature on the page.
+- Any new feature on the page, other than the hide-sections button (#88).
 
 ## Decisions made by Jim
 All three were answered on 2026-12-12 (see DECISIONS-FOR-JIM.md).
