@@ -18,6 +18,10 @@
 # on) a "Weekly rebuild FAILED" issue assigned to jamminalley, like the old workflow;
 # if GitHub can't be reached it shows a notification on the Mac instead.
 #
+# The rules for starting (is a rebuild due? is another run going?) are in weekly_gate.py.
+# The lock records the process id of the run that holds it; a lock whose process is
+# gone is taken over, so a killed run never blocks the next one.
+#
 # Each run starts like a fresh GitHub checkout (issue #73): every uncommitted file is
 # cleared except the HTTP cache, whose entries expire after 24 hours as before.
 # Otherwise steps 1-4 resume from last week's working files and check almost nothing.
@@ -44,13 +48,43 @@ mkdir -p "$HOME_DIR" "$(dirname "$LOG")"
 exec >>"$LOG" 2>&1
 say() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*"; }
 
-# Only one run at a time
-LOCK="$HOME_DIR/lock"
-if ! mkdir "$LOCK" 2>/dev/null; then
-  say "another rebuild is running (or a stale $LOCK); stopping"
-  exit 0
+notify() { osascript -e "display notification \"$1\" with title \"RTP Legendado\"" || true; }
+
+# The rules for starting live in weekly_gate.py. Take a private copy first, so the
+# later "git reset --hard" cannot change it mid-run: next to this script (run by
+# hand from a checkout), else in our own copy of the repository (run by launchd).
+GATE_SRC="$(cd "$(dirname "$0")" 2>/dev/null && pwd)/weekly_gate.py"
+[ -f "$GATE_SRC" ] || GATE_SRC="$CLONE/pipeline/tools/weekly_gate.py"
+GATE=$(mktemp "${TMPDIR:-/tmp}/rtp-legendado-gate.XXXXXX") || GATE=""
+if [ -z "$GATE" ] || [ ! -f "$GATE_SRC" ] || ! cp "$GATE_SRC" "$GATE"; then
+  say "cannot find or copy weekly_gate.py (looked for $GATE_SRC); not starting"
+  notify "RTP list rebuild failed, see log"
+  [ -n "$GATE" ] && rm -f "$GATE"
+  exit 1
 fi
-trap 'rmdir "$LOCK" 2>/dev/null' EXIT
+
+# Only one run at a time. The lock records this run's process id; a lock whose
+# process is gone is taken over.
+LOCK="$HOME_DIR/lock"
+lock_answer=$("$BASE_PYTHON" "$GATE" lock --dir "$LOCK" --pid $$)
+lock_rc=$?
+case "$lock_rc" in
+  0)
+    [ "$lock_answer" = "took-over-stale" ] && say "removed a stale lock left by an earlier run"
+    trap '"$BASE_PYTHON" "$GATE" release --dir "$LOCK" --pid $$; rm -f "$GATE"' EXIT
+    ;;
+  3)
+    say "another rebuild is running; stopping"
+    rm -f "$GATE"
+    exit 0
+    ;;
+  *)
+    say "the lock check failed (exit $lock_rc); not starting"
+    notify "RTP list rebuild failed, see log"
+    rm -f "$GATE"
+    exit 1
+    ;;
+esac
 
 # Keep the Mac awake until this script exits: display, idle, disk and (on power) system sleep
 caffeinate -dims -w $$ &
@@ -67,8 +101,6 @@ wait_net() {
   done
   return 1
 }
-notify() { osascript -e "display notification \"$1\" with title \"RTP Legendado\"" || true; }
-
 fail() {
   say "FAILED: $*"
   local week_ago open body
@@ -126,15 +158,14 @@ git fetch --quiet origin main && git reset --quiet --hard origin/main || fail "c
 
 # 3. Is a rebuild due? (launchd calls with --if-due at login, on wake and on Mondays)
 if [ "${1:-}" = "--if-due" ]; then
-  dow=$(date +%u); hour=$(date +%H)
-  back=$((dow - 1)); [ "$dow" = 1 ] && [ "$hour" -lt 9 ] && back=7
-  last_monday=$(date -v-"${back}"d +%Y-%m-%d)
   last=$(git log -1 --format=%s --grep='^Weekly rebuild of the list (' origin/main | sed -E 's/.*\(([0-9-]+)\).*/\1/')
-  if [[ -n "$last" && ! "$last" < "$last_monday" ]]; then
-    say "not due: last rebuild $last, last Monday $last_monday"
-    exit 0
-  fi
-  say "due: last rebuild ${last:-never}, last Monday $last_monday"
+  due_line=$("$BASE_PYTHON" "$GATE" due --last "$last")
+  due_rc=$?
+  case "$due_rc" in
+    0) say "$due_line" ;;
+    4) say "$due_line"; exit 0 ;;
+    *) fail "could not work out whether a rebuild is due" ;;
+  esac
 fi
 
 # 4. Start like a fresh checkout: clear every uncommitted file (subtitles, rights,
