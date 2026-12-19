@@ -117,6 +117,15 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - No test for point 10 or the diff part of point 7 (reviewer), or point 9 (lead check).
 - **Code commit:** f5eadcb. The builder changed only .github/workflows/site.yml: the `classify` job and its comment deleted; `workflow_dispatch:` now a bare key with no inputs; `render`'s `if` ends `|| github.event_name == 'workflow_dispatch'`; `contents: read      # check out the code`; the header comment's classify lines deleted and the hand-run line reworded. `git diff 28e804e -- pipeline/tests` is empty. Run by the lead (whole suite): `191 passed in 1.04s`; `git status` afterwards showed no file changed by the run.
 - **Reviewer verdict:** PASS, first round, nothing blocking and no other findings. All 10 judging points met; its own run gave `191 passed`. It confirmed no remaining `needs:` points at the deleted job, and that the tests read the real workflow file and were not changed since the tests commit.
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer:**
+  - After the code, the suite passed and `git status` showed no tracked file changed by the run.
+  - **The hand-run on GitHub from the slice branch (2026-12-19).** Before: the live site said "captions checked 14 Dec 2026", the newest Pages deployment was 8540661849 (commit 1d5e239, 14 December), and the `github-pages` environment allowed deployments from `main` only. The lead pushed the slice branch and ran the workflow on it by hand with no inputs: run 50455410257.
+    - Job `render`: success with `contents: read`. Checkout, install, "Run the tests" (`191 passed in 0.69s` on GitHub's machine), "Render the committed list" and the Pages upload all succeeded. The three push-only steps were skipped, as they should be for a hand-run.
+    - There was no `classify` job in the run. `stale-check` was skipped (not a scheduled run).
+    - Job `deploy`: refused. GitHub's message: `Branch "slice/2-01-remove-classify-mode" is not allowed to deploy to github-pages due to environment protection rules.` So nothing was published.
+    - Job `notify-failure`: opened issue #89 "Weekly rebuild FAILED (2026-12-19)", as expected.
+    - After: the live site still said "captions checked 14 Dec 2026". GitHub's deployment list gained one record for the refused attempt (8682893535, state `failure`); the last successful one is still 8540661849.
+    - Clean-up: #89 closed with a comment saying it was this check.
+  - Not proven by this check: a hand-run on `main` that goes all the way to publishing. `deploy` and its permissions were not changed by this slice. The first real proof is the Monday 21 December rebuild.
 - **Issues opened:**
 - **Merged as:**
