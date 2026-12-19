@@ -136,7 +136,8 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 10 new tests pass already (unchanged behaviour, points 3, 5 and 7): the phone block's rules and its lack of `shut`, the button and panel markup, the two existing storage keys, no unfilled slot.
   - The "no unfilled slot" test looks for `{{` followed by a capital letter, because a comment in the template itself says "fills the {{...}} slots".
   - The tests read the page's text only; the script's behaviour is the lead's browser check. No test for point 9 (reviewer).
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 35b32aa. The builder changed only the two template files. Styles: the button's look moved out of the phone block so it shows at every size; a new `@media (min-width:641px)` block hides the panel when the bar has `shut`, turns the arrow, and shortens the jump margin to 90px. Script: the choice is saved under `rtp-legendado-sections`; on a wide screen the button toggles `shut`, on a phone it toggles `open` as before; chip clicks, outside clicks and Escape act only on a phone; one function sets `aria-expanded`. `git diff 22845df -- pipeline/tests` is empty. Run by the lead (whole suite): `249 passed`; `git status` afterwards showed no file changed by the run.
+  - The builder's notes for the browser check: the jump-margin rule relies on `<main>` following the bar as a sibling; if the window goes from phone to wide with the drop-down open, the `open` class stays but has no visible effect.
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
