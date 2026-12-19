@@ -131,7 +131,11 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** dd91a0f (main, with SPEC.md already updated for #88 by the lead, approved by Jim on 2026-12-19). The suite gave `231 passed`.
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** 22845df. The test-writer wrote 18 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `8 failed, 241 passed` (the 241 are the 231 earlier tests plus 10 new).
+  - The 8 failures: the page still has `.sections-btn{display:none}`; no `.sections-btn{display:flex` rule before the phone block; no `@media (min-width:641px){` block; no `getItem`/`setItem` for `rtp-legendado-sections`, no `'shut'`, no `matchMedia('(max-width:640px)')` (4 tests); the old "Desktop never shows the button" comment is still there.
+  - 10 new tests pass already (unchanged behaviour, points 3, 5 and 7): the phone block's rules and its lack of `shut`, the button and panel markup, the two existing storage keys, no unfilled slot.
+  - The "no unfilled slot" test looks for `{{` followed by a capital letter, because a comment in the template itself says "fills the {{...}} slots".
+  - The tests read the page's text only; the script's behaviour is the lead's browser check. No test for point 9 (reviewer).
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
