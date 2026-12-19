@@ -158,6 +158,14 @@ Filled in by the lead as each step finishes, and committed each time, not at the
 - **Reviewer verdict:** PASS, first round, nothing blocking. All 12 judging points met; its own run gave `231 passed`; `git status` was clean after the review. It read every exit-code case in the script and confirmed a run refused the lock never removes it, and that a missing gate or an unexpected exit code never lets a rebuild start. Two other findings:
   1. Two runs that find the same stale lock in the same instant can both take it over (`rmtree` then `_take` in weekly_gate.py: the second run's `rmtree` can delete the first run's new lock). It needs a stale lock and two starts at the same moment, for example a run by hand during a launchd tick, so the real risk is low. Suggested: bug, later.
   2. DECISIONS-FOR-JIM.md changed on this branch (in the start commit, by the lead: the API-key question moved to "Answered"). It is lead bookkeeping, not helper work, and the reviewer did not count it as a block. From now on the lead makes such changes on main, not on a slice branch.
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Checked by the lead, not the reviewer (2026-12-19, about 01:05 local time):**
+  - After the code, the suite passed and `git status` showed no tracked file changed by the run.
+  - **Python 3.9:** `/usr/bin/python3 pipeline/tools/weekly_gate.py due --last 2026-12-14` printed `not due: last rebuild 2026-12-14, last Monday 2026-12-14` and exited 4. The 3.13 Python the script prefers gave the same.
+  - **The real script, by hand, three times** (`pipeline/tools/weekly_local.sh --if-due` from the slice branch). Before: no rebuild process running, no lock folder, and GitHub's newest rebuild commit was "Weekly rebuild of the list (2026-12-14)". Lines from `~/Library/Logs/rtp-legendado.log`:
+    1. No lock: `=== weekly rebuild starting (--if-due)` then `not due: last rebuild 2026-12-14, last Monday 2026-12-14`. Exit 0; no lock folder left behind.
+    2. A planted stale lock (`pid` file holding 99999999): `removed a stale lock left by an earlier run`, then `=== weekly rebuild starting (--if-due)`, then the same `not due` line. Exit 0; no lock folder left behind.
+    3. A planted held lock (a fresh, empty lock folder): `another rebuild is running; stopping`. Exit 0; the planted folder was still there, untouched. The lead then removed it.
+  - Afterwards: the rebuild folder held only `repo` and `venv`; no temporary gate copy was left in `$TMPDIR`; no rebuild had started; the script's own copy of the repository was at main (7753cdc), which still holds the old script, so the Monday 21 December run uses the script it has always used.
+  - **Still to check, after the Monday 21 December run:** the launchd path (the script copied to `$TMPDIR`, the gate found in the script's own copy of the repository). It goes in the brief for slice 2-04.
 - **Issues opened:**
 - **Merged as:**
