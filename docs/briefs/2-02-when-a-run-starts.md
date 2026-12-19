@@ -144,7 +144,12 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 7753cdc
 - **Before the test-writer started (lead, 2026-12-19):** the suite on main gave `191 passed`. With Jim's yes, the lead deleted the unused `ANTHROPIC_API_KEY` secret from GitHub (left over from slice 2-01); `gh secret list` is now empty. The Mac's rebuild folder holds no lock, and the log's last line is the 14 December push.
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** d2c29be. The test-writer wrote 40 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `10 failed, 192 passed, 29 errors` (the 192 are the 191 earlier tests plus 1 new).
+  - 29 errors: every test of the gate's functions (points 1 to 7) stops at its fixture, because `pipeline/tools/weekly_gate.py` does not exist yet.
+  - 10 failures: the 7 command-line tests (the gate file is missing; the missing-argument test asserts the file exists first, so a "no such file" exit code cannot pass by accident); the Python 3.9 and standard-library test (file missing); and the two script-text tests (the script does not call the gate yet and still has `mkdir "$LOCK"`).
+  - 1 new test passes already: `bash -n` finds no syntax error in the script as it is. It guards against the builder breaking it.
+  - No test for point 11 (lead check) or point 12 (reviewer).
+  - The test-writer's notes: the pid-less lock tests set the folder's time with `os.utime` and pass `now` as a local time, so the gate must compare in local time; the default `is_running` tests call `ps` and work on macOS and Linux.
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
