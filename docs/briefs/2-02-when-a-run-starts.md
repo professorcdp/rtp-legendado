@@ -90,6 +90,8 @@ Standard library only, and it must run on **Python 3.9** (no `match`, no `X | No
    The `date -v` arithmetic and the `dow`, `hour`, `back`, `last_monday` shell variables are deleted.
 4. The comment block at the top of the script gains two or three lines about the lock (it records the process id; a lock whose process is gone is taken over).
 
+Change 1 calls `notify` before the place where `notify` is defined today (just above `fail`). So the one-line `notify` definition may move up to just before the gate block, with its body unchanged. (Added by the lead on 2026-12-19, after the code step, when the builder reported doing this. It follows from change 1.)
+
 Everything else in the script stays exactly as it is, including the order: lock first, then the network wait, the `gh` check, updating `CLONE`, then the due check.
 
 ## Files it may touch
@@ -150,7 +152,9 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 1 new test passes already: `bash -n` finds no syntax error in the script as it is. It guards against the builder breaking it.
   - No test for point 11 (lead check) or point 12 (reviewer).
   - The test-writer's notes: the pid-less lock tests set the folder's time with `os.utime` and pass `now` as a local time, so the gate must compare in local time; the default `is_running` tests call `ps` and work on macOS and Linux.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 7391be4. The builder wrote pipeline/tools/weekly_gate.py (standard library only: `last_monday`, `is_due`, `acquire_lock`, `release_lock`, a default `is_running` that asks `ps`, and the `lock`, `due`, `release` command line) and changed pipeline/tools/weekly_local.sh (a private copy of the gate is taken before the lock; the lock and the due check go through the gate with the exit codes handled as the brief says; the trap releases through the gate; the `date -v` arithmetic is gone; three comment lines added). `git diff d2c29be -- pipeline/tests` is empty. Run by the lead (whole suite): `231 passed in 1.02s`; `git status` afterwards showed no file changed by the run.
+  - One thing beyond the four listed changes, reported by the builder: the one-line `notify` definition moved up above the gate block, body unchanged, because the gate-not-found path calls it before the lock. The lead added a sentence to "What changes" saying this is allowed.
+  - The builder reported it never ran weekly_local.sh and never touched `~/Library`. The Mac's rebuild folder still holds only `repo` and `venv` (no lock), as before.
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
