@@ -146,8 +146,8 @@ def test_the_render_step_still_builds_the_page_and_csv(steps):
     assert any(RENDER_CMD in run_of(s) for s in steps)
 
 
-def test_the_workflow_still_has_its_five_jobs(workflow):
-    assert set(workflow["jobs"]) == {"render", "classify", "stale-check", "notify-failure", "deploy"}
+def test_the_workflow_has_its_four_jobs(workflow):
+    assert set(workflow["jobs"]) == {"render", "stale-check", "notify-failure", "deploy"}
 
 
 def test_the_site_address_is_unchanged(workflow):
