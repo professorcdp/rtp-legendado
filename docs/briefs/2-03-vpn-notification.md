@@ -160,7 +160,13 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 2c73cce (the suite on main gave `249 passed`)
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** c4aa022. The test-writer wrote 33 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `33 failed, 249 passed`.
+  - 25 fail with `AttributeError`: the gate has no `BOT_CHECK_MARKER`, `VPN_MESSAGE`, `failure_kind`, `notification_for`, `should_report` or `mark_reported` yet.
+  - 7 command-line tests fail because the gate only knows `lock`, `due` and `release` (it prints its usage and exits 2). The missing-file and missing-argument tests make a valid call first, so today's exit 2 cannot pass them by accident.
+  - 1 standard-library test fails because it first requires `failure_kind` to exist.
+  - 2 script-text tests fail: the script has no `"$GATE" failure`, `report-check` or `report-done` call, and no `pipeline.out` or `failure-reported`.
+  - No new test passes already. No test for point 11's "whole suite passes" (lead check) or point 12 (reviewer).
+  - The test-writer's note: its standard-library check needs Python 3.10 or newer to do the full check (the project's environment and GitHub both are).
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
