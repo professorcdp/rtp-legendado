@@ -161,13 +161,15 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 2c73cce (the suite on main gave `249 passed`)
 - **Tests commit:** c4aa022. The test-writer wrote 33 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `33 failed, 249 passed`.
-  - 25 fail with `AttributeError`: the gate has no `BOT_CHECK_MARKER`, `VPN_MESSAGE`, `failure_kind`, `notification_for`, `should_report` or `mark_reported` yet.
+  - Most fail with `AttributeError`: the gate has no `BOT_CHECK_MARKER`, `VPN_MESSAGE`, `failure_kind`, `notification_for`, `should_report` or `mark_reported` yet.
   - 7 command-line tests fail because the gate only knows `lock`, `due` and `release` (it prints its usage and exits 2). The missing-file and missing-argument tests make a valid call first, so today's exit 2 cannot pass them by accident.
   - 1 standard-library test fails because it first requires `failure_kind` to exist.
   - 2 script-text tests fail: the script has no `"$GATE" failure`, `report-check` or `report-done` call, and no `pipeline.out` or `failure-reported`.
   - No new test passes already. No test for point 11's "whole suite passes" (lead check) or point 12 (reviewer).
   - The test-writer's note: its standard-library check needs Python 3.10 or newer to do the full check (the project's environment and GitHub both are).
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 048e14a. The builder added to pipeline/tools/weekly_gate.py (the two constants, `failure_kind`, `notification_for`, `should_report`, `mark_reported`, and the `failure`, `report-check` and `report-done` commands) and changed pipeline/tools/weekly_local.sh (step 7 keeps a copy of the pipeline's output with `tee` and reads the pipeline's own exit code from `PIPESTATUS`; a bot check shows the VPN notification before `fail`; `fail` asks `report-check` first and stops at exit 6; `report-done` runs only after `gh` succeeded; three comment lines; one new variable, `REPORT_STATE`). `git diff c4aa022 -- pipeline/tests` is empty. Run by the lead (whole suite): `282 passed in 1.50s`; `git status` afterwards showed no file changed by the run.
+  - The builder reported it never ran weekly_local.sh or `osascript` and never touched `~/Library`. The Mac's rebuild folder still holds only `repo` and `venv`.
+  - The builder's notes: `mark_reported` writes the date with a trailing newline; a missing output file exits 1; a state file that cannot be read exits 1, which the script treats as "report".
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
