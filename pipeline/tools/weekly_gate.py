@@ -8,7 +8,11 @@ Used by weekly_local.sh. Standard library only, and it must run on Python 3.9
   weekly_gate.py due --last TEXT              exit 0 due, 4 not due
   weekly_gate.py release --dir DIR --pid PID  exit 0
 
-Any bad argument or unexpected error exits 2 or 1, never 0, 3 or 4.
+  weekly_gate.py failure --output FILE        exit 5 + VPN message on a bot check, else 0 "other"
+  weekly_gate.py report-check --state FILE    exit 0 "report", 6 "log-only" (already reported this week)
+  weekly_gate.py report-done --state FILE     exit 0
+
+Any bad argument or unexpected error exits 2 or 1, never 0, 3, 4, 5 or 6.
 """
 import argparse
 import shutil
@@ -37,6 +41,38 @@ def is_due(last_rebuild, now):
     except ValueError:
         return True
     return last < last_monday(now)
+
+
+BOT_CHECK_MARKER = "RTP returned an empty catalog or a bot-check page"  # same as BLOCKED in step01_catalogue.py
+VPN_MESSAGE = "RTP showed its bot check. Turn off the VPN; the rebuild will try again."
+OTHER_MESSAGE = "RTP list rebuild failed, see log"
+
+
+def failure_kind(text):
+    """"bot-check" when the pipeline output holds RTP's bot-check message, else "other"."""
+    if text and BOT_CHECK_MARKER in text:
+        return "bot-check"
+    return "other"
+
+
+def notification_for(kind):
+    return VPN_MESSAGE if kind == "bot-check" else OTHER_MESSAGE
+
+
+def should_report(state_text, now):
+    """False only when state_text is a valid date on or after last_monday(now)."""
+    if not state_text or not str(state_text).strip():
+        return True
+    try:
+        last = datetime.strptime(str(state_text).strip(), "%Y-%m-%d").date()
+    except ValueError:
+        return True
+    return last < last_monday(now)
+
+
+def mark_reported(state_file, now):
+    from pathlib import Path
+    Path(state_file).write_text(last_monday(now).isoformat() + "\n")
 
 
 def default_is_running(pid):
@@ -112,8 +148,35 @@ def main(argv=None):
         s.add_argument("--pid", required=True, type=int)
     d = sub.add_parser("due")
     d.add_argument("--last", required=True)
+    f = sub.add_parser("failure")
+    f.add_argument("--output", required=True)
+    for name in ("report-check", "report-done"):
+        s = sub.add_parser(name)
+        s.add_argument("--state", required=True)
     args = p.parse_args(argv)
 
+    if args.cmd == "failure":
+        with open(args.output, "rb") as fh:
+            text = fh.read().decode("utf-8", errors="replace")
+        if failure_kind(text) == "bot-check":
+            print(notification_for("bot-check"))
+            return 5
+        print("other")
+        return 0
+    if args.cmd == "report-check":
+        try:
+            with open(args.state, "rb") as fh:
+                state = fh.read().decode("utf-8", errors="replace")
+        except FileNotFoundError:
+            state = None
+        if should_report(state, datetime.now()):
+            print("report")
+            return 0
+        print("log-only")
+        return 6
+    if args.cmd == "report-done":
+        mark_reported(args.state, datetime.now())
+        return 0
     if args.cmd == "lock":
         result = acquire_lock(args.dir, args.pid)
         print(result)

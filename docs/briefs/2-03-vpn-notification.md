@@ -1,7 +1,7 @@
 # Brief 2-03: the "turn off the VPN" notification, and one failure report a week
 
 **Stage:** 2, a sturdier Monday run (SPEC.md)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-03-vpn-notification
 
 ## Goal
@@ -159,10 +159,24 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
-- **Tests commit:** (and the failing output, trimmed)
-- **Code commit:** (and the passing output, trimmed)
-- **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Started from commit:** 2c73cce (the suite on main gave `249 passed`)
+- **Tests commit:** c4aa022. The test-writer wrote 33 tests in the one new file; `git status` showed only that file. Run by the lead (whole suite): `33 failed, 249 passed`.
+  - Most fail with `AttributeError`: the gate has no `BOT_CHECK_MARKER`, `VPN_MESSAGE`, `failure_kind`, `notification_for`, `should_report` or `mark_reported` yet.
+  - 7 command-line tests fail because the gate only knows `lock`, `due` and `release` (it prints its usage and exits 2). The missing-file and missing-argument tests make a valid call first, so today's exit 2 cannot pass them by accident.
+  - 1 standard-library test fails because it first requires `failure_kind` to exist.
+  - 2 script-text tests fail: the script has no `"$GATE" failure`, `report-check` or `report-done` call, and no `pipeline.out` or `failure-reported`.
+  - No new test passes already. No test for point 11's "whole suite passes" (lead check) or point 12 (reviewer).
+  - The test-writer's note: its standard-library check needs Python 3.10 or newer to do the full check (the project's environment and GitHub both are).
+- **Code commit:** 048e14a. The builder added to pipeline/tools/weekly_gate.py (the two constants, `failure_kind`, `notification_for`, `should_report`, `mark_reported`, and the `failure`, `report-check` and `report-done` commands) and changed pipeline/tools/weekly_local.sh (step 7 keeps a copy of the pipeline's output with `tee` and reads the pipeline's own exit code from `PIPESTATUS`; a bot check shows the VPN notification before `fail`; `fail` asks `report-check` first and stops at exit 6; `report-done` runs only after `gh` succeeded; three comment lines; one new variable, `REPORT_STATE`). `git diff c4aa022 -- pipeline/tests` is empty. Run by the lead (whole suite): `282 passed in 1.50s`; `git status` afterwards showed no file changed by the run.
+  - The builder reported it never ran weekly_local.sh or `osascript` and never touched `~/Library`. The Mac's rebuild folder still holds only `repo` and `venv`.
+  - The builder's notes: `mark_reported` writes the date with a trailing newline; a missing output file exits 1; a state file that cannot be read exits 1, which the script treats as "report".
+- **Reviewer verdict:** PASS, first round, nothing blocking. All 12 judging points met; its own run gave `282 passed`; `git status` was clean after the review. It read the script's diff and confirmed: the pipeline's output still reaches the log and its own exit code (`PIPESTATUS[0]`) decides failure; a gate error never stops a failure from being reported; the week is marked only after `gh` succeeded; `fail` still ends with `exit 1`. One other finding:
+  1. A date in the state file that is ahead of today (the Mac's clock was wrong when it was written, or the file was edited by hand) would send every failure to the log only until that date. Only `mark_reported` writes the file, so it is unlikely. Suggested: chore, later.
+- **Checked by the lead, not the reviewer (2026-12-20):**
+  - After the code, the suite passed (`282 passed`) and `git status` showed no tracked file changed by the run.
+  - **Python 3.9:** `/usr/bin/python3` (3.9.6) ran the new gate commands on files in a scratch folder. `failure` on a made-up bot-check output printed `RTP showed its bot check. Turn off the VPN; the rebuild will try again.` with exit code 5. `report-check`, `report-done`, `report-check` printed `report`, nothing, `log-only` with exit codes 0, 0, 6; the state file held `2026-12-14` (this week's Monday).
+  - **The notification:** the VPN message shown once with the script's own `osascript` line; `osascript` exited 0. Not confirmed: that Jim saw the banner.
+  - `bash -n` on the script: no error. The Mac's rebuild folder still holds only `repo` and `venv` (no lock, no state file).
+  - **Not done, on purpose:** `weekly_local.sh` was not run by hand, so the Monday 21 December rebuild uses the script it has always used. **Still to check, in slice 2-04:** the new failure path in a real run (a bot check showing the VPN notification from the script, one GitHub report and then `already reported this week`).
 - **Issues opened:**
 - **Merged as:**
