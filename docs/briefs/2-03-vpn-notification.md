@@ -1,7 +1,7 @@
 # Brief 2-03: the "turn off the VPN" notification, and one failure report a week
 
 **Stage:** 2, a sturdier Monday run (SPEC.md)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-03-vpn-notification
 
 ## Goal
@@ -159,7 +159,7 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
+- **Started from commit:** 2c73cce (the suite on main gave `249 passed`)
 - **Tests commit:** (and the failing output, trimmed)
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
