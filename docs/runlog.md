@@ -438,3 +438,14 @@ Format:
 - **Checked by the lead after publishing:** the live page holds the new script (`rtp-legendado-sections`) and no longer hides the button on wide screens; professorcdp.github.io/rtp-legendado/ still forwards (301) to the site; the jamminalley.github.io forwarding page still loads and points to the site; the spreadsheet link still downloads.
 - **Still to come:** the Monday 21 December rebuild is the first real weekly run through the test step. For Jim: try the button on the TV.
 - **Next:** slice 2-03, the "turn off the VPN" notification (#76), best in a fresh /lead chat.
+
+## 2026-12-20 (lead: slice 2-03)
+- **Decision (Jim):** a failing rebuild reports itself on GitHub once a week; later failed retries that week go to the log only (option A). Recorded as docs/decisions/0014-one-failure-report-a-week.md. DECISIONS-FOR-JIM.md has no open question.
+- **Slice 2-03, the "turn off the VPN" notification** (docs/briefs/2-03-vpn-notification.md), merged as 2edd1ed:
+  - When RTP's bot check stops the rebuild, `weekly_local.sh` now shows a Mac notification: "RTP showed its bot check. Turn off the VPN; the rebuild will try again." It shows on every such run. The script keeps a copy of the pipeline's output and asks `weekly_gate.py` whether it holds step 1's bot-check message.
+  - Only the first failure of a week (from Monday 09:00) is reported on GitHub. The week is remembered in `~/Library/Application Support/rtp-legendado/failure-reported`, written only after GitHub accepted the report, so a failure with no network is reported by a later retry. Later failures log "already reported this week; not reporting again" and do not contact GitHub.
+  - 33 new tests (the suite is now 282). The test-writer showed all 33 failing first; the builder changed only weekly_gate.py and weekly_local.sh; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead on the Mac: the three new gate commands under `/usr/bin/python3` (3.9.6) gave the VPN message with exit code 5, then exit codes 0, 0, 6 for report-check, report-done, report-check; the VPN message was shown once with the script's own `osascript` line (exit 0).
+  - **Not checked: the new failure path in a real run.** The lead did not run `weekly_local.sh` by hand, because that would update the script's own copy of the repository and the Monday 21 December rebuild must use the script it has always used. The new script (slices 2-02 and 2-03) first runs for real on 28 December. The check goes in the brief for slice 2-04.
+- **Issues:** closed #76. Opened #92 (chore, later), from the reviewer. #75 stays open until slice 2-04. Reviews #74 and #82 are still open, for a separate chat.
+- **Next:** after the Monday 21 December rebuild has published, slice 2-04: the hourly tick in the launchd schedule file, loading the new job on the Mac with Jim, and the real-run checks left over from 2-02 and 2-03 (#75). Then the Stage 2 exit report.

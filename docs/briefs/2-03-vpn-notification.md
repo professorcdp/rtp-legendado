@@ -1,7 +1,7 @@
 # Brief 2-03: the "turn off the VPN" notification, and one failure report a week
 
 **Stage:** 2, a sturdier Monday run (SPEC.md)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/2-03-vpn-notification
 
 ## Goal
@@ -178,5 +178,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - **The notification:** the VPN message shown once with the script's own `osascript` line; `osascript` exited 0. Not confirmed: that Jim saw the banner.
   - `bash -n` on the script: no error. The Mac's rebuild folder still holds only `repo` and `venv` (no lock, no state file).
   - **Not done, on purpose:** `weekly_local.sh` was not run by hand, so the Monday 21 December rebuild uses the script it has always used. **Still to check, in slice 2-04:** the new failure path in a real run (a bot check showing the VPN notification from the script, one GitHub report and then `already reported this week`).
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #92 (chore, later: a future date in the state file would silence GitHub failure reports), from the reviewer's finding. #76 closed.
+- **Merged as:** 2edd1ed on 2026-12-20. The suite was run once more before and after the merge: `282 passed`.
