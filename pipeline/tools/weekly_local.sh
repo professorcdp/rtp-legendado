@@ -17,6 +17,9 @@
 # Output goes to ~/Library/Logs/rtp-legendado.log. On failure it opens (or comments
 # on) a "Weekly rebuild FAILED" issue assigned to jamminalley, like the old workflow;
 # if GitHub can't be reached it shows a notification on the Mac instead.
+# If RTP's bot check stopped the run (usually the VPN), a "turn off the VPN" notification
+# shows on every such run. Only the first failure of a week is reported on GitHub; later
+# failed retries that week are written to the log only.
 #
 # The rules for starting (is a rebuild due? is another run going?) are in weekly_gate.py.
 # The lock records the process id of the run that holds it; a lock whose process is
@@ -41,6 +44,7 @@ HOME_DIR="$HOME/Library/Application Support/rtp-legendado"
 CLONE="$HOME_DIR/repo"
 VENV="$HOME_DIR/venv"
 LOG="$HOME/Library/Logs/rtp-legendado.log"
+REPORT_STATE="$HOME_DIR/failure-reported"      # the week (its Monday) a failure was last reported on GitHub
 BASE_PYTHON="/Library/Frameworks/Python.framework/Versions/3.13/bin/python3"
 [ -x "$BASE_PYTHON" ] || BASE_PYTHON="/usr/bin/python3"
 
@@ -103,6 +107,11 @@ wait_net() {
 }
 fail() {
   say "FAILED: $*"
+  "$BASE_PYTHON" "$GATE" report-check --state "$REPORT_STATE"
+  if [ $? -eq 6 ]; then
+    say "already reported this week; not reporting again"
+    exit 1
+  fi
   local week_ago open body
   week_ago=$(date -u -v-7d +%Y-%m-%d)
   body="The weekly rebuild on Jim's Mac failed: $*
@@ -129,10 +138,12 @@ Open the advisor chat for rtp-legendado in VS Code and say: 'Look at the failed 
   open=$(gh issue list --repo "$GH_REPO" --state open --search 'in:title "Weekly rebuild FAILED"' \
            --json number,createdAt --jq "[.[] | select(.createdAt >= \"$week_ago\")][0].number // empty")
   if [ -n "$open" ]; then
-    gh issue comment "$open" --repo "$GH_REPO" --body "$body" && say "commented on #$open"
+    gh issue comment "$open" --repo "$GH_REPO" --body "$body" && say "commented on #$open" \
+      && "$BASE_PYTHON" "$GATE" report-done --state "$REPORT_STATE"
   else
     gh issue create --repo "$GH_REPO" --title "Weekly rebuild FAILED ($(date -u +%Y-%m-%d))" \
-      --label bug --label "priority: now" --assignee "$GH_ACCOUNT" --body "$body" && say "opened a FAILED issue"
+      --label bug --label "priority: now" --assignee "$GH_ACCOUNT" --body "$body" && say "opened a FAILED issue" \
+      && "$BASE_PYTHON" "$GATE" report-done --state "$REPORT_STATE"
   fi
   exit 1
 }
@@ -194,7 +205,15 @@ cd pipeline
 TMP=$(mktemp -d)
 cp data/dataset.json "$TMP/previous.json"
 say "running the pipeline"
-"$VENV/bin/python" run_all.py || fail "the pipeline stopped (see the log above)"
+"$VENV/bin/python" run_all.py 2>&1 | tee "$TMP/pipeline.out"
+if [ "${PIPESTATUS[0]}" -ne 0 ]; then
+  vpn_text=$("$BASE_PYTHON" "$GATE" failure --output "$TMP/pipeline.out")
+  if [ $? -eq 5 ]; then
+    notify "$vpn_text"
+    fail "RTP showed its bot check; is the VPN on? (see the log above)"
+  fi
+  fail "the pipeline stopped (see the log above)"
+fi
 
 # 8. The same checks the workflow runs; a bad list is never pushed
 "$VENV/bin/python" report_changes.py "$TMP/previous.json" --out "$TMP/changes.md" \
