@@ -18,16 +18,6 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 **Meanwhile:** what the lead is doing until Jim answers (the safe assumption it's working on, or "this blocks [slice]").
 -->
 
-### Hourly retries: how often should a failing rebuild report itself?
-**Asked:** 2026-12-19, while planning Stage 2 (slices 2-02 and 2-03)
-**Why it matters:** today each failed run comments on the "Weekly rebuild FAILED" issue. Once the Mac retries every hour (#75), a problem lasting two days would mean about 48 comments, and 48 attempts on RTP.
-**Options:**
-- A: the first failure of the week opens the issue as now; later failed retries that week are written to the log only. The Wednesday check on GitHub still alerts if no rebuild has arrived.
-- B: every failed retry comments on the issue.
-- C: as A, and also stop retrying after a set number of failures in a week (for example 12).
-**Recommended:** A, because one alert is enough to act on and the log keeps the detail.
-**Meanwhile:** the briefs for 2-02 and 2-03 are written assuming A. Tell the lead before slice 2-02 starts if you want B or C.
-
 ## Answered
 
 <!-- ### [Short question]
@@ -47,3 +37,6 @@ When a question is answered, it moves to "Answered" with the date. A lasting dec
 
 ### May the lead delete the unused API key stored on GitHub?
 **Answered:** 2026-12-19: yes. The lead deleted the `ANTHROPIC_API_KEY` secret from the repository the same day (`gh secret list` is now empty). The Mac's copy in the Keychain is untouched. Recorded in docs/briefs/2-02-when-a-run-starts.md and the runlog.
+
+### Hourly retries: how often should a failing rebuild report itself?
+**Answered:** 2026-12-20: option A. The first failure of the week reports itself on GitHub; later failed retries that week go to the log only. Recorded in docs/decisions/0014-one-failure-report-a-week.md and built in slice 2-03.
