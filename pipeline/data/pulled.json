@@ -1,50 +1,56 @@
 [
 {
-"n": "A Família Ventura",
+"n": "Exílio no Atlântico",
+"s": "docs",
+"u": "https://www.rtp.pt/play/p7533/e936717/exilio-no-atlantico",
+"grace": "2026-12-14"
+},
+{
+"n": "Sombra - Uma Mãe Sabe",
 "s": "film",
-"u": "https://www.rtp.pt/play/p5320/e965978/a-familia-ventura",
-"grace": "2026-12-07"
+"u": "https://www.rtp.pt/play/p11632/e961749/sombra-uma-mae-sabe",
+"grace": "2026-12-14"
 },
 {
-"n": "Do Rio ao Mar",
-"s": "intl",
-"u": "https://www.rtp.pt/play/p17371/e970732/do-rio-ao-mar",
-"grace": "2026-12-07"
+"n": "O Casal da Porta ao Lado - Atração Fatal",
+"s": "foreign",
+"u": "https://www.rtp.pt/play/p16270/e905283/the-couple-next-door-deadly-attraction",
+"grace": "2026-12-14"
 },
 {
-"n": "Shakespeare: A Ascensão de um Génio",
-"s": "intl",
-"u": "https://www.rtp.pt/play/p15140/e969311/shakespeare-a-ascensao-de-um-genio",
-"grace": "2026-12-07"
+"n": "O Casal da Porta ao Lado",
+"s": "foreign",
+"u": "https://www.rtp.pt/play/p16269/e902785/o-casal-da-porta-ao-lado",
+"grace": "2026-12-14"
 },
 {
-"n": "Nova Iorque, Heróis Unidos",
+"n": "Somos As Lady Parts",
+"s": "foreign",
+"u": "https://www.rtp.pt/play/p15980/e896613/somos-as-lady-parts",
+"grace": "2026-12-14"
+},
+{
+"n": "Tudo O Que Sei Sobre O Amor",
+"s": "foreign",
+"u": "https://www.rtp.pt/play/p15981/e896674/tudo-o-que-sei-sobre-amor",
+"grace": "2026-12-14"
+},
+{
+"n": "As Aventuras de Ladybug em Xangai: A Lenda da LadyDragão",
 "s": "kids",
-"u": "https://www.rtp.pt/play/zigzag/p14215/e970683/miraculous-world-nova-iorque-herois-unidos",
-"grace": "2026-12-07"
+"u": "https://www.rtp.pt/play/zigzag/p14210/e970857/as-aventuras-de-ladybug-em-xangai-a-lenda-da-ladydragao",
+"grace": "2026-12-14"
 },
 {
-"n": "Tom Sawyer",
-"s": "kids",
-"u": "https://www.rtp.pt/play/zigzag/p11551/e953707/tom-sawyer",
-"grace": "2026-12-07"
+"n": "David Fonseca - Still 25",
+"s": "music",
+"u": "https://www.rtp.pt/play/p14194/e857096/david-fonseca-still-25",
+"grace": "2026-12-14"
 },
 {
-"n": "As Férias do Menino Nicolau",
-"s": "kids",
-"u": "https://www.rtp.pt/play/zigzag/p15170/e945697/as-ferias-do-menino-nicolau",
-"grace": "2026-12-07"
-},
-{
-"n": "E a Bosta Aqui Tão Perto",
+"n": "Atenção - Frágil: As Lagoas de Brenne",
 "s": "nature",
-"u": "https://www.rtp.pt/play/p16314/e952557/e-a-bosta-aqui-tao-perto",
-"grace": "2026-12-07"
-},
-{
-"n": "Terra de Lendas",
-"s": "nature",
-"u": "https://www.rtp.pt/play/p15784/e952358/terra-de-lendas",
-"grace": "2026-12-07"
+"u": "https://www.rtp.pt/play/p16555/e951922/atencao-fragil-as-lagoas-de-brenne",
+"grace": "2026-12-14"
 }
 ]

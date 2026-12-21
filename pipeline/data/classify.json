@@ -3823,5 +3823,68 @@
 "evidence": "Título Original: Get Real; Intérpretes: Sarah Sampp, Ladobmc, Alax Henrryck, Laura Evelyn, Lucas Marra Garcia; Realização: Silvia Godinho; Produção: Oficina de Criação; Autoria: Argumento: Silvia Godinho; Ano: 2026; Duração: 26; RTP labels: Séries Estrangeiras; Part of: Exclusivas RTP Play, Gen Z",
 "model": "claude-sonnet-5-5",
 "date": "2026-12-14"
+},
+"17528:d4c7eb8d7788": {
+"pid": "17528",
+"n": "A Arte da Boa Mesa, Uma Referência Francesa",
+"verdict": "foreign",
+"reason": "French documentary, original title Arts de la Table, produced by Antipode, director Pierre Belet",
+"evidence": "Título Original: Arts de la Table, Une Excellence Française; Realização: Pierre Belet; Produção: Antipode; Ano: 2025; Duração: 52; RTP labels: Todos, Documentários; Part of: Documentários de Património, Tradições e Gastronomia, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"17526:58813bcbdc11": {
+"pid": "17526",
+"n": "Lutécia: Nos Passos dos Parisii",
+"verdict": "foreign",
+"reason": "French documentary about Paris, original title Lutece, Eclectic production, French credits",
+"evidence": "Título Original: Lutece, Sur les Traces de Parisii; Realização: Alexis de Favitski; Produção: Eclectic; Autoria: Argumento: Manon Raineri, Alexis de Favitski; Música: Yannis Dumoutiers, Edition Eclectic; Ano: 2025; Duração: 86; RTP labels: Todos, Documentários; Part of: Documentários, Documentários de Património, Tradições e Gastronomia",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"17444:714c6f890120": {
+"pid": "17444",
+"n": "Estórias Fronteiriças de Trás-os-Montes",
+"verdict": "portuguese",
+"reason": "Portuguese documentary on Trás-os-Montes, Portuguese directors Rui Pilão and José Lemos, Defekt Films",
+"evidence": "Realização: Rui Pilão, José Lemos; Produção: Defekt Films; Autoria: Argumento: Rui Pilão; Música: Rui Pintado; Ano: 2025; Duração: 35; RTP labels: Todos, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"16915:ca1642823b62": {
+"pid": "16915",
+"n": "Shrapnel",
+"verdict": "foreign",
+"reason": "US action film, Cinema Internacional, American cast and director William Kaufman",
+"evidence": "Título Original: Shrapnel; Intérpretes: Cam Gigandet, Jason Patric, Efrain Villa, Teresa Decher, Megan Elisabeth Kelly; Realização: William Kaufman; Produção: Elias Axume, Al Bravo; Ano: 2023; Duração: 83; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"16885:1b75fc58c791": {
+"pid": "16885",
+"n": "Hotel Amor",
+"verdict": "portuguese",
+"reason": "Collection Cinema Português, Portuguese-language cast and director Hermano Moreira; Brazilian cast members too",
+"evidence": "Intérpretes: Jessica Athayde, Francisco Froes, Vera Moura, Júlia Palha, Lucas Dutra, Igor Regalla, Cléo Malulo, Raquel Tillo, Marcelo Adnet, Margarida Corceiro; Realização: Hermano Moreira; Autoria: Bruno Bloch; Ano: 2025; Duração: 89; RTP labels: Filmes; Part of: Cinema Português",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"17539:8b5044268db3": {
+"pid": "17539",
+"n": "Camaradas",
+"verdict": "foreign",
+"reason": "French series about Vincennes, original title Camarades, tagged Séries Estrangeiras",
+"evidence": "Título Original: Camarades; Intérpretes: Manon Kneusé, Pierre-François Garel, Lulja Comar; Realização: Benjamin Charbit; Ano: 2026; RTP labels: 16, Séries Estrangeiras; Part of: Gen Z, Exclusivas RTP Play",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
+},
+"17513:c3f73c93cf89": {
+"pid": "17513",
+"n": "Belzebubs",
+"verdict": "foreign",
+"reason": "Finnish animated comedy, English-language cast, tagged Séries Estrangeiras",
+"evidence": "Intérpretes: Charlie Hiscock, James Alexander, Emma Ballantine; Realização: Samppa Kukkonen; Produção: Pyjama Films, Movimenti Production,  Mago Production; Ano: 2026; Duração: 25; RTP labels: 16, Séries Estrangeiras; Part of: Exclusivas RTP Play",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-21"
 }
 }

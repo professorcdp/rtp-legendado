@@ -2,10 +2,10 @@
 {
 "s": "docs",
 "n": "ScienceCast",
-"u": "https://www.rtp.pt/play/p17213/e973889/sciencecast",
-"d": "13 dez. 2026",
-"dk": "20261213",
-"e": 10,
+"u": "https://www.rtp.pt/play/p17213/e975558/sciencecast",
+"d": "20 dez. 2026",
+"dk": "20261220",
+"e": 11,
 "c": "RTP2",
 "x": "Uma conversa com ciência onde o conhecimento ganha voz e se transforma em diálogo…",
 "xs": 1,
@@ -26,9 +26,9 @@
 {
 "s": "docs",
 "n": "Hora dos Portugueses",
-"u": "https://www.rtp.pt/play/p16132/e973862/hora-dos-portugueses",
-"d": "12 dez. 2026",
-"dk": "20261212",
+"u": "https://www.rtp.pt/play/p16132/e975530/hora-dos-portugueses",
+"d": "19 dez. 2026",
+"dk": "20261219",
 "e": 12,
 "c": "RTP Mundo",
 "x": "A portugalidade sob diferentes olhares.",
@@ -65,6 +65,78 @@
 "ne": "The Portuguese Hour",
 "xe": "Portuguese identity seen from different points of view.",
 "fs": "2026-09-11"
+},
+{
+"s": "docs",
+"n": "A Arte da Boa Mesa, Uma Referência Francesa",
+"u": "https://www.rtp.pt/play/p17528/e974897/a-arte-da-boa-mesa-uma-referencia-francesa",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 1,
+"c": "A Arte da Boa Mesa",
+"x": "A 23 de setembro de 2010, a UNESCO incluiu a refeição gastronómica francesa no Património Imaterial da Humanidade. Embora este reconhecimento mund",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "The Art of Fine Dining, a French Reference",
+"xe": "On September 23, 2010, UNESCO added the French gastronomic meal to the Intangible Cultural Heritage of Humanity list. Although this worldwide recognit…",
+"fs": "2026-12-21"
+},
+{
+"s": "docs",
+"n": "Lutécia: Nos Passos dos Parisii",
+"u": "https://www.rtp.pt/play/p17526/e974600/lutecia-nos-passos-dos-parisii",
+"d": "16 dez. 2026",
+"dk": "20261216",
+"e": 1,
+"c": "RTP2",
+"x": "Em 2023, uma escavação arqueológica perto da estação de Port Royal, no coração de Paris, revelou uma parte da maior necrópole de Lutécia, dat",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Lutetia: In the Footsteps of the Parisii",
+"xe": "In 2023, an archaeological excavation near the Port Royal station, in the heart of Paris, uncovered part of the largest necropolis of Lutetia, dat…",
+"fs": "2026-12-21"
+},
+{
+"s": "docs",
+"n": "Estórias Fronteiriças de Trás-os-Montes",
+"u": "https://www.rtp.pt/play/p17444/e974304/estorias-fronteiricas-de-tras-os-montes",
+"d": "15 dez. 2026",
+"dk": "20261215",
+"e": 4,
+"c": "RTP2",
+"x": "O Reinado dos Cucos - Desligados de qualquer causa política, os Cucos afirmam-se como um bando criminoso e passam a atacar feiras, propriedades e cas",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "Border Stories of Trás-os-Montes",
+"xe": "The Reign of the Cuckoos - Detached from any political cause, the Cuckoos declare themselves a criminal gang and begin attacking fairs, properties and hou…",
+"fs": "2026-12-01"
 },
 {
 "s": "docs",
@@ -137,31 +209,6 @@
 "ne": "The Blue Apples",
 "xe": "Edila Gaitonde leaves the island of Faial, in the Azores, in 1943 to study piano in Lisbon, where she meets her future husband, Pundalik Gaitonde, a doctor",
 "fs": "2026-12-07"
-},
-{
-"s": "docs",
-"n": "Estórias Fronteiriças de Trás-os-Montes",
-"u": "https://www.rtp.pt/play/p17444/e969651/estorias-fronteiricas-de-tras-os-montes",
-"d": "24 nov. 2026",
-"dk": "20261124",
-"e": 1,
-"c": "RTP2",
-"x": "O Início da Fuga - Em 1936, a Guerra Civil Espanhola rompe o isolamento das aldeias de Vinhais. Refugiados republicanos atravessam a raia em busca de",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Border Stories of Trás-os-Montes",
-"xe": "The Beginning of the Escape - In 1936, the Spanish Civil War breaks the isolation of the villages of Vinhais. Republican refugees cross the border in search of…",
-"grace": "2026-12-01",
-"fs": "2026-12-01"
 },
 {
 "s": "docs",
@@ -819,30 +866,6 @@
 ],
 "ne": "Daniel Faria: Silence and the Word",
 "xe": "A documentary work that seeks to uncover what was left unsaid about Daniel Faria (1971-1999). Were he alive, Daniel would have turned 50 in…",
-"fs": "2026-09-11"
-},
-{
-"s": "docs",
-"n": "Exílio no Atlântico",
-"u": "https://www.rtp.pt/play/p7533/e936717/exilio-no-atlantico",
-"d": "17 jun. 2026",
-"dk": "20260617",
-"e": 1,
-"c": "RTP África",
-"x": "'O Rochedo de Gibraltar era, no princípio da Segunda Guerra Mundial, uma Fortaleza Britânica fortemente protegida. Com as iminentes ameaças de ataq",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Exile in the Atlantic",
-"xe": "'At the start of the Second World War, the Rock of Gibraltar was a heavily protected British Fortress. With the imminent threats of attac…",
 "fs": "2026-09-11"
 },
 {
@@ -4184,7 +4207,7 @@
 "dk": "20220330",
 "e": 12,
 "c": "RTP2",
-"x": "À descoberta da evolução histórica dos objetos…",
+"x": "100 Anos da Associação Protectora dos Diabéticos de Portugal - Insulina para Todos…",
 "xs": 1,
 "note": "",
 "tag": "",
@@ -4197,7 +4220,7 @@
 10
 ],
 "ne": "The Things Around Us: The Mysterious Life of Objects",
-"xe": "Discovering the historical evolution of everyday objects…",
+"xe": "100 Years of the Portuguese Diabetes Protection Association - Insulin for All…",
 "fs": "2026-09-11"
 },
 {
@@ -5656,6 +5679,46 @@
 },
 {
 "s": "film",
+"n": "Shrapnel",
+"u": "https://www.rtp.pt/play/p16915/e975579/shrapnel",
+"d": "20 dez. 2026",
+"dk": "20261220",
+"e": 1,
+"c": "RTP1",
+"x": "Quando a filha de Sean, um antigo fuzileiro naval, desaparece perto da fronteira entre os EUA e o México, ele percebe que não pode confiar nas autor",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"ne": "Shrapnel",
+"xe": "When the daughter of Sean, a former Marine, disappears near the border between the US and Mexico, he realizes he cannot trust the author…",
+"fs": "2026-12-21"
+},
+{
+"s": "film",
+"n": "Hotel Amor",
+"u": "https://www.rtp.pt/play/p16885/e974349/hotel-amor",
+"d": "15 dez. 2026",
+"dk": "20261215",
+"e": 1,
+"c": "RTP1",
+"x": "Quando o Hotel Amor é vendido, a workaholic Catarina vê-se obrigada a provar a sua competência enquanto lida com funcionários desastrados, hósped",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"ne": "Hotel Amor",
+"xe": "When Hotel Amor is sold, the workaholic Catarina finds herself forced to prove her competence while dealing with clumsy employees, guests…",
+"fs": "2026-12-21"
+},
+{
+"s": "film",
 "n": "San Andreas",
 "u": "https://www.rtp.pt/play/p16815/e973921/san-andreas",
 "d": "13 dez. 2026",
@@ -5853,26 +5916,6 @@
 "ne": "A Life of Waiting",
 "xe": "'Uma Vida à Espera' is the story of a man. Or two. A father who leaves home taking only the mailbox and a suitcase with him. He sits on some st…",
 "fs": "2026-09-11"
-},
-{
-"s": "film",
-"n": "Sombra - Uma Mãe Sabe",
-"u": "https://www.rtp.pt/play/p11632/e961749/sombra-uma-mae-sabe",
-"d": "20 out. 2026",
-"dk": "20261020",
-"e": 1,
-"c": "RTP1",
-"x": "Em 1998, Isabel tinha a família perfeita até que um dia chega a casa e descobre que o seu filho de 11 anos desapareceu. A partir desse momento tudo ",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"ne": "Shadow - A Mother Knows",
-"xe": "In 1998, Isabel had the perfect family, until one day she comes home and discovers that her 11-year-old son has disappeared. From that moment on, everything…",
-"fs": "2026-10-22"
 },
 {
 "s": "film",
@@ -7599,15 +7642,15 @@
 "fs": "2026-09-11"
 },
 {
-"s": "foreign",
-"n": "O Casal da Porta ao Lado - Atração Fatal",
-"u": "https://www.rtp.pt/play/p16270/e905283/the-couple-next-door-deadly-attraction",
-"d": "02 fev. 2026",
-"dk": "20260202",
-"e": 6,
-"c": "Originais RTP Play",
-"x": "O casamento de Charlotte e Jacob desmorona. Alan toma medidas drásticas na tentativa de salvar Mia. Gemma e Leo correm contra o tempo para descobrir ",
-"xs": 0,
+"s": "fun",
+"n": "Os Jogos Circenses",
+"u": "https://www.rtp.pt/play/p14232/e975573/les-jeux-du-cirque-par-les-etoiles-du-cirque-de-pekin",
+"d": "20 dez. 2026",
+"dk": "20261220",
+"e": 0,
+"c": "RTP1",
+"x": "Os Jogos de Circo realizados pelas estrelas do Circo de Pequim. Um espetáculo que destaca as pontes entre atletas e acrobatas de circo e que junta os 40 melhores artistas. Aqui vamos revisitar a herança acrobática num estilo desportivo de tirar o fôlego. Na pista iremos ver um número coletivo de bicicletas, números extraordinários de malabarismo e ainda figuras nas barras paralelas e assimétricas…",
+"xs": 1,
 "note": "",
 "tag": "",
 "r": 0,
@@ -7615,91 +7658,60 @@
 "pt": 1,
 "more": [],
 "cov": [
-6,
-6
+1,
+1
 ],
-"ne": "The Couple Next Door - Fatal Attraction",
-"xe": "Charlotte and Jacob's marriage falls apart. Alan takes drastic measures in an attempt to save Mia. Gemma and Leo race against time to find out…",
-"fs": "2026-09-11"
+"ne": "The Circus Games",
+"xe": "The Circus Games performed by the stars of the Beijing Circus. A show that highlights the bridges between athletes and circus acrobats and brings together the 40 best performers. Here we revisit the acrobatic heritage in a breathtaking sporting style. In the ring we will see a group bicycle act, extraordinary juggling numbers, and also routines on the parallel and uneven bars…",
+"fs": "2026-12-21"
 },
 {
-"s": "foreign",
-"n": "O Casal da Porta ao Lado",
-"u": "https://www.rtp.pt/play/p16269/e902785/o-casal-da-porta-ao-lado",
-"d": "22 jan. 2026",
-"dk": "20260122",
-"e": 6,
-"c": "Originais RTP Play",
-"x": "Segredos são revelados durante um confronto violento em Yorkshire Dales. Será que algum relacionamento sobreviverá?",
-"xs": 0,
+"s": "fun",
+"n": "O Preço Certo",
+"u": "https://www.rtp.pt/play/p15334/e975444/o-preco-certo",
+"d": "19 dez. 2026",
+"dk": "20261219",
+"e": 11,
+"c": "RTP1",
+"x": "No \"Preço Certo\", as emoções são garantidas!",
+"xs": 1,
 "note": "",
 "tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-6,
-6
-],
-"ne": "The Couple Next Door",
-"xe": "Secrets are revealed during a violent confrontation in the Yorkshire Dales. Will any relationship survive?",
-"fs": "2026-09-11"
-},
-{
-"s": "foreign",
-"n": "Somos As Lady Parts",
-"u": "https://www.rtp.pt/play/p15980/e896613/somos-as-lady-parts",
-"d": "29 dez. 2025",
-"dk": "20251229",
-"e": 6,
-"c": "Originais RTP Play",
-"x": "O projeto Lady Parts torna-se frustrante quando a editora começa a interferir no seu álbum de estreia. A banda chega a um ponto de ruptura e decide ",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p15979/e896030/somos-as-lady-parts",
-"d": "22 dez. 2025",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-6,
-6
-],
-"ne": "We Are Lady Parts",
-"xe": "The Lady Parts project becomes frustrating when the record label starts interfering with their debut album. The band reaches breaking point and decides…",
-"fs": "2026-09-11"
-},
-{
-"s": "foreign",
-"n": "Tudo O Que Sei Sobre O Amor",
-"u": "https://www.rtp.pt/play/p15981/e896674/tudo-o-que-sei-sobre-amor",
-"d": "20 dez. 2025",
-"dk": "20251220",
-"e": 7,
-"c": "Originais RTP Play",
-"x": "Quando uma viagem de trabalho a Nova Iorque se transforma numa viagem de férias sozinha, Maggie vê-se inesperadamente envolvida num romance turbulen",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
+"r": 1,
+"ok": 1,
+"pt": 0,
 "more": [],
 "cov": [
 7,
-7
+10
 ],
-"ne": "Everything I Know About Love",
-"xe": "When a work trip to New York turns into a solo holiday, Maggie unexpectedly finds herself caught up in a turbulent romance…",
+"ne": "The Price Is Right",
+"xe": "On \"O Preço Certo\", emotions are guaranteed!",
 "fs": "2026-09-11"
+},
+{
+"s": "fun",
+"n": "Tonight Show By Night",
+"u": "https://www.rtp.pt/play/p17164/e974915/tonight-show-by-night",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 12,
+"c": "RTP1",
+"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+8,
+10
+],
+"ne": "Tonight Show By Night",
+"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!",
+"fs": "2026-10-10"
 },
 {
 "s": "fun",
@@ -7727,30 +7739,6 @@
 },
 {
 "s": "fun",
-"n": "O Preço Certo",
-"u": "https://www.rtp.pt/play/p15334/e973777/o-preco-certo",
-"d": "12 dez. 2026",
-"dk": "20261212",
-"e": 12,
-"c": "RTP1",
-"x": "No \"Preço Certo\", as emoções são garantidas!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-8,
-10
-],
-"ne": "The Price Is Right",
-"xe": "On \"O Preço Certo\", emotions are guaranteed!",
-"fs": "2026-09-11"
-},
-{
-"s": "fun",
 "n": "Gabinete de Curiosidades",
 "u": "https://www.rtp.pt/play/p17324/e973547/gabinete-de-curiosidades",
 "d": "11 dez. 2026",
@@ -7771,32 +7759,8 @@
 ],
 "ne": "Cabinet of Curiosities",
 "xe": "Because only curiosity kills ignorance…",
+"grace": "2026-12-14",
 "fs": "2026-11-09"
-},
-{
-"s": "fun",
-"n": "Tonight Show By Night",
-"u": "https://www.rtp.pt/play/p17164/e971757/tonight-show-by-night",
-"d": "03 dez. 2026",
-"dk": "20261203",
-"e": 11,
-"c": "RTP1",
-"x": "Quim e Zé num talk-show com ilustres convidados e a atualidade de Curral de Moinas!",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-8,
-10
-],
-"ne": "Tonight Show By Night",
-"xe": "Quim and Zé in a talk show with distinguished guests and the latest news from Curral de Moinas!",
-"grace": "2026-12-07",
-"fs": "2026-10-10"
 },
 {
 "s": "fun",
@@ -7871,31 +7835,6 @@
 "xe": "The most famous kitchen in Portugal opens its doors again…",
 "grace": "2026-11-23",
 "fs": "2026-11-02"
-},
-{
-"s": "fun",
-"n": "Break The Wall",
-"u": "https://www.rtp.pt/play/p17150/e966204/break-the-wall",
-"d": "09 nov. 2026",
-"dk": "20261109",
-"e": 9,
-"c": "RTP2",
-"x": "Talk show visualmente imersivo que explora a literacia mediática e a memória histórica, conduzido por Tomás Duran…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-4,
-9
-],
-"ne": "Break The Wall",
-"xe": "A visually immersive talk show that explores media literacy and historical memory, hosted by Tomás Duran…",
-"grace": "2026-11-16",
-"fs": "2026-10-10"
 },
 {
 "s": "fun",
@@ -8792,13 +8731,44 @@
 },
 {
 "s": "intl",
-"n": "Como o Dinheiro Moldou o Mundo",
-"u": "https://www.rtp.pt/play/p16694/e973062/como-o-dinheiro-moldou-o-mundo",
-"d": "10 dez. 2026",
-"dk": "20261210",
-"e": 6,
+"n": "Ecos da História",
+"u": "https://www.rtp.pt/play/p16496/e975722/ecos-da-historia",
+"d": "20 dez. 2026",
+"dk": "20261220",
+"e": 5,
 "c": "RTP2",
-"x": "O Caminho Chinês - Na China, tudo começou nos túmulos de figuras importantes há cerca de cinco mil anos, onde foram colocadas conchas de cauri que",
+"x": "Ben Gourion - Um Estado Custe o que Custar - A 14 de maio de 1948, numa sala do Museu de Belas Artes de Telavive, David Ben-Gurión prepara-se para to",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p15400/e972601/ecos-da-historia",
+"d": "06 dez. 2026",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+4,
+5
+],
+"ne": "Echoes of History",
+"xe": "Ben-Gurion - A State at All Costs - On May 14, 1948, in a room of the Tel Aviv Museum of Art, David Ben-Gurion prepares to…",
+"fs": "2026-09-11"
+},
+{
+"s": "intl",
+"n": "Como o Dinheiro Moldou o Mundo",
+"u": "https://www.rtp.pt/play/p16694/e974901/como-o-dinheiro-moldou-o-mundo",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 7,
+"c": "RTP2",
+"x": "O Dinheiro Virtual - Como é que a Europa e a América passaram a utilizarmoeda de papel? Em 1688, em Inglaterra, a Carta dos Direitos conferiu estatu",
 "xs": 0,
 "note": "",
 "tag": "",
@@ -8807,11 +8777,11 @@
 "pt": 1,
 "more": [],
 "cov": [
-6,
-6
+7,
+7
 ],
 "ne": "How Money Shaped the World",
-"xe": "The Chinese Way - In China, it all began in the tombs of important figures about five thousand years ago, where cowrie shells were placed that…",
+"xe": "Virtual Money - How did Europe and America come to use paper money? In 1688, in England, the Bill of Rights gave statu…",
 "fs": "2026-09-11"
 },
 {
@@ -8844,30 +8814,6 @@
 "ne": "Castles from the Air",
 "xe": "A never-before-seen perspective on the most majestic castles of France, Italy, Austria and Romania…",
 "fs": "2026-09-11"
-},
-{
-"s": "intl",
-"n": "Ecos da História",
-"u": "https://www.rtp.pt/play/p15400/e972601/ecos-da-historia",
-"d": "06 dez. 2026",
-"dk": "20261206",
-"e": 4,
-"c": "RTP2",
-"x": "Tito e Estaline: Da Harmonia ao Ódio - Embora em 1945 Estaline tenha imposto a sua liderança sobre o mundo socialista, este mecanismo bem oleado rap",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-3,
-4
-],
-"ne": "Echoes of History",
-"xe": "Tito and Stalin: From Harmony to Hatred - Although in 1945 Stalin had imposed his leadership over the socialist world, this well-oiled machine quickly…",
-"fs": "2026-11-02"
 },
 {
 "s": "intl",
@@ -9092,7 +9038,7 @@
 "d": "24 out. 2026",
 "dk": "20261024",
 "e": 1,
-"c": "RTP1",
+"c": "RTP2",
 "x": "Os protagonistas deste documentário são os habitantes selvagens da Westerwald, a floresta ocidental da Alemanha. Alguns, como o picanço-de-dorso-ru",
 "xs": 0,
 "note": "",
@@ -9403,7 +9349,7 @@
 "u": "https://www.rtp.pt/play/p17134/e956458/o-vivente",
 "d": "26 set. 2026",
 "dk": "20260926",
-"e": 2,
+"e": 1,
 "c": "RTP1",
 "x": "Do infinitamente pequeno ao superpredador, da minhoca à baleia, da folha de erva à árvore gigante, este documentário leva-nos numa viagem à desco",
 "xs": 0,
@@ -10102,10 +10048,58 @@
 },
 {
 "s": "kids",
-"n": "Luke, O Viajante no Tempo - A rapariga que sonha em tornar-se cavaleira",
-"u": "https://www.rtp.pt/play/zigzag/p11101/e973990/luke-o-viajante-no-tempo",
-"d": "14 dez. 2026",
-"dk": "20261214",
+"n": "Ernest e Celestine",
+"u": "https://www.rtp.pt/play/zigzag/p11102/e975647/ernest-e-celestine",
+"d": "21 dez. 2026",
+"dk": "20261221",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "As aventuras de uma amizade improvável entre um urso e uma pequena ratinha Ernest é um urso muito grande e Celestine uma ratinha pequenina. Juntos vão viver muitas aventuras e demonstrar que não existem amizades improváveis. Baseada nos livros de Gabrielle Vincent, uma série que destaca a generosidade, a inventividade e a fantasia.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Ernest and Celestine",
+"xe": "The adventures of an unlikely friendship between a bear and a little mouse. Ernest is a very big bear and Celestine a tiny little mouse. Together they will have many adventures and show that there are no unlikely friendships. Based on the books by Gabrielle Vincent, a series that highlights generosity, inventiveness and fantasy.",
+"fs": "2026-12-21"
+},
+{
+"s": "kids",
+"n": "Corrida Diamante Negro",
+"u": "https://www.rtp.pt/play/zigzag/p17568/e975656/corrida-diamante-negro",
+"d": "21 dez. 2026",
+"dk": "20261221",
+"e": 0,
+"c": "RTP2",
+"x": "Série de animação de aventura ambientada nos vibrantes anos 20 do século XX , repleta de motores potentes, intrigas internacionais e lendas atemporais Rani, a filha adolescente obstinada e inquieta do marajá Jay Singh, está determinada a ser piloto de carros de corrida, desafiando abertamente as convenções da sua época. O seu destino muda quando Jacobus Van Wyk, um enigmático empresário europeu, c…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Black Diamond Race",
+"xe": "An animated adventure series set in the vibrant 1920s, full of powerful engines, international intrigue and timeless legends. Rani, the strong-willed, restless teenage daughter of Maharaja Jay Singh, is determined to become a race car driver, openly defying the conventions of her time. Her destiny changes when Jacobus Van Wyk, an enigmatic European businessman, c…",
+"fs": "2026-12-21"
+},
+{
+"s": "kids",
+"n": "Luke, O Viajante no Tempo",
+"u": "https://www.rtp.pt/play/zigzag/p11101/e975650/luke-o-viajante-no-tempo",
+"d": "21 dez. 2026",
+"dk": "20261221",
 "e": 0,
 "c": "Luke",
 "x": "Vem viver grandes aventuras e viajar no tempo com o Luke! Luke é um rapaz que viaja para vários mundos e épocas diferentes dentro de um elevador muito especial: um elevador que viaja no tempo! Uma emocionante aventura com Luke está prestes a começar!",
@@ -10120,16 +10114,40 @@
 6,
 10
 ],
-"ne": "Luke, the Time Traveler - The Girl Who Dreams of Becoming a Knight",
+"ne": "Luke, the Time Traveler",
 "xe": "Come live great adventures and travel through time with Luke! Luke is a boy who travels to many different worlds and eras inside a very special elevator: an elevator that travels through time! An exciting adventure with Luke is about to begin!",
 "fs": "2026-11-16"
 },
 {
 "s": "kids",
-"n": "As Aventuras de Lia - Os Hamsterríveis",
-"u": "https://www.rtp.pt/play/zigzag/p17486/e973982/as-aventuras-de-lia",
-"d": "14 dez. 2026",
-"dk": "20261214",
+"n": "duARTe: Uma Peça de Arte",
+"u": "https://www.rtp.pt/play/p17614/e975644/duarte-uma-peca-de-arte",
+"d": "21 dez. 2026",
+"dk": "20261221",
+"e": 1,
+"c": "RTP2",
+"x": "O duARTe está de regresso com muitas novidades e novas obras para explorar!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "duARTe: A Piece of Art",
+"xe": "duARTe is back with lots of news and new works to explore!",
+"fs": "2026-12-21"
+},
+{
+"s": "kids",
+"n": "As Aventuras de Lia - A Caça ao Tesouro da Lia",
+"u": "https://www.rtp.pt/play/zigzag/p17486/e975640/as-aventuras-de-lia",
+"d": "21 dez. 2026",
+"dk": "20261221",
 "e": 0,
 "c": "As Aventuras de Lia",
 "x": "Uma viagem ao mundo da Idade Média, repleta de aventura, humor, amizade e personagens inesquecíveis! Lia é uma jovem corajosa, astuta e irreverente que vive na Cidade da Névoa, uma cidade medieval. Ágil e destemida, tanto é capaz de saltar de telhado em telhado como de se disfarçar de princesa para cumprir as suas missões. Ao lado dos seus inseparáveis companheiros - um cavaleiro trapalhão, um bob…",
@@ -10141,19 +10159,43 @@
 "pt": 1,
 "more": [],
 "cov": [
-8,
+9,
 10
 ],
-"ne": "The Adventures of Lia - The Hamsterrible Ones",
-"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship and unforgettable characters! Lia is a brave, clever and irreverent young woman who lives in the City of Mist, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a bob…",
+"ne": "The Adventures of Lia - Lia's Treasure Hunt",
+"xe": "A journey into the world of the Middle Ages, full of adventure, humor, friendship and unforgettable characters! Lia is a brave, clever and irreverent young girl who lives in the City of Mist, a medieval city. Agile and fearless, she can leap from rooftop to rooftop or disguise herself as a princess to carry out her missions. Alongside her inseparable companions - a bumbling knight, a bob…",
+"fs": "2026-12-01"
+},
+{
+"s": "kids",
+"n": "Somos os Hunter - O mistério do tempo deserto da Cuca",
+"u": "https://www.rtp.pt/play/zigzag/p17485/e975643/weather-hunters",
+"d": "21 dez. 2026",
+"dk": "20261221",
+"e": 0,
+"c": "Somos os Hunter",
+"x": "Descobre com Lily Hunter, um jovem génio da meteorologia de oito anos, o fascinante mundo do clima numa aventura repleta de ciência, humor e descobertas Criada apresentador de meteorologia norte-americano Al Roker, esta série acompanha Lily Hunter, um génio da meteorologia de oito anos, e a sua família curiosa, enquanto exploram o fascinante mundo do clima, desde fenómenos familiares como a chuva…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "We Are the Hunters - The Mystery of Cuca's Deserted Weather",
+"xe": "Discover with Lily Hunter, a young eight-year-old meteorology genius, the fascinating world of weather in an adventure full of science, humor and discoveries. Created by American weather presenter Al Roker, this series follows Lily Hunter, an eight-year-old meteorology genius, and her curious family as they explore the fascinating world of weather, from familiar phenomena like rain…",
 "fs": "2026-12-01"
 },
 {
 "s": "kids",
 "n": "Mush-Mush e os Mushimelos",
-"u": "https://www.rtp.pt/play/zigzag/p17466/e973979/mush-mush-e-os-mushimelos",
-"d": "14 dez. 2026",
-"dk": "20261214",
+"u": "https://www.rtp.pt/play/zigzag/p17466/e975637/mush-mush-e-os-mushimelos",
+"d": "21 dez. 2026",
+"dk": "20261221",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Mush-Mush e os Mushimelos estão de volta para novas aventuras repletas de humor no seu maravilhoso mundo mágico! Numa pequena aldeia, no coração de uma floresta tranquila, Mush-Mush e os Mushimelos exploram e descobrem como a vida pode ser divertida e cheia de surpresas. Rodeados por uma comunidade acolhedora de todas as idades, formas e cores, vão aprender a conhecer-se melhor, a desenvolver os s…",
@@ -10165,7 +10207,7 @@
 "pt": 1,
 "more": [],
 "cov": [
-9,
+7,
 10
 ],
 "ne": "Mush-Mush and the Mushimals",
@@ -10175,9 +10217,9 @@
 {
 "s": "kids",
 "n": "O Refúgio da Audrey",
-"u": "https://www.rtp.pt/play/zigzag/p13603/e973883/audreys-shelter",
-"d": "13 dez. 2026",
-"dk": "20261213",
+"u": "https://www.rtp.pt/play/zigzag/p13603/e975550/audreys-shelter",
+"d": "20 dez. 2026",
+"dk": "20261220",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Junta-te à aventura! Este é o refúgio da Audrey! Audrey, uma menina de 8 anos, mora num refúgio para espécies ameaçadas de extinção gerida pela sua família. Ela sabe por experiência própria que gerir um refúgio para animais selvagens não é uma tarefa fácil, mas sabe que vale muito a pena! Basta um pouco de empatia e um grande senso de humor. Desde descobrir como fazer um bebé rinoceronte feliz até…",
@@ -10199,9 +10241,9 @@
 {
 "s": "kids",
 "n": "Power Players",
-"u": "https://www.rtp.pt/play/zigzag/p9395/e974157/power-players",
-"d": "13 dez. 2026",
-"dk": "20261213",
+"u": "https://www.rtp.pt/play/zigzag/p9395/e975548/power-players",
+"d": "20 dez. 2026",
+"dk": "20261220",
 "e": 0,
 "c": "RTP Zig Zag",
 "x": "Axel consegue fazer uma coisa que muitos meninos também gostariam: consegue transformar-se num mini super-herói! Axel é um menino de 9 anos que pode transformar-se num brinquedo vivo! Com a sua impressionante altura de brinquedo de 20 cm, este mini super-herói lidera um esquadrão de coloridos brinquedos animados!",
@@ -10213,12 +10255,211 @@
 "pt": 1,
 "more": [],
 "cov": [
-4,
-4
+1,
+2
 ],
 "ne": "Power Players",
 "xe": "Axel can do something that many kids would also like to do: he can turn into a mini superhero! Axel is a 9-year-old boy who can turn into a living toy! With his impressive toy height of 20 cm, this mini superhero leads a squad of colorful animated toys!",
 "fs": "2026-11-23"
+},
+{
+"s": "kids",
+"n": "Vic, o Viking: A Espada Mágica",
+"u": "https://www.rtp.pt/play/zigzag/p17533/e975398/vic-o-viking-a-espada-magica",
+"d": "19 dez. 2026",
+"dk": "20261219",
+"e": 0,
+"c": "Vic",
+"x": "O nosso pequeno e inteligente herói está de volta! Filme de animação de Éric Cazes. Vic, o nosso pequeno e inteligente herói, é claramente mais cérebro do que força! Filho de Halvar, o destemido chefe viking, acompanha frequentemente o pai e os seus homens nas aventuras em alto mar onde, diante de perigos inesperados, a primeira reação é usar a força... e não a inteligência ou a estratégia. Mas, V…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Vic the Viking: The Magic Sword",
+"xe": "Our small, clever hero is back! Animated film by Éric Cazes. Vic, our small, clever hero, is clearly more brains than brawn! The son of Halvar, the fearless Viking chief, he often accompanies his father and his men on adventures on the high seas where, faced with unexpected dangers, the first reaction is to use force... and not intelligence or strategy. But, V…",
+"fs": "2026-12-21"
+},
+{
+"s": "kids",
+"n": "Acorda Ângelo! É Natal!",
+"u": "https://www.rtp.pt/play/zigzag/p12587/e975400/acorda-angelo-e-natal",
+"d": "19 dez. 2026",
+"dk": "20261219",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Este Natal, Ângelo vai ter de encontrar uma forma de quebrar o feitiço do tempo! Este ano, Ângelo está na lista de travessuras do Pai Natal e é obrigado a reviver a véspera de Natal vezes sem conta num pesadelo natalício. Para escapar a esta situação, Ângelo vai precisar de uma equipa, de um plano e de um amigo que fale a língua dos elfos!",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Wake Up, Angelo! It's Christmas!",
+"xe": "This Christmas, Angelo will have to find a way to break the time spell! This year, Angelo is on Santa's naughty list and is forced to relive Christmas Eve over and over in a Christmas nightmare. To escape this situation, Angelo will need a team, a plan and a friend who speaks the elves' language!",
+"fs": "2026-12-21"
+},
+{
+"s": "kids",
+"n": "Sim, Eu Consigo",
+"u": "https://www.rtp.pt/play/zigzag/p17172/e974883/sim-eu-consigo",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 11,
+"c": "Sim",
+"x": "Crianças e jovens de diversos países narram a sua vida e dizem quais são os seus sonhos Conjunto de documentários de vários países em que crianças e jovens narram a sua vida e se propõem a cumprir um desafio. Ao longo de cada documentário ficamos a saber onde vivem, como é a sua família e quais são os seus sonhos.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p15582/e896171/sim-eu-consigo",
+"d": "16 dez. 2025",
+"r": 0,
+"pt": 1
+}
+],
+"cov": [
+10,
+10
+],
+"ne": "Yes, I Can",
+"xe": "Children and young people from different countries tell the story of their lives and say what their dreams are. A set of documentaries from several countries in which children and young people tell their stories and set themselves a challenge. Throughout each documentary we find out where they live, what their family is like and what their dreams are.",
+"fs": "2026-09-11"
+},
+{
+"s": "kids",
+"n": "Leo da Vinci",
+"u": "https://www.rtp.pt/play/zigzag/p15890/e974860/leo-da-vinci",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+9,
+10
+],
+"ne": "Leo da Vinci",
+"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "A Minha Lancheira - A Minha Lancheira da omeleta dos 3 cantos",
+"u": "https://www.rtp.pt/play/zigzag/p15891/e912457/a-minha-lancheira",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 1,
+"c": "A Minha Lancheira",
+"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+7,
+10
+],
+"ne": "My Lunchbox - My Three-Corner Omelet Lunchbox",
+"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With a spontaneous language, from child to chi…",
+"fs": "2026-09-11"
+},
+{
+"s": "kids",
+"n": "A Minha Lancheira - A Minha Lancheira Batapipoca",
+"u": "https://www.rtp.pt/play/zigzag/p17159/e974253/a-minha-lancheira",
+"d": "15 dez. 2026",
+"dk": "20261215",
+"e": 0,
+"c": "A Minha Lancheira",
+"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+9,
+10
+],
+"ne": "My Lunchbox - My Popcorn Lunchbox",
+"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With a spontaneous language, from child to chi…",
+"fs": "2026-10-10"
+},
+{
+"s": "kids",
+"n": "Descomplica - O Sol",
+"u": "https://www.rtp.pt/play/zigzag/p17339/e974000/descomplica",
+"d": "14 dez. 2026",
+"dk": "20261214",
+"e": 0,
+"c": "Descomplica",
+"x": "Se gostas de saber como funciona o mundo que te rodeia, o teu corpo e as emoções do dia a dia, junta-te à equipa \"Descomplica\"! Porque é que as coisas caem ao chão? O nosso corpo tem vontade de se mexer quando ouvimos música, mas porquê? Afinal de que é feito o Sol? E porque é que ficamos doentes? Estas e muitas mais perguntas... Queres descobrir as respostas? Se gostas de saber como funciona o mu…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [],
+"cov": [
+7,
+9
+],
+"ne": "Simplify It - The Sun",
+"xe": "If you like knowing how the world around you, your body and everyday emotions work, join the \"Descomplica\" team! Why do things fall to the ground? Our body wants to move when we hear music, but why? What is the Sun actually made of? And why do we get sick? These and many more questions... Do you want to find the answers? If you like knowing how the…",
+"fs": "2026-10-27"
+},
+{
+"s": "kids",
+"n": "Abelha Maia: Jogos do Mel",
+"u": "https://www.rtp.pt/play/zigzag/p17547/e974199/abelha-maia-jogos-do-mel",
+"d": "12 dez. 2026",
+"dk": "20261212",
+"e": 0,
+"c": "RTP Zig Zag",
+"x": "Maia e os seus amigos improváveis enfrentam os Jogos do Mel numa aventura cheia de diversão, onde só o trabalho em equipa, a amizade e a união de talentos poderão salvar o mel do enxame! Farta do comportamento inconsequente e estouvado de Maia, a mais entusiasta e fervorosa abelha do seu enxame, a rainha de Buzztropolis decide convocá-la para os Jogos do Mel. Se a princípio ela não cabe em si de c…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+1,
+1
+],
+"ne": "Maya the Bee: The Honey Games",
+"xe": "Maya and her unlikely friends take on the Honey Games in an adventure full of fun, where only teamwork, friendship and the union of talents can save the swarm's honey! Fed up with the reckless, scatterbrained behavior of Maya, the most enthusiastic and passionate bee in her swarm, the queen of Buzztropolis decides to summon her to the Honey Games. If at first she is beside herself with jo…",
+"fs": "2026-12-21"
 },
 {
 "s": "kids",
@@ -10266,6 +10507,7 @@
 ],
 "ne": "Runes - The Well of Urd",
 "xe": "A young prince, a secret identity and a cave full of mysteries: an epic adventure where Norman and Viking legends come to life! Normandy, 11th century. Young William is 12 years old and is destined to become the future Duke of Normandy and King of England. After his father's death, and to escape the criminal intentions of those who covet the throne, he lives incognito with a fam…",
+"grace": "2026-12-14",
 "fs": "2026-12-14"
 },
 {
@@ -10290,185 +10532,8 @@
 ],
 "ne": "Dogmatix and the Indomitables",
 "xe": "Dogmatix, Obelix's dog, fighting the invaders. The year is 52 BC. Lutetia is completely occupied by the Romans... well, not quite! Dogmatix and the Indomitables still resist the invaders, now and always! With their mischief, high-speed chases and a touch of magic, Dogmatix and the Indomitables provide lots of fun and adventures for everyone!",
+"grace": "2026-12-14",
 "fs": "2026-12-14"
-},
-{
-"s": "kids",
-"n": "Sim, Eu Consigo",
-"u": "https://www.rtp.pt/play/zigzag/p17172/e973042/sim-eu-consigo",
-"d": "10 dez. 2026",
-"dk": "20261210",
-"e": 11,
-"c": "Sim",
-"x": "Crianças e jovens de diversos países narram a sua vida e dizem quais são os seus sonhos Conjunto de documentários de vários países em que crianças e jovens narram a sua vida e se propõem a cumprir um desafio. Ao longo de cada documentário ficamos a saber onde vivem, como é a sua família e quais são os seus sonhos.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p15582/e896171/sim-eu-consigo",
-"d": "16 dez. 2025",
-"r": 0,
-"pt": 1
-}
-],
-"cov": [
-9,
-10
-],
-"ne": "Yes, I Can",
-"xe": "Children and young people from different countries tell the story of their lives and say what their dreams are. A set of documentaries from several countries in which children and young people tell their stories and set themselves a challenge. Throughout each documentary we find out where they live, what their family is like and what their dreams are.",
-"fs": "2026-09-11"
-},
-{
-"s": "kids",
-"n": "A Minha Lancheira - A Minha Lancheira das perguntas malucas",
-"u": "https://www.rtp.pt/play/zigzag/p17159/e972808/a-minha-lancheira",
-"d": "08 dez. 2026",
-"dk": "20261208",
-"e": 0,
-"c": "A Minha Lancheira",
-"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-9,
-10
-],
-"ne": "My Lunchbox - My Lunchbox of Crazy Questions",
-"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural language, from kid to ki…",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "Descomplica - O que vês é arte?",
-"u": "https://www.rtp.pt/play/zigzag/p17339/e972597/descomplica",
-"d": "07 dez. 2026",
-"dk": "20261207",
-"e": 0,
-"c": "Descomplica",
-"x": "Se gostas de saber como funciona o mundo que te rodeia, o teu corpo e as emoções do dia a dia, junta-te à equipa \"Descomplica\"! Porque é que as coisas caem ao chão? O nosso corpo tem vontade de se mexer quando ouvimos música, mas porquê? Afinal de que é feito o Sol? E porque é que ficamos doentes? Estas e muitas mais perguntas... Queres descobrir as respostas? Se gostas de saber como funciona o mu…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-6,
-8
-],
-"ne": "Simplify It - Is What You See Art?",
-"xe": "If you like knowing how the world around you, your body and everyday emotions work, join the \"Descomplica\" team! Why do things fall to the ground? Our body feels like moving when we hear music, but why? What is the Sun actually made of? And why do we get sick? These and many more questions... Do you want to discover the answers? If you like knowing how the…",
-"fs": "2026-10-27"
-},
-{
-"s": "kids",
-"n": "Leo da Vinci",
-"u": "https://www.rtp.pt/play/zigzag/p15890/e972768/leo-da-vinci",
-"d": "05 dez. 2026",
-"dk": "20261205",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Leo da Vinci está de volta para mais aventuras emocionantes com os seus amigos, desta vez em busca do rubi mais deslumbrante e misterioso do mundo! O fenomenal menino-génio está de volta para mais aventuras emocionantes com os seus amigos, enquanto se envolvem numa missão emocionante e perigosa para localizar o rubi mais deslumbrante e misterioso do mundo, revelado por Marco Polo nas suas Viagens.",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-10,
-10
-],
-"ne": "Leo da Vinci",
-"xe": "Leo da Vinci is back for more exciting adventures with his friends, this time in search of the most dazzling and mysterious ruby in the world! The phenomenal boy genius is back for more exciting adventures with his friends, as they get involved in an exciting and dangerous mission to locate the most dazzling and mysterious ruby in the world, revealed by Marco Polo in his Travels.",
-"grace": "2026-12-07",
-"fs": "2026-10-10"
-},
-{
-"s": "kids",
-"n": "Weather Hunters",
-"u": "https://www.rtp.pt/play/zigzag/p17485/e971313/weather-hunters",
-"d": "01 dez. 2026",
-"dk": "20261201",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Descobre com Lily Hunter, um jovem génio da meteorologia de oito anos, o fascinante mundo do clima numa aventura repleta de ciência, humor e descobertas Criada apresentador de meteorologia norte-americano Al Roker, esta série acompanha Lily Hunter, um génio da meteorologia de oito anos, e a sua família curiosa, enquanto exploram o fascinante mundo do clima, desde fenómenos familiares como a chuva…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "Weather Hunters",
-"xe": "Discover with Lily Hunter, an eight-year-old meteorology genius, the fascinating world of weather in an adventure full of science, humor, and discoveries. Created by American weather presenter Al Roker, this series follows Lily Hunter, an eight-year-old meteorology genius, and her curious family as they explore the fascinating world of weather, from familiar phenomena like rain…",
-"grace": "2026-12-01",
-"fs": "2026-12-01"
-},
-{
-"s": "kids",
-"n": "As Aventuras de Ladybug em Xangai: A Lenda da LadyDragão",
-"u": "https://www.rtp.pt/play/zigzag/p14210/e970857/as-aventuras-de-ladybug-em-xangai-a-lenda-da-ladydragao",
-"d": "29 nov. 2026",
-"dk": "20261129",
-"e": 0,
-"c": "RTP Zig Zag",
-"x": "Na vibrante cidade de Xangai, a super-heroína enfrenta segredos antigos que podem mudar tudo Marinette está de férias e tudo lhe corre bem... até saber que Adrien teve de partir com o pai para Xangai. Por sorte, é lá que vive o seu tio Wang. Para ir ter com a sua paixão e conhecer as suas origens, Marinette decide visitar o tio, cujo aniversário está próximo. Mas, pouco depois da chegada à China…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Miraculous: Ladybug in Shanghai: The Legend of LadyDragon",
-"xe": "In the vibrant city of Shanghai, the superheroine faces ancient secrets that could change everything. Marinette is on vacation and everything is going well for her... until she learns that Adrien had to leave with his father for Shanghai. Luckily, that's where her uncle Wang lives. To join her crush and learn about her origins, Marinette decides to visit her uncle, whose birthday is coming up. But shortly after arriving in China…",
-"fs": "2026-12-01"
-},
-{
-"s": "kids",
-"n": "A Minha Lancheira - A Minha Lancheira espetada arco-íris",
-"u": "https://www.rtp.pt/play/zigzag/p15891/e906331/a-minha-lancheira",
-"d": "26 nov. 2026",
-"dk": "20261126",
-"e": 1,
-"c": "A Minha Lancheira",
-"x": "A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! A Pilar e a Kate estão prontas para transformar cada lanche numa aventura! Entre gargalhadas, cores e muita imaginação, as Irmãs mostram como preparar lancheiras divertidas, deliciosas e cheias de personalidade, incentivando cada criança a criar as suas próprias combinações. Com uma linguagem espontânea, de criança para cri…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-7,
-10
-],
-"ne": "My Lunchbox - My Rainbow Skewer Lunchbox",
-"xe": "Pilar and Kate are ready to turn every snack into an adventure! Pilar and Kate are ready to turn every snack into an adventure! Amid laughter, colors, and lots of imagination, the sisters show how to prepare fun, delicious lunchboxes full of personality, encouraging every child to create their own combinations. With natural, spontaneous language, from child to child…",
-"grace": "2026-12-07",
-"fs": "2026-09-11"
 },
 {
 "s": "kids",
@@ -11675,47 +11740,10 @@
 },
 {
 "s": "mag",
-"n": "Faça Chuva Faça Sol",
-"u": "https://www.rtp.pt/play/p16210/e973867/faca-chuva-faca-sol",
-"d": "12 dez. 2026",
-"dk": "20261212",
-"e": 12,
-"c": "RTP2",
-"x": "10 temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p12689/e817642/faca-chuva-faca-sol",
-"d": "21 dez. 2024",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p7327/e664626/faca-chuva-faca-sol",
-"d": "07 jan. 2023",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-10,
-10
-],
-"ne": "Come Rain or Shine",
-"xe": "The 10th season of the program that opens up our horizons to a new view of rural life and the economy of the future…",
-"fs": "2026-09-11"
-},
-{
-"s": "mag",
 "n": "Ouvir Quem Vê Num Minuto",
-"u": "https://www.rtp.pt/play/p16483/e973870/grande-debate",
-"d": "12 dez. 2026",
-"dk": "20261212",
+"u": "https://www.rtp.pt/play/p16483/e975536/grande-debate",
+"d": "19 dez. 2026",
+"dk": "20261219",
 "e": 12,
 "c": "RTP1",
 "x": "A opinião dos telespetadores conta…",
@@ -11737,9 +11765,9 @@
 {
 "s": "mag",
 "n": "Negócio Fechado",
-"u": "https://www.rtp.pt/play/p17246/e973538/negocio-fechado",
-"d": "11 dez. 2026",
-"dk": "20261211",
+"u": "https://www.rtp.pt/play/p17246/e975187/negocio-fechado",
+"d": "18 dez. 2026",
+"dk": "20261218",
 "e": 12,
 "c": "RTP1",
 "x": "Cada objeto tem uma história, cada história tem um valor e cada negociação pode acabar num Negócio Fechado…",
@@ -11751,7 +11779,7 @@
 "pt": 0,
 "more": [],
 "cov": [
-4,
+3,
 10
 ],
 "ne": "Deal Closed",
@@ -12217,6 +12245,37 @@
 ],
 "ne": "The Essence",
 "xe": "Portuguese wine and its market…",
+"fs": "2026-09-11"
+},
+{
+"s": "mag",
+"n": "Faça Chuva Faça Sol",
+"u": "https://www.rtp.pt/play/p12689/e817642/faca-chuva-faca-sol",
+"d": "21 dez. 2024",
+"dk": "20241221",
+"e": 12,
+"c": "RTP2",
+"x": "8ª temporada do programa que nos abre horizontes para uma nova visão do mundo rural e da economia de futuro…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p7327/e664626/faca-chuva-faca-sol",
+"d": "07 jan. 2023",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+9,
+10
+],
+"ne": "Rain or Shine",
+"xe": "Season 8 of the program that opens up horizons toward a new vision of the rural world and the economy of the future…",
 "fs": "2026-09-11"
 },
 {
@@ -13177,30 +13236,6 @@
 },
 {
 "s": "music",
-"n": "David Fonseca - Still 25",
-"u": "https://www.rtp.pt/play/p14194/e857096/david-fonseca-still-25",
-"d": "13 jun. 2025",
-"dk": "20250613",
-"e": 0,
-"c": "RTP1",
-"x": "David Fonseca regressou ao Coliseu dos Recreios para uma viagem pela sua carreira de 25 anos de forma original e surpreendente: um espectáculo que cr",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [],
-"cov": [
-2,
-2
-],
-"ne": "David Fonseca - Still 25",
-"xe": "David Fonseca returned to the Coliseu dos Recreios for a journey through his 25-year career in an original and surprising way: a show that cr…",
-"fs": "2026-09-11"
-},
-{
-"s": "music",
 "n": "José Afonso e as Gerações de Abril",
 "u": "https://www.rtp.pt/play/p13244/e842452/jose-afonso-e-as-geracoes-de-abril",
 "d": "10 abr. 2025",
@@ -13538,12 +13573,12 @@
 {
 "s": "nature",
 "n": "Felinos Selvagens",
-"u": "https://www.rtp.pt/play/p17498/e973896/felinos-selvagens",
-"d": "13 dez. 2026",
-"dk": "20261213",
-"e": 1,
+"u": "https://www.rtp.pt/play/p17498/e975406/felinos-selvagens",
+"d": "19 dez. 2026",
+"dk": "20261219",
+"e": 2,
 "c": "RTP2",
-"x": "Felinos Africanos - A África subsariana é o último grande bastião dos felinos selvagens. No entanto, até nestes espaços imensos as suas vidas s�",
+"x": "Felinos da Europa: Os Regressados - Ao ritmo das revoluções agrícolas e industriais, a Europa mudou de aspeto. Contra todas as expectativas, alguns",
 "xs": 0,
 "note": "",
 "tag": "",
@@ -13552,12 +13587,91 @@
 "pt": 1,
 "more": [],
 "cov": [
-1,
-1
+2,
+2
 ],
 "ne": "Wild Cats",
-"xe": "African Cats - Sub-Saharan Africa is the last great stronghold of wild cats. However, even in these vast spaces their lives …",
+"xe": "Cats of Europe: The Returnees - In step with the agricultural and industrial revolutions, Europe changed its appearance. Against all expectations, some…",
 "fs": "2026-12-14"
+},
+{
+"s": "nature",
+"n": "Biosfera",
+"u": "https://www.rtp.pt/play/p16211/e975385/biosfera",
+"d": "19 dez. 2026",
+"dk": "20261219",
+"e": 12,
+"c": "RTP2",
+"x": "Um magazine que marca a agenda ambiental portuguesa…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 1,
+"ok": 1,
+"pt": 0,
+"more": [
+{
+"u": "https://www.rtp.pt/play/p14287/e909046/biosfera",
+"d": "14 fev. 2026",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p11190/e735544/biosfera",
+"d": "16 dez. 2023",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p8304/e589057/biosfera",
+"d": "30 dez. 2021",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p3148/e323390/biosfera",
+"d": "30 dez. 2017",
+"r": 1,
+"pt": 0
+},
+{
+"u": "https://www.rtp.pt/play/p2841/e269455/biosfera",
+"d": "14 jan. 2017",
+"r": 1,
+"pt": 0
+}
+],
+"cov": [
+4,
+10
+],
+"ne": "Biosphere",
+"xe": "A magazine program that sets the Portuguese environmental agenda…",
+"fs": "2026-09-11"
+},
+{
+"s": "nature",
+"n": "Habitat",
+"u": "https://www.rtp.pt/play/p14791/e974870/habitat",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 4,
+"c": "RTP2",
+"x": "Ilhas - Neste episódio, viajamos pelas Ilhas de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação com a natu",
+"xs": 0,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "Habitat",
+"xe": "Islands - In this episode, we travel through the Islands of Portugal, where we meet three different people who passionately live their relationship with natu…",
+"fs": "2026-09-11"
 },
 {
 "s": "nature",
@@ -13637,30 +13751,6 @@
 "ne": "Earth: The Forces of Life",
 "xe": "A fascinating journey to the heart of the extraordinary story of our planet, exploring how the mineral world and living beings are intertwined…",
 "fs": "2026-11-02"
-},
-{
-"s": "nature",
-"n": "Habitat",
-"u": "https://www.rtp.pt/play/p14791/e973038/habitat",
-"d": "10 dez. 2026",
-"dk": "20261210",
-"e": 3,
-"c": "RTP2",
-"x": "Montanhas - Neste episódio, viajamos pelas Montanhas de Portugal, onde conhecemos três pessoas diferentes que vivem apaixonadamente sua relação co",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-3,
-3
-],
-"ne": "Habitat",
-"xe": "Mountains - In this episode, we travel through the Mountains of Portugal, where we meet three different people who live their relationship with …",
-"fs": "2026-09-11"
 },
 {
 "s": "nature",
@@ -14024,30 +14114,6 @@
 },
 {
 "s": "nature",
-"n": "Atenção - Frágil: As Lagoas de Brenne",
-"u": "https://www.rtp.pt/play/p16555/e951922/atencao-fragil-as-lagoas-de-brenne",
-"d": "16 set. 2026",
-"dk": "20260916",
-"e": 1,
-"c": "RTP2",
-"x": "Brenne, a terra dos mil lagos, situada no coração de França, entre Berry, Touraine e Poitou, alberga uma das mais vastas zonas húmidas continentai",
-"xs": 0,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-1,
-1
-],
-"ne": "Handle with Care: The Ponds of Brenne",
-"xe": "Brenne, the land of a thousand lakes, located in the heart of France, between Berry, Touraine and Poitou, is home to one of the largest inland wetlands…",
-"fs": "2026-09-11"
-},
-{
-"s": "nature",
 "n": "Glaciares - Uma Corrida Contra o Tempo",
 "u": "https://www.rtp.pt/play/p16645/e950116/glaciares-uma-corrida-contra-o-tempo",
 "d": "26 ago. 2026",
@@ -14236,55 +14302,6 @@
 ],
 "ne": "Nature: A Call for Reconciliation",
 "xe": "Combining poetry, science and emotion, the documentary traces, over 2 episodes, the history of life, from its cosmic origins to evolution in…",
-"fs": "2026-09-11"
-},
-{
-"s": "nature",
-"n": "Biosfera",
-"u": "https://www.rtp.pt/play/p14287/e909046/biosfera",
-"d": "14 fev. 2026",
-"dk": "20260214",
-"e": 12,
-"c": "RTP2",
-"x": "Um magazine que marca a agenda ambiental portuguesa…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 1,
-"ok": 1,
-"pt": 0,
-"more": [
-{
-"u": "https://www.rtp.pt/play/p11190/e735544/biosfera",
-"d": "16 dez. 2023",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p8304/e589057/biosfera",
-"d": "30 dez. 2021",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p3148/e323390/biosfera",
-"d": "30 dez. 2017",
-"r": 1,
-"pt": 0
-},
-{
-"u": "https://www.rtp.pt/play/p2841/e269455/biosfera",
-"d": "14 jan. 2017",
-"r": 1,
-"pt": 0
-}
-],
-"cov": [
-1,
-10
-],
-"ne": "Biosphere",
-"xe": "A magazine program that sets the Portuguese environmental agenda…",
 "fs": "2026-09-11"
 },
 {
@@ -15016,6 +15033,126 @@
 },
 {
 "s": "series",
+"n": "Camaradas",
+"u": "https://www.rtp.pt/play/p17539/e975052/camaradas",
+"d": "21 dez. 2026",
+"dk": "20261221",
+"e": 8,
+"c": "Originais RTP Play",
+"x": "O governo gaullista cria a Universidade de Vincennes para conter a revolta estudantil.",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+8,
+8
+],
+"ne": "Comrades",
+"xe": "The Gaullist government creates the University of Vincennes to contain the student revolt.",
+"fs": "2026-12-21"
+},
+{
+"s": "series",
+"n": "Sul",
+"u": "https://www.rtp.pt/play/p6242/e975454/sul",
+"d": "20 dez. 2026",
+"dk": "20261220",
+"e": 5,
+"c": "RTP Memória",
+"x": "Uma série de investigação policial baseada na crise financeira do país, realizada por Ivo M. Ferreira…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 0,
+"more": [],
+"cov": [
+5,
+5
+],
+"ne": "South",
+"xe": "A police investigation series based on the country's financial crisis, directed by Ivo M. Ferreira…",
+"fs": "2026-09-11"
+},
+{
+"s": "series",
+"n": "A Escrava Isaura",
+"u": "https://www.rtp.pt/play/p16884/e975186/a-escrava-isaura",
+"d": "18 dez. 2026",
+"dk": "20261218",
+"e": 5,
+"c": "RTP1",
+"x": "Remake da novela que marcou a televisão portuguesa. Uma jovem escrava luta pela liberdade e pelo amor num mundo marcado pela injustiça, paixão e poder…",
+"xs": 1,
+"note": "Brazilian novela (Brazilian Portuguese)",
+"tag": "Brazilian Portuguese",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+5,
+5
+],
+"ne": "Isaura the Slave Girl",
+"xe": "A remake of the soap opera that left its mark on Portuguese television. A young enslaved woman fights for freedom and for love in a world shaped by injustice, passion and power…",
+"fs": "2026-09-11"
+},
+{
+"s": "series",
+"n": "Belzebubs",
+"u": "https://www.rtp.pt/play/p17513/e972657/belzebubs",
+"d": "17 dez. 2026",
+"dk": "20261217",
+"e": 13,
+"c": "Originais RTP Play",
+"x": "Baseada na popular banda desenhada online de JP Ahonen, esta comédia satírica finlandesa acompanha o caótico quotidiano de uma família demoníaca apaixonada por heavy metal…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+10,
+10
+],
+"ne": "Belzebubs",
+"xe": "Based on JP Ahonen's popular online comic, this Finnish satirical comedy follows the chaotic daily life of a demonic family who are passionate about heavy metal…",
+"fs": "2026-12-21"
+},
+{
+"s": "series",
+"n": "Leonor, Marquesa de Alorna",
+"u": "https://www.rtp.pt/play/p17399/e974024/leonor-marquesa-de-alorna",
+"d": "14 dez. 2026",
+"dk": "20261214",
+"e": 4,
+"c": "Leonor",
+"x": "Inspirada no best-seller de Maria João Lopo de Carvalho, a série dá vida à história de uma mulher à frente do seu tempo…",
+"xs": 1,
+"note": "",
+"tag": "",
+"r": 0,
+"ok": 0,
+"pt": 1,
+"more": [],
+"cov": [
+4,
+4
+],
+"ne": "Leonor, Marchioness of Alorna",
+"xe": "Inspired by the best-seller by Maria João Lopo de Carvalho, the series brings to life the story of a woman ahead of her time…",
+"fs": "2026-11-16"
+},
+{
+"s": "series",
 "n": "Porni",
 "u": "https://www.rtp.pt/play/p17515/e973555/porni",
 "d": "14 dez. 2026",
@@ -15040,30 +15177,6 @@
 },
 {
 "s": "series",
-"n": "Sul",
-"u": "https://www.rtp.pt/play/p6242/e973812/sul",
-"d": "13 dez. 2026",
-"dk": "20261213",
-"e": 4,
-"c": "RTP Memória",
-"x": "Uma série de investigação policial baseada na crise financeira do país, realizada por Ivo M. Ferreira…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 0,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "South",
-"xe": "A police investigation series based on the country's financial crisis, directed by Ivo M. Ferreira…",
-"fs": "2026-09-11"
-},
-{
-"s": "series",
 "n": "O Grito",
 "u": "https://www.rtp.pt/play/p15937/e970122/o-grito",
 "d": "13 dez. 2026",
@@ -15085,30 +15198,6 @@
 "ne": "The Scream",
 "xe": "Suspense and emotion in a series that delves into human frailties…",
 "fs": "2026-10-26"
-},
-{
-"s": "series",
-"n": "A Escrava Isaura",
-"u": "https://www.rtp.pt/play/p16884/e973520/a-escrava-isaura",
-"d": "11 dez. 2026",
-"dk": "20261211",
-"e": 6,
-"c": "RTP1",
-"x": "Remake da novela que marcou a televisão portuguesa. Uma jovem escrava luta pela liberdade e pelo amor num mundo marcado pela injustiça, paixão e poder…",
-"xs": 1,
-"note": "Brazilian novela (Brazilian Portuguese)",
-"tag": "Brazilian Portuguese",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-6,
-6
-],
-"ne": "Isaura the Slave Girl",
-"xe": "A remake of the soap opera that left its mark on Portuguese television. A young enslaved woman fights for freedom and for love in a world shaped by injustice, passion and power…",
-"fs": "2026-09-11"
 },
 {
 "s": "series",
@@ -15140,30 +15229,6 @@
 "ne": "Noise",
 "xe": "Second season of Bruno Nogueira's series…",
 "fs": "2026-09-11"
-},
-{
-"s": "series",
-"n": "Leonor, Marquesa de Alorna",
-"u": "https://www.rtp.pt/play/p17399/e972624/leonor-marquesa-de-alorna",
-"d": "07 dez. 2026",
-"dk": "20261207",
-"e": 4,
-"c": "Leonor",
-"x": "Inspirada no best-seller de Maria João Lopo de Carvalho, a série dá vida à história de uma mulher à frente do seu tempo…",
-"xs": 1,
-"note": "",
-"tag": "",
-"r": 0,
-"ok": 0,
-"pt": 1,
-"more": [],
-"cov": [
-4,
-4
-],
-"ne": "Leonor, Marchioness of Alorna",
-"xe": "Inspired by the best-seller by Maria João Lopo de Carvalho, the series brings to life the story of a woman ahead of her time…",
-"fs": "2026-11-16"
 },
 {
 "s": "series",
