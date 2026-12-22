@@ -449,3 +449,9 @@ Format:
   - **Not checked: the new failure path in a real run.** The lead did not run `weekly_local.sh` by hand, because that would update the script's own copy of the repository and the Monday 21 December rebuild must use the script it has always used. The new script (slices 2-02 and 2-03) first runs for real on 28 December. The check goes in the brief for slice 2-04.
 - **Issues:** closed #76. Opened #92 (chore, later), from the reviewer. #75 stays open until slice 2-04. Reviews #74 and #82 are still open, for a separate chat.
 - **Next:** after the Monday 21 December rebuild has published, slice 2-04: the hourly tick in the launchd schedule file, loading the new job on the Mac with Jim, and the real-run checks left over from 2-02 and 2-03 (#75). Then the Stage 2 exit report.
+
+## 2026-12-21 (lead: the Monday rebuild checked)
+- **The Monday 21 December rebuild ran and published.** The Mac's log ends `[2026-12-21 10:00:08] pushed: Weekly rebuild of the list (2026-12-21)`; GitHub run 50840558524 (tests, render, deploy) succeeded; the live page says "captions checked 21 Dec 2026". 692 to 695 titles: 24 added, 1 removed, 9 removed by RTP, 6 renamed. Review issue #93 was opened by the run.
+- **This closes the last "not yet proven" item from Stage 1:** a real weekly rebuild has now passed through the test step on GitHub. It ran with the old script, as planned; the script's own copy of the repository now holds main with slices 2-02 and 2-03, so the 28 December run is the first with the new script.
+- **Jim:** the Sections button works well in Chrome on his laptop (#88).
+- **Next:** slice 2-04, the hourly schedule on the Mac (#75), in a fresh /lead chat. Reviews #74, #82 and #93 are open, for a separate chat.
