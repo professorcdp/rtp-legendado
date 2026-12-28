@@ -3886,5 +3886,167 @@
 "evidence": "Intérpretes: Charlie Hiscock, James Alexander, Emma Ballantine; Realização: Samppa Kukkonen; Produção: Pyjama Films, Movimenti Production,  Mago Production; Ano: 2026; Duração: 25; RTP labels: 16, Séries Estrangeiras; Part of: Exclusivas RTP Play",
 "model": "claude-sonnet-5-5",
 "date": "2026-12-21"
+},
+"9727:3a23b628983d": {
+"pid": "9727",
+"n": "Suggia",
+"verdict": "portuguese",
+"reason": "Guilhermina Suggia was a Portuguese cellist; RTP2/RTP Palco programme, likely national production, though no credits given.",
+"evidence": "",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17047:2eda90b33b71": {
+"pid": "17047",
+"n": "Portugal Fenomenal",
+"verdict": "portuguese",
+"reason": "RTP1 series about places in Portugal ('do nosso país'), a national production.",
+"evidence": "Ano: 2026; RTP labels: Todos, Outros",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17563:169dc8cb9314": {
+"pid": "17563",
+"n": "O Universo dos Ícones - Janela para o Invisível",
+"verdict": "foreign",
+"reason": "French original title L'Univers des Icônes; produced by Dreamtime and KTO.",
+"evidence": "Título Original: L´Univers des Icônes (The World of Icons); Realização: Alfred de Montesquiou; Produção: Dreamtime, KTO; Autoria: Argumento: Alfred de Montesquiou; Ano: 2024; Duração: 52; RTP labels: Todos, Documentários; Part of: Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17524:61afa44031c6": {
+"pid": "17524",
+"n": "Histórias de Iates",
+"verdict": "foreign",
+"reason": "Original title Yacht Stories; produced by TV Monaco and Nlight Monaco.",
+"evidence": "Título Original: Yacht Stories; Realização: Yannick Saillet; Produção: TV Monaco, Nlight Monaco; Autoria: Autoria: Nathalie Morley, Nlight Monaco/ Argumento: Joelle Deviras, Nathalie Morley, Yannick Saillet; Ano: 2024; Duração: 30; RTP labels: Todos, Documentários; Part of: Documentários Diversos, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17444:4d5783b5ee33": {
+"pid": "17444",
+"n": "Estórias Fronteiriças de Trás-os-Montes",
+"verdict": "portuguese",
+"reason": "Trás-os-Montes subject, Portuguese directors and production company Defekt Films.",
+"evidence": "Realização: Rui Pilão, José Lemos; Produção: Defekt Films; Autoria: Argumento: Rui Pilão; Música: Rui Pintado; Ano: 2025; Duração: 35; RTP labels: Todos, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17553:484abe1c92c6": {
+"pid": "17553",
+"n": "Cozinha sem Passaporte",
+"verdict": "portuguese",
+"reason": "Portuguese directors Susana Verde and Ivan Dias, music by João Palma; Portuguese presenter format.",
+"evidence": "Realização: Susana Verde, Ivan Dias; Música: João Palma; Duração: 30; RTP labels: Todos, Documentários; Part of: Documentários de Património, Tradições e Gastronomia, Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17562:94d637a6c233": {
+"pid": "17562",
+"n": "Mesa Real",
+"verdict": "foreign",
+"reason": "Korean production (Big House Entertainment, Korean director) about Germany.",
+"evidence": "Título Original: Royal Table; Realização: Jang Jung-hye; Produção: Big House Entertainment; Autoria: Argumento: Lee Hee-jong; Música: Kim Jung-bin; Ano: 2026; RTP labels: Todos, Documentários; Part of: Documentários",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17561:a97fa797b36a": {
+"pid": "17561",
+"n": "Visão",
+"verdict": "foreign",
+"reason": "US film 'Sight' with Greg Kinear; Cinema Internacional.",
+"evidence": "Título Original: Sight; Intérpretes: Greg Kinnear, Terry Chen, Fionnula Flanagan, Natasha Mumba; Realização: Andrew Hyatt; Ano: 2023; Duração: 95; RTP labels: Filmes; Part of: Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17569:7e05cbb385db": {
+"pid": "17569",
+"n": "O Rapaz e a Garça",
+"verdict": "foreign",
+"reason": "Studio Ghibli Japanese animated film, The Boy and the Heron.",
+"evidence": "",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17552:e3b0c44298fc": {
+"pid": "17552",
+"n": "Polar Express",
+"verdict": "foreign",
+"reason": "US film The Polar Express by Robert Zemeckis; Cinema Internacional.",
+"evidence": "Título Original: The Polar Express; Intérpretes: Vozes: Tom Hanks, Leslie Harter Zemeckis, Eddie Deezen, Nona M. Gaye; Realização: Robert Zemeckis; Produção: Robert Zemeckis, Gary Goetzman, Steve Starkey, William Teitler; Autoria: Robert Zemeckis, William Broyles Jr.; Música: Alan Silvestri; Ano: 2004; Duração: 89; RTP labels: Todos, Filmes; Part of: Natal em Família, Cinema Internacional",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17622:c88749551e14": {
+"pid": "17622",
+"n": "Steins;Gate",
+"verdict": "foreign",
+"reason": "Japanese anime Steins;Gate; Séries Estrangeiras.",
+"evidence": "Título Original: Steins;Gate; Intérpretes: Mamoru Miyano, Asami Imai, Kana Hanazawa; Realização: Hiroshi Hamasaki, Takuya Sato; Produção: Kenjirou Gomi, Kozue Kananiwa, Shinsaku Tanaka, Takayuki Matsunaga, Yoshinao Doi, Yoshito Danno; Autoria: Chiyomaru Shikura; Ano: 2011; RTP labels: Séries Estrangeiras; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17321:cd872ef17328": {
+"pid": "17321",
+"n": "Demo Slayer - Kimetsu No Yaiba",
+"verdict": "foreign",
+"reason": "Japanese anime Demon Slayer; Séries Estrangeiras.",
+"evidence": "Título Original: Demon Slayer; Intérpretes: Natsuki Hanae, Akari Kito, Hiro Shimono, Yoshitsugu Matsuoka, Takahiro Sakurai, Hochu Otsuka, Yuki Kaji, Ai Kakuma, Nobuhiko Okamoto, Toshiyuki Morikawa; Ano: 2019; Duração: 25; RTP labels: Séries Estrangeiras; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17621:48db8ad90083": {
+"pid": "17621",
+"n": "Haikyu!!",
+"verdict": "foreign",
+"reason": "Japanese anime Haikyu!!; Séries Estrangeiras.",
+"evidence": "Título Original: Haikyu!!; Intérpretes: Ayumu Murase, Kaito Ishikawa, Yu Hayashi; Realização: Susumu Mitsunaka; Produção: John Ledford; Autoria: Haruichi Furudate; Música: Yûki Hayashi, Asami Tachibana; Ano: 2014; Duração: 23; RTP labels: Todos, Séries Estrangeiras; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17514:2fbc4c0ac8ba": {
+"pid": "17514",
+"n": "Ataque dos Titãs",
+"verdict": "foreign",
+"reason": "Japanese anime Attack on Titan; Séries Estrangeiras.",
+"evidence": "Título Original: Attack On Titan /Shingeki No Kyojin; Intérpretes: Yûki Kaji, Yui Ishikawa, Marina Inoue; Realização: Tetsuro Araki; Ano: 2013; Duração: 25; RTP labels: 16, Séries Estrangeiras; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17548:f0fdb95a0458": {
+"pid": "17548",
+"n": "Fullmetal Alchemist: Brotherhood - Part 1 - Hagane No Renkinjutsushi",
+"verdict": "foreign",
+"reason": "Japanese anime Fullmetal Alchemist: Brotherhood.",
+"evidence": "Título Original: Fullmetal Alchemist: Brotherhood - Part 1 - Hagane No Renkinjutsushi; Intérpretes: Troy Baker, Laura Bailey, Charles Baker; Realização: Hiromu Arakawa; Ano: 2009; RTP labels: Outros; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17512:9697b8ced689": {
+"pid": "17512",
+"n": "Tokyo Ghoul",
+"verdict": "foreign",
+"reason": "Japanese anime Tokyo Ghoul; Séries Estrangeiras.",
+"evidence": "Intérpretes: Natsuki Hanae, Sora Amamiya, Kana Hanazawa, Mamoru Miyano, Takayuki Sugo, Sumire Morohoshi, Katsuyuki Konishi, Toshiyuki Toyonaga, Shintaro Asanuma, Kaito Ishikawa; Realização: Shuhei Morita; Ano: 2014; Duração: 25; RTP labels: 16, Séries Estrangeiras; Part of: Anime",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17540:0cd1cce80ba6": {
+"pid": "17540",
+"n": "Belas e Ambiciosas",
+"verdict": "foreign",
+"reason": "Austrian series Glambitious (Biester), German-language; Séries Estrangeiras.",
+"evidence": "Título Original: Glambitious (Biester); Intérpretes: Anja Pichler, Mara Romei, Fanni Schneider; Realização: Mirjam Unger, Andreas Kopriva, Katharina Woll; Produção: Catrin Strasser, Oliver Auspitz, Andreas Kamm; Autoria: Uli Brée; Música: Thomas Potz, Sebastian Watzinger; Ano: 2023; RTP labels: Séries Estrangeiras; Part of: Exclusivas RTP Play, Gen Z",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
+},
+"17509:18c43fbdd1e8": {
+"pid": "17509",
+"n": "Tudo Parece Perfeito",
+"verdict": "portuguese",
+"reason": "RTP Lab Séries Nacionais about Portuguese DJs, Portuguese cast and crew.",
+"evidence": "Intérpretes: Carlos Manaça; Diana Oliveira; DJ Vibe; Gusta-vo; Magazino; Moullinex; Rui Vargas; Violet; Yen Sung; Realização: Gonçalo Almeida; Produção: RTP e Ghostsong; Autoria: Criação: Gonçalo Almeida e Magazino; Música: Carrot Beatcake e Zelda Fox; Ano: 2026; Duração: 13; RTP labels: Séries Nacionais; Part of: RTP Lab, Exclusivas RTP Play",
+"model": "claude-sonnet-5-5",
+"date": "2026-12-28"
 }
 }
