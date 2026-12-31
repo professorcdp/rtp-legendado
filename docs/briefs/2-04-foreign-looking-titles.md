@@ -125,7 +125,8 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 61 error with `ModuleNotFoundError: step05e_autoplace` (the step does not exist yet); 1 fails because `"auto-place"` is not in `run_all.STEPS`; 7 fail on the review report's wording (no "placed automatically" text, "never applied automatically" still there, no count).
   - 4 new tests pass already, by design: they guard things that must not change (the line still matches what `mark_reviewed.py` reads, a row without `auto` has no such text, the `### Added (N)` heading and summary line, a grace row is not under Added).
   - Wording the tests fix, which the brief left open (the builder follows the tests): the intro states the count as "<placed> of the <added>", e.g. "1 of the 2 added titles were placed automatically", and "0 of the 1" when none; the intro contains `foreign_fiction`, `international_documentary`, `confirmed_portuguese`, "placed automatically", "Séries Estrangeiras" and `mark_reviewed.py`.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 96c142b. The builder changed `step05e_autoplace.py` (new), `run_all.py`, `report_changes.py` and `README.md`, all in `pipeline/`. Checked by the lead: no other file changed, the test files are untouched since the tests commit, and the whole suite gives `355 passed`.
+  - The builder's choice, not in the brief: a row the step already moved on an earlier run over the same file (it has `auto` and sits in the target section) is judged again from the section in `auto["from"]`, so running the step twice gives the same result (a test requires that).
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
