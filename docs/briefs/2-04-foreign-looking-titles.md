@@ -1,7 +1,7 @@
 # Brief 2-04: a new title that looks foreign starts in the foreign section
 
 **Stage:** 2, a sturdier Monday run (added to it by Jim on 2026-12-30; issue #95, decision 0015)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-04-foreign-looking-titles
 
 ## Goal
@@ -120,10 +120,20 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
-- **Tests commit:** (and the failing output, trimmed)
-- **Code commit:** (and the passing output, trimmed)
-- **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Started from commit:** 854a289
+- **Tests commit:** da9fd97. 73 new tests in two files (62 in test_step05e_autoplace.py, 11 in test_report_changes_auto.py). Run by the lead: `8 failed, 286 passed, 61 errors`.
+  - 61 error with `ModuleNotFoundError: step05e_autoplace` (the step does not exist yet); 1 fails because `"auto-place"` is not in `run_all.STEPS`; 7 fail on the review report's wording (no "placed automatically" text, "never applied automatically" still there, no count).
+  - 4 new tests pass already, by design: they guard things that must not change (the line still matches what `mark_reviewed.py` reads, a row without `auto` has no such text, the `### Added (N)` heading and summary line, a grace row is not under Added).
+  - Wording the tests fix, which the brief left open (the builder follows the tests): the intro states the count as "<placed> of the <added>", e.g. "1 of the 2 added titles were placed automatically", and "0 of the 1" when none; the intro contains `foreign_fiction`, `international_documentary`, `confirmed_portuguese`, "placed automatically", "Séries Estrangeiras" and `mark_reviewed.py`.
+- **Code commit:** 96c142b. The builder changed `step05e_autoplace.py` (new), `run_all.py`, `report_changes.py` and `README.md`, all in `pipeline/`. Checked by the lead: no other file changed, the test files are untouched since the tests commit, and the whole suite gives `355 passed`.
+  - The builder's choice, not in the brief: a row the step already moved on an earlier run over the same file (it has `auto` and sits in the target section) is judged again from the section in `auto["from"]`, so running the step twice gives the same result (a test requires that).
+- **Reviewer verdict:** PASS, first round, no blocking items. All 15 judging points met; the reviewer ran the suite itself (`355 passed`) and found the working tree clean. It also confirmed `step07_render.py` never reads `auto`, so nothing about automatic placement reaches the page or the spreadsheet.
+  - Other finding (1): if the step runs again over a `dataset.json` it has already processed (a resumed run, e.g. `run_all.py --from grace`), a row it moved earlier and that has since been reviewed loses `auto` but stays in the foreign section, and step 6b could save that moved row in `seen.json`. No harm in the normal Monday run, where step 5 rebuilds the list from scratch and step 6b saves rows before this step runs. Suggested fix: set `s` back to `auto["from"]` when a placed row no longer qualifies. Bug, priority later; becomes an issue.
+- **Checked by the lead, not the reviewer** (30 Dec 2026, all on a scratch copy outside the project; nothing in `pipeline/data/` was changed and nothing contacted RTP):
+  - **The rule on the current list.** Scratch copy of the committed `dataset.json`, `reviewed.json` and `classify.json`, plus a copy of the Mac job's `subtitles.json` from the 28 December run. `step05e_autoplace.py --dry-run` printed `0 title(s) would be placed automatically`. So no reviewed title moves (every title on the list is reviewed since today's review).
+  - **A full run of the step on the same copy.** Logged `auto-place: 0 title(s) placed automatically`; 723 rows before and after, identical and in the same order. `report_changes.py` on that copy then wrote its usual report (0 added).
+  - **For information: the list with the reviewed list ignored.** One title would look foreign: A Escrava Isaura (16884), the Brazilian telenovela, which RTP tags "Séries Estrangeiras". It is reviewed, so it stays put. A future Brazilian title with that tag would start in the foreign section until the review moves it back.
+  - **Replay of last Monday.** The rule run on the 28 December list as it was before today's review (commit 9204346: 61 unreviewed titles, the hand lists as they were then). It would have placed 21 titles: exactly the 15 Jim put in `foreign_fiction` and the 6 he put in `international_documentary` today, Porni included. It would have placed none he left as Portuguese, and missed none he called foreign.
+  - **Not yet proven: the real Monday run, 4 January 2027.** To check then: the Mac's log shows `=== auto-place ===` after `=== classify ===`, the run pushed, and GitHub published.
 - **Issues opened:**
 - **Merged as:**

@@ -31,7 +31,11 @@ stops before publishing.
 
 Each added title in the Portuguese series, films and documentaries sections
 carries the AI suggestion from step05d_classify.py (data/classify.json), e.g.
-"AI suggests: foreign – US film". It is a suggestion only; nothing is moved.
+"AI suggests: foreign – US film". A title that looks foreign (RTP's "Séries
+Estrangeiras" tag or a "foreign" verdict) and is not yet reviewed has already been
+placed in the foreign section by step05e_autoplace.py (#95, decision 0015); its line
+says "placed automatically" and why, and asks Jim to confirm. Other suggestions
+("unsure", "Portuguese") move nothing.
 
 Also prints `untranslated=N` (rows missing an English title or description)
 and adds that count to the summary.
@@ -86,6 +90,15 @@ def match(rows, others) -> dict[int, dict]:
 
 def line(r) -> str:
     return f"- **{r['n']}** ({SECTION_NAMES.get(r['s'], r['s'])}, pid `{pid(r['u'])}`): {r['u']}"
+
+
+def auto_note(r) -> str:
+    """' · placed automatically …' for a row step05e_autoplace.py moved, or ''."""
+    a = r.get("auto")
+    if not a:
+        return ""
+    return (f" · **placed automatically** in {SECTION_NAMES.get(r['s'], r['s'])} "
+            f"(would be {SECTION_NAMES.get(a['from'], a['from'])}): {a['why']}. Please confirm.")
 
 
 def suggestion(r, cache: dict, confirmed: dict) -> str:
@@ -163,6 +176,7 @@ def main():
     to_check = [r for r in added if r["s"] in CHECK_SECTIONS]
     cache = json.loads((DATA / "classify.json").read_text(encoding="utf-8")) if (DATA / "classify.json").exists() else {}
     confirmed = json.loads(CONFIG.read_text(encoding="utf-8")).get("confirmed_portuguese", {})
+    n_auto = sum(1 for r in added if r.get("auto"))
     if added:
         md += [f"### Added ({len(added)}): please check for foreign-language titles", "",
                "Every published title not yet reviewed (since the last review commit), however many "
@@ -172,12 +186,17 @@ def main():
                "foreign-language fiction and international documentaries can't be told apart automatically. "
                f"Look through the {len(to_check)} new title(s) in Portuguese series, films and documentaries "
                "below (Nature & science mixes Portuguese and acquired documentaries by design, decision 0010). "
-               "Each shows an AI suggestion; it is never applied automatically. For any that aren't "
-               "Portuguese-made, add the pid to `foreign_fiction` or `international_documentary` in "
-               "`pipeline/config/overrides.json`; for ones confirmed Portuguese after a doubt, add it to "
-               "`confirmed_portuguese`. The next weekly run (or a manual run of the workflow) moves them "
+               "Each shows an AI suggestion. Titles marked \"placed automatically\" looked foreign (RTP's "
+               "\"Séries Estrangeiras\" tag or the AI's verdict) and are already in the foreign section: "
+               f"{n_auto} of the {len(added)} added titles were placed automatically. To confirm one, add its pid to "
+               "`foreign_fiction` or `international_documentary` in `pipeline/config/overrides.json`. "
+               "If one is in fact Portuguese, add it to `confirmed_portuguese`, and it returns to its "
+               "Portuguese section at the next rebuild (marking this issue reviewed without listing it "
+               "has the same effect). The other AI suggestions (\"unsure\", \"Portuguese\") move nothing: "
+               "for any of those that aren't Portuguese-made, add the pid to `foreign_fiction` or "
+               "`international_documentary`; the next weekly run (or a manual run of the workflow) moves them "
                "to the right section.", ""] + \
-              [line(r) + suggestion(r, cache, confirmed) for r in added] + [""]
+              [line(r) + auto_note(r) + suggestion(r, cache, confirmed) for r in added] + [""]
     if removed:
         md += [f"### Removed ({len(removed)})", ""] + [line(r) for r in removed] + [""]
     if by_rtp:
