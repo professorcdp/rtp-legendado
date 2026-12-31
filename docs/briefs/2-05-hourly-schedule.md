@@ -97,7 +97,7 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 7 pass already, by design, as guards: no `StartInterval`, `RunAtLoad` true, the label, the program argument ending `--if-due`, the log paths, the second due check after the fetch, and `bash -n`.
   - For the builder: the tests take the early block to be the lines after the gate-copy `if ... fi` block and before the first `lock --dir` line; it must hold exactly one `exit 0` and no `exit 1` or `fail`. The gate-copy block's own `notify` (when the gate cannot be copied) is not counted against judging point 3; it stays as it is.
 - **Code commit:** 8cf0ea4. The builder changed the schedule file, `weekly_local.sh` and the top-level `README.md`. Checked by the lead: no other file changed, the test file is untouched since the tests commit, and the whole suite gives `370 passed`. The builder did not run the script.
-- **Reviewer verdict:** (the round if reworked, and any findings)
+- **Reviewer verdict:** PASS, first round, no blocking items and no other findings. All 8 judging points met; the reviewer ran the suite itself (`370 passed`), confirmed the test file is identical to the tests commit, and noted the script has no `set -e`, so a "not due" answer or a git error in the early check cannot stop the script by accident.
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
 - **Merged as:**
