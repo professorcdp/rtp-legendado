@@ -11,7 +11,8 @@
     step 6  translate        English titles and descriptions (cached)
     step 5c coverage         captions on how many of the last 10 episodes
     step 6b grace            keep titles 28 days after captions were last seen
-    step 5d classify         AI suggestion for new titles: Portuguese-made or not (never applied)
+    step 5d classify         AI suggestion for new titles: Portuguese-made or not
+    step 5e auto-place       a new, unreviewed title that looks foreign starts in the foreign section
     step 7  render           index.html + csv
 
 Every step is resumable and caches its HTTP calls, so re-running after a failure
@@ -44,6 +45,7 @@ STEPS = [
     ("translate", [sys.executable, "step06_translate.py"]),
     ("grace period", [sys.executable, "step06b_grace.py"]),
     ("classify", [sys.executable, "step05d_classify.py", "--optional"]),
+    ("auto-place", [sys.executable, "step05e_autoplace.py"]),
     ("render", [sys.executable, "step07_render.py"]),
 ]
 

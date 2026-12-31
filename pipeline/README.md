@@ -50,9 +50,28 @@ GitHub runs the suite before it publishes the site, and a failing test stops the
 | 4 | `step04_synopses.py` | show-level descriptions for series and recurring strands | `data/synopses.json` |
 | 5b | `step05_dataset.py` | merge seasons, fold in rights and synopses | `data/dataset.json` |
 | 6 | `step06_translate.py` | English titles and descriptions (cached by content hash) | `data/translations.json` |
+| 5e | `step05e_autoplace.py` | after the classifier: put a new title that looks foreign in the foreign section (see below) | `data/dataset.json` |
 | 7 | `step07_render.py` | render the page and the CSV | `site/` |
 
 `run_all.py` runs them in that order; `--from <step>` resumes partway.
+
+### A new title that looks foreign starts in the foreign section
+
+Step 5e (decision `docs/decisions/0015-foreign-looking-titles-start-in-the-foreign-section.md`, issue #95)
+moves a title that has not been reviewed yet (its id is not in `data/reviewed.json`) and is in none of the
+hand lists in `config/overrides.json` (`confirmed_portuguese` included; hand lists always win). It moves
+when RTP's collection tags include "Séries Estrangeiras" or the classifier's verdict in
+`data/classify.json` is "foreign": Portuguese TV series and Portuguese films go to Foreign-language
+fiction, Documentaries (Portugal) goes to International documentaries.
+
+Never moved: a title tagged only "Cinema Internacional", a title with an "unsure" or "portuguese"
+verdict (or none), anything in Kids or Nature & science (decision 0010) or any other section, and
+anything when `data/reviewed.json` is missing.
+
+The weekly review issue still lists each such title, says it was "placed automatically" and why, and asks
+for confirmation. Confirm by adding it to `foreign_fiction` or `international_documentary`; if it is in fact
+Portuguese, add it to `confirmed_portuguese` and it returns to its Portuguese section at the next rebuild.
+To see what the rule would move without changing anything: `python step05e_autoplace.py --dry-run`.
 
 Every step is resumable, caches HTTP responses under `data/cache/`, and can be
 re-run safely. Re-running after RTP adds a few programmes costs minutes.
