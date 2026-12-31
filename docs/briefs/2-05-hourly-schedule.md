@@ -96,7 +96,7 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - 8 fail because the behaviour does not exist yet: the schedule is still Mondays 09:00, not `{Minute: 0}`; the only `due --last` call comes after the lock, after `caffeinate` and after the "weekly rebuild starting" line; nothing between the gate-copy block and the lock tests `--if-due`, `$CLONE/.git` or exit code 4.
   - 7 pass already, by design, as guards: no `StartInterval`, `RunAtLoad` true, the label, the program argument ending `--if-due`, the log paths, the second due check after the fetch, and `bash -n`.
   - For the builder: the tests take the early block to be the lines after the gate-copy `if ... fi` block and before the first `lock --dir` line; it must hold exactly one `exit 0` and no `exit 1` or `fail`. The gate-copy block's own `notify` (when the gate cannot be copied) is not counted against judging point 3; it stays as it is.
-- **Code commit:** (and the passing output, trimmed)
+- **Code commit:** 8cf0ea4. The builder changed the schedule file, `weekly_local.sh` and the top-level `README.md`. Checked by the lead: no other file changed, the test file is untouched since the tests commit, and the whole suite gives `370 passed`. The builder did not run the script.
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
 - **Issues opened:**
