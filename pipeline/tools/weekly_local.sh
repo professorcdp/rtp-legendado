@@ -14,6 +14,11 @@
 #   pipeline/tools/weekly_local.sh            # rebuild now
 #   pipeline/tools/weekly_local.sh --if-due   # only if no rebuild since the last Monday 09:00 (launchd)
 #
+# launchd starts it every hour (issue #75), so a failed or cut-off run is retried within
+# the hour. With --if-due, a start that finds this week's rebuild already in (read from our
+# own copy of the repository, no fetch) logs one "not due" line and exits at once: no lock,
+# no caffeinate, no network, no notification.
+#
 # Output goes to ~/Library/Logs/rtp-legendado.log. On failure it opens (or comments
 # on) a "Weekly rebuild FAILED" issue assigned to jamminalley, like the old workflow;
 # if GitHub can't be reached it shows a notification on the Mac instead.
@@ -65,6 +70,23 @@ if [ -z "$GATE" ] || [ ! -f "$GATE_SRC" ] || ! cp "$GATE_SRC" "$GATE"; then
   notify "RTP list rebuild failed, see log"
   [ -n "$GATE" ] && rm -f "$GATE"
   exit 1
+fi
+
+# Early, quiet answer (issue #75): launchd starts this every hour. If this week's rebuild is
+# already in, as far as our own copy of the repository knows (no fetch, no network), log one
+# line and stop: no lock, no caffeinate, no notification. Any other answer carries on below.
+if [ "${1:-}" = "--if-due" ] && [ -d "$CLONE/.git" ]; then
+  early_last=$(git -C "$CLONE" log -1 --format=%s --grep='^Weekly rebuild of the list (' origin/main 2>/dev/null | sed -E 's/.*\(([0-9-]+)\).*/\1/')
+  early_line=$("$BASE_PYTHON" "$GATE" due --last "$early_last")
+  early_rc=$?
+  case "$early_rc" in
+    4)
+      say "$early_line"
+      rm -f "$GATE"
+      exit 0
+      ;;
+    *) ;;
+  esac
 fi
 
 # Only one run at a time. The lock records this run's process id; a lock whose
