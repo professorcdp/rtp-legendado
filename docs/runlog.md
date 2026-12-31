@@ -477,3 +477,15 @@ Format:
   - **Checked on the live site** (the spreadsheet at https://legendado.professorcdp.com/, 723 rows): Porni and the other 14 are under Foreign-language fiction; the 6 documentaries are under International documentaries; the 3 confirmed titles are where they were; #FALASÉRIO! is in Portuguese TV series with the note "Brazilian Portuguese". The page still says "captions checked 28 Dec 2026", and professorcdp.github.io/rtp-legendado/ still forwards (301).
 - **Issues:** closed #74, #82, #93 and #94. No review issue is open.
 - **Next:** slice 2-04, the hourly schedule on the Mac (#75), then the Stage 2 exit report.
+
+## 2026-12-30 (lead: slice 2-04, foreign-looking titles)
+- **Decision (Jim, from student feedback: Porni, a Norwegian series, was under Portuguese TV series):** a new title that looks foreign starts in the foreign section, and the weekly review confirms it or moves it back. Recorded as docs/decisions/0015-foreign-looking-titles-start-in-the-foreign-section.md, which replaces the "never applied automatically" point of decision 0010. Added to SPEC.md as Stage 2 work, with a fifth exit point. Issue #95.
+- **Slice 2-04** (docs/briefs/2-04-foreign-looking-titles.md), merged as 7dc111d:
+  - A new step, `pipeline/step05e_autoplace.py`, runs after the classifier and before the page is rendered. An unreviewed title in none of the hand lists moves from Portuguese TV series or Portuguese films to Foreign-language fiction, or from Documentaries (Portugal) to International documentaries, when RTP tags it "Séries Estrangeiras" or the classifier's verdict is "foreign". "Cinema Internacional" alone, "unsure", "portuguese", Kids and Nature & science move nothing.
+  - The review issue marks each such title "placed automatically", with both sections and the reason, and its intro says how many were placed and how to confirm one or move it back.
+  - 73 new tests (the suite is now 355). The test-writer showed 69 failing first (4 guard unchanged behaviour and passed from the start); the builder changed step05e_autoplace.py, run_all.py, report_changes.py and pipeline/README.md; the reviewer's verdict was PASS in the first round.
+  - Checked by the lead on a scratch copy of the real data (nothing in the project changed, RTP not contacted): on today's list the rule moves 0 titles, so no reviewed title moves. Replayed on the 28 December list as it stood before today's review, it would have placed 21 titles: exactly the 15 and 6 Jim moved by hand today, Porni included, with none wrong and none missed.
+  - **Not yet proven: the real Monday run.** On 4 January 2027 the Mac's log should show `=== auto-place ===` after `=== classify ===`, a push, and a publish on GitHub.
+- **Issues:** closed #95. Opened #97 (bug, later), from the reviewer: a re-run over an already processed list can leave a reviewed title in the foreign section; no harm in the normal Monday run.
+- **Slice numbers:** the hourly schedule on the Mac (#75) is now slice 2-05.
+- **Next:** check the Monday 4 January run; slice 2-05 (#75); then the Stage 2 exit report.

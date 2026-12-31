@@ -1,7 +1,7 @@
 # Brief 2-04: a new title that looks foreign starts in the foreign section
 
 **Stage:** 2, a sturdier Monday run (added to it by Jim on 2026-12-30; issue #95, decision 0015)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/2-04-foreign-looking-titles
 
 ## Goal
@@ -135,5 +135,5 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - **For information: the list with the reviewed list ignored.** One title would look foreign: A Escrava Isaura (16884), the Brazilian telenovela, which RTP tags "Séries Estrangeiras". It is reviewed, so it stays put. A future Brazilian title with that tag would start in the foreign section until the review moves it back.
   - **Replay of last Monday.** The rule run on the 28 December list as it was before today's review (commit 9204346: 61 unreviewed titles, the hand lists as they were then). It would have placed 21 titles: exactly the 15 Jim put in `foreign_fiction` and the 6 he put in `international_documentary` today, Porni included. It would have placed none he left as Portuguese, and missed none he called foreign.
   - **Not yet proven: the real Monday run, 4 January 2027.** To check then: the Mac's log shows `=== auto-place ===` after `=== classify ===`, the run pushed, and GitHub published.
-- **Issues opened:**
-- **Merged as:**
+- **Issues opened:** #97 (bug, later), the reviewer's finding. #95 closed by this slice.
+- **Merged as:** 7dc111d (30 Dec 2026). Suite on main after the merge: `355 passed`.
