@@ -101,5 +101,7 @@ Filled in by the lead as each step finishes, and committed each time, not at the
 - **Checked by the lead, not the reviewer:**
   - **The early answer on the Mac** (30 Dec 2026, 22:51, before merging). `bash pipeline/tools/weekly_local.sh --if-due` from the slice branch: exit code 0; exactly one new log line, `[2026-12-30 22:51:48] not due: last rebuild 2026-12-28, last Monday 2026-12-28`; no "weekly rebuild starting" line; no lock folder and no gate copy left behind.
   - **Order of the remaining steps.** The Mac job takes its script from GitHub's main, so its own copy can only get the new script after the merge and push. The step that could have needed a code change (the early answer) passed before merging; the steps below are the roll-out and follow the merge.
-- **Issues opened:**
-- **Merged as:**
+  - **The job's own copy of the repository has the new script** (30 Dec 2026, after the push). Fetched and reset to main (9d55ea6); its `weekly_local.sh` is identical to main's. Its working files were left in place.
+  - **Still to do, waiting for Jim's OK:** load the new schedule on the Mac, then see an hourly tick log "not due".
+- **Issues opened:** none.
+- **Merged as:** 9d55ea6 (30 Dec 2026). Suite on main after the merge: `370 passed`.
