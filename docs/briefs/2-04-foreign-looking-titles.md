@@ -121,7 +121,10 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
 - **Started from commit:** 854a289
-- **Tests commit:** (and the failing output, trimmed)
+- **Tests commit:** da9fd97. 73 new tests in two files (62 in test_step05e_autoplace.py, 11 in test_report_changes_auto.py). Run by the lead: `8 failed, 286 passed, 61 errors`.
+  - 61 error with `ModuleNotFoundError: step05e_autoplace` (the step does not exist yet); 1 fails because `"auto-place"` is not in `run_all.STEPS`; 7 fail on the review report's wording (no "placed automatically" text, "never applied automatically" still there, no count).
+  - 4 new tests pass already, by design: they guard things that must not change (the line still matches what `mark_reviewed.py` reads, a row without `auto` has no such text, the `### Added (N)` heading and summary line, a grace row is not under Added).
+  - Wording the tests fix, which the brief left open (the builder follows the tests): the intro states the count as "<placed> of the <added>", e.g. "1 of the 2 added titles were placed automatically", and "0 of the 1" when none; the intro contains `foreign_fiction`, `international_documentary`, `confirmed_portuguese`, "placed automatically", "Séries Estrangeiras" and `mark_reviewed.py`.
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
 - **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
