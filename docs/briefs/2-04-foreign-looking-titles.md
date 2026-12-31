@@ -1,7 +1,7 @@
 # Brief 2-04: a new title that looks foreign starts in the foreign section
 
 **Stage:** 2, a sturdier Monday run (added to it by Jim on 2026-12-30; issue #95, decision 0015)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-04-foreign-looking-titles
 
 ## Goal
@@ -120,7 +120,7 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
+- **Started from commit:** 854a289
 - **Tests commit:** (and the failing output, trimmed)
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
