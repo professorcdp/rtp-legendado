@@ -455,3 +455,23 @@ Format:
 - **This closes the last "not yet proven" item from Stage 1:** a real weekly rebuild has now passed through the test step on GitHub. It ran with the old script, as planned; the script's own copy of the repository now holds main with slices 2-02 and 2-03, so the 28 December run is the first with the new script.
 - **Jim:** the Sections button works well in Chrome on his laptop (#88).
 - **Next:** slice 2-04, the hourly schedule on the Mac (#75), in a fresh /lead chat. Reviews #74, #82 and #93 are open, for a separate chat.
+
+## 2026-12-28 (the Monday rebuild checked; entry written 30 December)
+- **The Monday 28 December rebuild ran and published.** The Mac's log shows it started by itself at 09:00:03, logged `due: last rebuild 2026-12-21, last Monday 2026-12-28`, cleared last run's working files, ran the pipeline and ended `[2026-12-28 09:52:37] pushed: Weekly rebuild of the list (2026-12-28)`. GitHub run 52330483379 (tests, render, deploy) succeeded and the live page says "captions checked 28 Dec 2026". 695 to 723 titles: 61 added, 2 removed, 7 removed by RTP, 6 renamed, 4 kept without captions. Review issue #94 was opened by the run.
+- **First real run of the new script** (slices 2-02 and 2-03): the gate's due check and lock let the run start and finish, with no lock or gate complaint in the log. A later start (30 December, 21:25) logged `not due: last rebuild 2026-12-28`, so the lock was released. The failure path (VPN notification, one report a week) was not exercised, because nothing failed; `failure-reported` does not exist.
+- **Wednesday check:** GitHub's 30 December stale check (run 52824611568) succeeded: the rebuild was in.
+- **Next:** review #94; slice 2-04, the hourly schedule on the Mac (#75).
+
+## 2026-12-30 (reviews #74, #82, #93 and #94)
+- **What changed** (Jim's language calls, from the advisor chat's block; #94 lists every title not yet reviewed, so it covers the other three):
+  - **overrides.json:**
+    - foreign_fiction (15): 17569 (O Rapaz e a Garça), 17552 (Polar Express), 16815 (San Andreas), 16915 (Shrapnel), 17561 (Visão), 17514 (Ataque dos Titãs), 17540 (Belas e Ambiciosas), 17513 (Belzebubs), 17539 (Camaradas), 17321 (Demo Slayer), 17548 (Fullmetal Alchemist: Brotherhood), 17621 (Haikyu!!), 17515 (Porni), 17622 (Steins;Gate), 17512 (Tokyo Ghoul).
+    - international_documentary (6): 17528 (A Arte da Boa Mesa), 17471 (A Dinastia Nehru-Gandhi), 17524 (Histórias de Iates), 17526 (Lutécia), 17562 (Mesa Real), 17563 (O Universo dos Ícones).
+    - confirmed_portuguese (3): 12864 (Alice, Nova Iorque e Outras Histórias) and 16248 (Amo-te Imenso), both tagged Cinema Internacional; 8775 (Jovens Cientistas da Gorongosa), Mozambique, RTP África.
+    - notes and page_notes: 17342 (#FALASÉRIO!) is Brazilian; it stays in Portuguese TV series with the "Brazilian Portuguese" label, like 16884 and 5725.
+    - Every other title in #94 is Portuguese or not in a checked section, so it is unchanged.
+  - **Applied without a rebuild, the same way as the 1 December review.** The block said to re-run step 5, but step 5's inputs (subtitles, rights, synopses) are working files that exist only in the Mac job's own copy, and re-running it would also mean re-running the translation and grace-period steps. Instead the changes were written straight into the committed dataset.json: the section (`s`) of 21 rows, and the note and tag of one row. Checked against the previous commit: 723 rows before and after, 22 rows differ, and only in those fields. Nothing contacted RTP. Next Monday's Mac rebuild applies the same overrides from overrides.json.
+  - `tools/mark_reviewed.py` for #74, #82, #93 and #94 added 61 ids to reviewed.json, for 885 in the baseline.
+  - Tests: `282 passed`.
+- **Issues:** closed #74, #82, #93 and #94.
+- **Next:** slice 2-04, the hourly schedule on the Mac (#75), then the Stage 2 exit report.
