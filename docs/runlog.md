@@ -473,5 +473,7 @@ Format:
   - **Applied without a rebuild, the same way as the 1 December review.** The block said to re-run step 5, but step 5's inputs (subtitles, rights, synopses) are working files that exist only in the Mac job's own copy, and re-running it would also mean re-running the translation and grace-period steps. Instead the changes were written straight into the committed dataset.json: the section (`s`) of 21 rows, and the note and tag of one row. Checked against the previous commit: 723 rows before and after, 22 rows differ, and only in those fields. Nothing contacted RTP. Next Monday's Mac rebuild applies the same overrides from overrides.json.
   - `tools/mark_reviewed.py` for #74, #82, #93 and #94 added 61 ids to reviewed.json, for 885 in the baseline.
   - Tests: `282 passed`.
-- **Issues:** closed #74, #82, #93 and #94.
+  - **Published by hand, approved by Jim in the block** (commit 61e4a30). The push itself did not publish (run 52902150754 skipped every job: a push publishes only for the weekly rebuild), so the workflow was hand-run: run 52902227138, `282 passed`, render and deploy succeeded.
+  - **Checked on the live site** (the spreadsheet at https://legendado.professorcdp.com/, 723 rows): Porni and the other 14 are under Foreign-language fiction; the 6 documentaries are under International documentaries; the 3 confirmed titles are where they were; #FALASÉRIO! is in Portuguese TV series with the note "Brazilian Portuguese". The page still says "captions checked 28 Dec 2026", and professorcdp.github.io/rtp-legendado/ still forwards (301).
+- **Issues:** closed #74, #82, #93 and #94. No review issue is open.
 - **Next:** slice 2-04, the hourly schedule on the Mac (#75), then the Stage 2 exit report.
