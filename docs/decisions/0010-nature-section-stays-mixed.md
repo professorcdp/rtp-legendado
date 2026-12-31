@@ -1,7 +1,7 @@
 # 10. Nature & science stays mixed; only fiction and Portuguese documentaries must be Portuguese-made
 
 **Date:** 2026-11-02
-**Status:** accepted
+**Status:** accepted (its last point, "never applied automatically", was replaced by decision 0015 on 2026-12-30)
 
 ## Context
 The first AI classification run (#58) flagged 19 titles as foreign productions. 18 were

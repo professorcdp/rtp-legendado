@@ -3,7 +3,7 @@
 **Status:** final. Approved by Jim on 2026-12-12. Stage 1 may be built. Jim's decisions for Stages 2 and 3 are recorded at the end.
 
 ## What this covers
-The site is live and working. This spec covers making it safer to change and making the Monday rebuild sturdier. It adds no new features to the page that visitors see, apart from two small fixes in Stage 3 and one feature Jim added on 2026-12-19 (the hide-sections button on every screen size, #88).
+The site is live and working. This spec covers making it safer to change and making the Monday rebuild sturdier. It adds no new features to the page that visitors see, apart from two small fixes in Stage 3 one feature Jim added on 2026-12-19 (the hide-sections button on every screen size, #88), and one change to how the list is sorted into sections that Jim added on 2026-12-30 (a new title that looks foreign starts in the foreign section, #95).
 
 ## Rules for every stage
 - **Tests never contact RTP or the translation service.** They run on saved sample data only (the September snapshot in `pipeline/snapshot/` and small made-up files).
@@ -34,12 +34,19 @@ The site is live and working. This spec covers making it safer to change and mak
 - Hourly retry until this week's rebuild is in, with a lock file so two runs never overlap, and a stale lock never blocks (#75).
 - When RTP shows its bot check, the Mac shows a "turn off the VPN" notification and the run is retried at the next hour (#76).
 - The classify mode on GitHub can no longer work. Remove it (#77, decision 0012).
+- A new title that looks foreign starts in the foreign section (#95, decision 0015). Added by Jim on 2026-12-30 after a student found a Norwegian series under Portuguese TV series; he wants it built before the hourly retry (#75). The rule:
+  - It applies only to a title that has not been reviewed (not in `data/reviewed.json`) and is in none of the hand lists in `overrides.json`. Hand lists always win, `confirmed_portuguese` included.
+  - If RTP's collection tags include "Séries Estrangeiras", or the classifier's verdict in `data/classify.json` is "foreign", then a title that would land in Portuguese TV series or Portuguese films goes to Foreign-language fiction, and one that would land in Documentaries (Portugal) goes to International documentaries.
+  - "Cinema Internacional" on its own does not move a title.
+  - A verdict of "unsure" or "portuguese" changes nothing. Kids and Nature & science are untouched (decision 0010).
+  - The weekly review issue lists each title placed this way, says it was placed automatically and why, and still asks Jim to confirm. A confirmed title goes into the hand lists as today.
 
 **Exit, shown to be true:**
 1. Tests show: a run does nothing when this week's rebuild is in; does nothing when another run is going; starts when a lock is stale; and starts again after a failed run.
 2. A test shows a bot-check failure produces the VPN notification message.
 3. The classify mode is gone from GitHub.
 4. Checked by the lead with Jim: the updated job is loaded on the Mac, an hourly tick logs "not due", and the next real Monday run publishes.
+5. Tests show each point of the foreign-looking-titles rule (#95). The rule, run by the lead on the current list, moves no title that has already been reviewed. The next real Monday run works end to end, with the classifier's result available when the rule runs. `pipeline/README.md` and the review issue's wording match the new behaviour.
 
 ## Stage 3: tidy-ups
 **Work:**
@@ -60,11 +67,12 @@ The site is live and working. This spec covers making it safer to change and mak
 
 ## Not in this spec
 - Reviewing the weekly rebuild (#74 and its successors). That is a checking job, not a build.
-- Any change to how captions are detected or how sections are assigned.
+- Any change to how captions are detected or how sections are assigned, other than the foreign-looking-titles rule (#95).
 - Any new feature on the page, other than the hide-sections button (#88).
 
 ## Decisions made by Jim
-All three were answered on 2026-12-12 (see DECISIONS-FOR-JIM.md).
+The first three were answered on 2026-12-12 (see DECISIONS-FOR-JIM.md).
 1. **#77, classify mode:** remove it from GitHub (decision 0012).
 2. **#40, Back button:** Back leaves the page (decision 0013).
 3. **#11, "about 1 in 12":** reword the sentence so it needs no number.
+4. **#95, foreign-looking titles (2026-12-30):** a new title that looks foreign starts in the foreign section, and the weekly review confirms it or moves it back (decision 0015).
