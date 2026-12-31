@@ -24,8 +24,9 @@ anyone else, and has no tracking.
 
 ## How it's built
 
-The list rebuilds itself every Monday at 09:00 **on Jim's Mac**, or when the Mac next wakes up
-if it was asleep or off. Since November 2026 RTP Play shows GitHub's data-center machines a
+The list rebuilds itself once a week **on Jim's Mac**. The Mac's job starts every hour and does
+nothing unless this week's rebuild (due from Monday 09:00) is missing, so a failed or
+interrupted run is tried again within the hour. Since November 2026 RTP Play shows GitHub's data-center machines a
 bot-check page, so the catalog can only be read from a home connection
 ([decision 0011](docs/decisions/0011-weekly-rebuild-on-jims-mac.md)). A launchd job runs
 [pipeline/tools/weekly_local.sh](pipeline/tools/weekly_local.sh), which runs the pipeline in
@@ -45,7 +46,8 @@ Wednesdays the workflow checks that a rebuild arrived; if none has in 8 days it 
 On the Mac: the log is `~/Library/Logs/rtp-legendado.log`; the Anthropic API key is in the
 Keychain (service `rtp-legendado-anthropic`), never in a file; the launchd job is
 `~/Library/LaunchAgents/com.professorcdp.rtp-legendado.weekly.plist` (a copy is in
-`pipeline/tools/`). A failed run opens a "Weekly rebuild FAILED" issue, or, if GitHub
+`pipeline/tools/`). An hourly start with nothing to do (this week's rebuild is already in)
+writes one "not due" line to the log and stops, without using the network. A failed run opens a "Weekly rebuild FAILED" issue, or, if GitHub
 can't be reached, shows a "RTP list rebuild failed, see log" notification on the Mac.
 Each run starts from a clean slate, like the old GitHub runs: only the committed data and a
 24-hour page cache carry over. The script keeps the Mac awake while it runs, but closing the

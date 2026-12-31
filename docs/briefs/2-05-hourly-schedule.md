@@ -1,7 +1,7 @@
 # Brief 2-05: the Mac tries every hour until this week's rebuild is in
 
 **Stage:** 2, a sturdier Monday run (issue #75)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-05-hourly-schedule
 
 ## Goal
@@ -91,10 +91,15 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
-- **Tests commit:** (and the failing output, trimmed)
-- **Code commit:** (and the passing output, trimmed)
-- **Reviewer verdict:** (the round if reworked, and any findings)
-- **Checked by the lead, not the reviewer:** (each lead-only step and its evidence)
+- **Started from commit:** 4b7bb50
+- **Tests commit:** 1185153. 15 new tests in test_weekly_schedule.py. Run by the lead: `8 failed, 362 passed`.
+  - 8 fail because the behaviour does not exist yet: the schedule is still Mondays 09:00, not `{Minute: 0}`; the only `due --last` call comes after the lock, after `caffeinate` and after the "weekly rebuild starting" line; nothing between the gate-copy block and the lock tests `--if-due`, `$CLONE/.git` or exit code 4.
+  - 7 pass already, by design, as guards: no `StartInterval`, `RunAtLoad` true, the label, the program argument ending `--if-due`, the log paths, the second due check after the fetch, and `bash -n`.
+  - For the builder: the tests take the early block to be the lines after the gate-copy `if ... fi` block and before the first `lock --dir` line; it must hold exactly one `exit 0` and no `exit 1` or `fail`. The gate-copy block's own `notify` (when the gate cannot be copied) is not counted against judging point 3; it stays as it is.
+- **Code commit:** 8cf0ea4. The builder changed the schedule file, `weekly_local.sh` and the top-level `README.md`. Checked by the lead: no other file changed, the test file is untouched since the tests commit, and the whole suite gives `370 passed`. The builder did not run the script.
+- **Reviewer verdict:** PASS, first round, no blocking items and no other findings. All 8 judging points met; the reviewer ran the suite itself (`370 passed`), confirmed the test file is identical to the tests commit, and noted the script has no `set -e`, so a "not due" answer or a git error in the early check cannot stop the script by accident.
+- **Checked by the lead, not the reviewer:**
+  - **The early answer on the Mac** (30 Dec 2026, 22:51, before merging). `bash pipeline/tools/weekly_local.sh --if-due` from the slice branch: exit code 0; exactly one new log line, `[2026-12-30 22:51:48] not due: last rebuild 2026-12-28, last Monday 2026-12-28`; no "weekly rebuild starting" line; no lock folder and no gate copy left behind.
+  - **Order of the remaining steps.** The Mac job takes its script from GitHub's main, so its own copy can only get the new script after the merge and push. The step that could have needed a code change (the early answer) passed before merging; the steps below are the roll-out and follow the merge.
 - **Issues opened:**
 - **Merged as:**

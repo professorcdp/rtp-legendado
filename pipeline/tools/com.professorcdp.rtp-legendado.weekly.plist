@@ -4,9 +4,10 @@
   Weekly rebuild on Jim's Mac (decision 0011). Installed as
   ~/Library/LaunchAgents/com.professorcdp.rtp-legendado.weekly.plist
 
-  Runs on Mondays at 09:00 local time. If the Mac was asleep then, launchd runs it on
-  wake; if it was off, RunAtLoad runs it at the next login. Either way the script's
-  "if-due" check skips the run when this week's rebuild is already in.
+  Starts every hour, on the hour (issue #75), so a run that failed or was cut off is
+  retried within the hour. A rebuild is due from Monday 09:00; a start with nothing to do
+  logs one "not due" line and stops. If the Mac was asleep on the hour, launchd runs it on
+  wake; if it was off, RunAtLoad runs it at the next login.
 
   It runs the script from the rebuild's own copy of the repository (kept up to date by
   each run), copied to a temporary file first so the update can't change it mid-run.
@@ -24,10 +25,6 @@
   </array>
   <key>StartCalendarInterval</key>
   <dict>
-    <key>Weekday</key>
-    <integer>1</integer>
-    <key>Hour</key>
-    <integer>9</integer>
     <key>Minute</key>
     <integer>0</integer>
   </dict>
