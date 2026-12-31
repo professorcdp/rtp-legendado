@@ -1,7 +1,7 @@
 # Brief 2-05: the Mac tries every hour until this week's rebuild is in
 
 **Stage:** 2, a sturdier Monday run (issue #75)
-**Status:** draft
+**Status:** in progress
 **Branch:** slice/2-05-hourly-schedule
 
 ## Goal
@@ -91,7 +91,7 @@ Filled in by the lead only if the reviewer blocked the slice: the blocking items
 
 ## Record
 Filled in by the lead as each step finishes, and committed each time, not at the end.
-- **Started from commit:**
+- **Started from commit:** 4b7bb50
 - **Tests commit:** (and the failing output, trimmed)
 - **Code commit:** (and the passing output, trimmed)
 - **Reviewer verdict:** (the round if reworked, and any findings)
