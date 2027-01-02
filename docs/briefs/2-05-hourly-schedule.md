@@ -1,7 +1,7 @@
 # Brief 2-05: the Mac tries every hour until this week's rebuild is in
 
 **Stage:** 2, a sturdier Monday run (issue #75)
-**Status:** in progress
+**Status:** merged
 **Branch:** slice/2-05-hourly-schedule
 
 ## Goal
@@ -103,5 +103,9 @@ Filled in by the lead as each step finishes, and committed each time, not at the
   - **Order of the remaining steps.** The Mac job takes its script from GitHub's main, so its own copy can only get the new script after the merge and push. The step that could have needed a code change (the early answer) passed before merging; the steps below are the roll-out and follow the merge.
   - **The job's own copy of the repository has the new script** (30 Dec 2026, after the push). Fetched and reset to main (9d55ea6); its `weekly_local.sh` is identical to main's. Its working files were left in place.
   - **The new schedule is loaded, with Jim's OK** (30 Dec 2026, 23:04; Jim first asked why hourly, then said "ok, load the hourly schedule"). The schedule file was copied to `~/Library/LaunchAgents/` (identical to the repository's), then `launchctl bootout` and `launchctl bootstrap`, both exit 0. `launchctl print` shows the job with the calendar interval `"Minute" => 0`, `runs = 1`, `last exit code = 0`. The load-time start logged one line: `[2026-12-30 23:04:22] not due: last rebuild 2026-12-28, last Monday 2026-12-28`.
-- **Issues opened:** none.
+  - **Hourly ticks log "not due"** (read on 2 Jan 2027, 00:01). Since the load, the log gained 51 lines with nobody starting the job, every one a single `not due: last rebuild 2026-12-28, last Monday 2026-12-28` line, e.g. `[2026-12-31 04:00:59]`, `[2027-01-01 23:00:04]`, `[2027-01-02 00:00:04]`. `launchctl print` shows `runs = 52`, `last exit code = 0`. No "weekly rebuild starting" line, no failure and no other text in that stretch.
+    - Some ticks are a few minutes past the hour (e.g. 03:09, 05:06): the Mac was asleep on the hour and ran the start when it next woke, as launchd does.
+    - One line is stamped out of order: `[2026-12-30 22:01:15]` comes straight after the 23:04:22 load line. Not explained; the lines before and after it are in order. It does not affect the result.
+  - **Not yet proven:** the Monday 4 January 2027 rebuild, the first started by the hourly schedule and the first with the auto-place step (slice 2-04). The failure path (VPN notification, one report a week) has still never fired in a real run.
+- **Issues opened:** none. #75 closed by this slice.
 - **Merged as:** 9d55ea6 (30 Dec 2026). Suite on main after the merge: `370 passed`.

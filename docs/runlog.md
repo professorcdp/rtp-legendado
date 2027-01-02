@@ -489,3 +489,17 @@ Format:
 - **Issues:** closed #95. Opened #97 (bug, later), from the reviewer: a re-run over an already processed list can leave a reviewed title in the foreign section; no harm in the normal Monday run.
 - **Slice numbers:** the hourly schedule on the Mac (#75) is now slice 2-05.
 - **Next:** check the Monday 4 January run; slice 2-05 (#75); then the Stage 2 exit report.
+
+## 2027-01-02 (lead: slice 2-05, the hourly schedule; built and loaded 30 December)
+- **Slice 2-05, the hourly schedule on the Mac** (docs/briefs/2-05-hourly-schedule.md), merged as 9d55ea6 on 30 December:
+  - The schedule file now starts the job every hour, on the hour (`StartCalendarInterval` is `{Minute: 0}`), instead of Mondays at 09:00 only. A failed or interrupted rebuild is retried within the hour.
+  - `weekly_local.sh --if-due` now answers "not due" early, from its own copy of the repository, before the lock, before keeping the Mac awake and before any network use. Without this, an hourly start on a Mac with no network would have waited an hour and shown a failure notification each time.
+  - 15 new tests (the suite is now 370). The test-writer showed 8 failing first (7 are guards that passed from the start); the builder changed the schedule file, weekly_local.sh and README.md; the reviewer's verdict was PASS in the first round, with no findings.
+- **Checked by the lead on the Mac:**
+  - Before merging: the new script run by hand with `--if-due` exited 0, wrote one `not due:` line and left no lock or gate copy.
+  - After the push: the job's own copy of the repository was reset to main, so launchd runs the new script.
+  - With Jim's OK (30 December, 23:04, after he asked why hourly): the schedule file was copied to `~/Library/LaunchAgents/` and the job reloaded. `launchctl print` shows the hourly interval.
+  - By 2 January, 00:01: 51 starts had happened by themselves, each logging one `not due: last rebuild 2026-12-28` line; `runs = 52`, `last exit code = 0`. Ticks that fell while the Mac slept ran a few minutes late, on wake. One line is stamped an hour out of order (30 December, 22:01 after 23:04), not explained and harmless.
+- **Stage 2 exit:** points 1 to 3 were met earlier. Point 4 has two of its three parts (job loaded, hourly tick logs "not due"); point 5 has its tests, the check on the current list and the wording. Both wait for **the Monday 4 January 2027 rebuild**: it must start from the hourly schedule, run `auto-place` after `classify`, push and publish.
+- **Issues:** closed #75. None opened.
+- **Next:** after Monday 4 January's run, check the log and GitHub, then write the Stage 2 exit report (docs/evidence/stage-2.md). Best in a fresh /lead chat.
